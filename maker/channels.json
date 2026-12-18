@@ -1,0 +1,62 @@
+{
+  "the-theology-lab": {
+    "name": "The Theology Lab",
+    "buffer_key_env": "TTL_BUFFER_API",
+    "voice": "en-US-AndrewNeural",
+    "rate": "-4%",
+    "visuals": "ai_pictures",
+    "slot": [
+      7,
+      0
+    ],
+    "font": "Anton",
+    "hook_color": "&H0000E5FF",
+    "highlight": "&H0000E5FF",
+    "words_per_line": 3,
+    "youtube_category": "27",
+    "made_for_kids": false,
+    "tagline": "📖 Follow for a new Bible fact every day.",
+    "caption_end": "",
+    "style": "epic cinematic biblical digital painting, dramatic golden god rays, rich warm colors, highly detailed, reverent, ancient Middle East setting"
+  },
+  "the-better-habit": {
+    "name": "The Better Habit",
+    "buffer_key_env": "TBH_BUFFER_API",
+    "voice": "en-US-AriaNeural",
+    "rate": "+6%",
+    "visuals": "pixabay",
+    "slot": [
+      12,
+      30
+    ],
+    "font": "Anton",
+    "hook_color": "&H0000E5FF",
+    "highlight": "&H0055FF55",
+    "words_per_line": 3,
+    "youtube_category": "26",
+    "made_for_kids": false,
+    "tagline": "🌱 Follow for one better habit a day.",
+    "caption_end": "Not medical advice.",
+    "style": "photorealistic, bright clean studio lighting, sharp focus, high detail, appetizing"
+  },
+  "tinkle-town-tales": {
+    "name": "Tinkletown Tales",
+    "buffer_key_env": "TTT_BUFFER_API",
+    "voice": "en-US-AnaNeural",
+    "rate": "-8%",
+    "visuals": "ai_pictures",
+    "style": "3D Pixar style animated film still, cute expressive cartoon animal, soft cinematic lighting, vibrant colors, highly detailed, children's movie",
+    "slot": [
+      18,
+      0
+    ],
+    "font": "Baloo",
+    "hook_color": "&H00FFFFFF",
+    "highlight": "&H00FF66CC",
+    "words_per_line": 3,
+    "youtube_category": "1",
+    "made_for_kids": true,
+    "tagline": "✨ A new Tinkletown tale every day.",
+    "caption_end": ""
+  }
+}

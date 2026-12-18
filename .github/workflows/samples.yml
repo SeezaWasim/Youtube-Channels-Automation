@@ -1,0 +1,37 @@
+name: Sample videos (no posting)
+
+# Renders the next topic in each channel's queue and uploads the videos as a run artifact
+# for review. Never talks to Buffer.
+on:
+  push:
+    branches: [claude/project-thread-yxmb0a]
+    paths: [maker/**, queue/**, .github/workflows/samples.yml]
+  workflow_dispatch:
+
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        channel: [the-theology-lab, the-better-habit, tinkle-town-tales]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q requests edge-tts
+      - name: Render
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        run: |
+          pack=$(ls queue/${{ matrix.channel }}/*.json | head -1)
+          python maker/make_video.py ${{ matrix.channel }} "$pack" "out/${{ matrix.channel }}-$(basename "$pack" .json).mp4"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sample-${{ matrix.channel }}
+          path: out/
+          if-no-files-found: ignore

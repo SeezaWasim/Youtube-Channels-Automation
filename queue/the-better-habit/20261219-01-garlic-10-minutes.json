@@ -1,0 +1,40 @@
+{
+  "youtube_title": "Stop Cooking Garlic Right Away 🧄 The 10 Minute Rule #Shorts",
+  "caption": "You might be cooking the best part of garlic away. Chop it, then wait 10 minutes.\n\n#garlic #nutrition #healthyeating #cookingtips #health",
+  "hook_text": "STOP COOKING GARLIC RIGHT AWAY",
+  "comment_prompt": "Do you chop garlic and cook it straight away?",
+  "scenes": [
+    {
+      "say": "Stop throwing garlic in the pan the second you chop it.",
+      "visual": "chopping garlic"
+    },
+    {
+      "say": "Garlic's main health compound, allicin, isn't actually in the clove.",
+      "visual": "ai: a single garlic clove cut open glowing green with tiny sparkles, dark background"
+    },
+    {
+      "say": "It only forms when you crush or chop it, and an enzyme called alliinase starts the reaction.",
+      "visual": "crushing garlic"
+    },
+    {
+      "say": "The catch? Heat kills that enzyme in about sixty seconds.",
+      "visual": "frying pan oil sizzling"
+    },
+    {
+      "say": "Studies found that cooking garlic right after chopping blocked most of its benefits.",
+      "visual": "ai: split image, left side garlic burning in a hot pan with a red X, right side chopped garlic resting on a cutting board next to a kitchen timer with a green check mark"
+    },
+    {
+      "say": "But letting it rest for ten minutes first kept much more of them, even after cooking.",
+      "visual": "kitchen timer"
+    },
+    {
+      "say": "So chop it first, start everything else, and add the garlic last.",
+      "visual": "cooking vegetables pan"
+    },
+    {
+      "say": "Same garlic, same meal, far more benefit. Follow for one better habit a day.",
+      "visual": "healthy meal plate"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "youtube_title": "Ollie Owl Can't Fall Asleep 🦉🌙 #Patience #BedtimeStory #TinkletownTales",
+  "caption": "Ollie Owl tries everything to fall asleep. Then Grandma Owl shares a secret. 🦉🌙\n\n#bedtimestory #kidsstories #tinkletowntales #storytime #kindness",
+  "hook_text": "Ollie Can't Sleep!",
+  "comment_prompt": "What helps your little one fall asleep?",
+  "character": "a small fluffy baby owl named Ollie with big round amber eyes and soft grey-blue feathers",
+  "scenes": [
+    {"say": "In Tinkletown, when the moon was high, little Ollie Owl could not close an eye.", "visual": "Ollie sitting wide awake in a cozy tree hollow at night, moonlight"},
+    {"say": "He counted the stars, he counted the leaves, he fluffed up his pillow and tugged at his sleeves.", "visual": "Ollie looking up counting stars in a sparkling night sky"},
+    {"say": "He wiggled and jiggled and rolled to the right, but sleep simply would not come that night.", "visual": "Ollie tangled in a tiny blanket, frustrated, in his nest"},
+    {"say": "Then Grandma Owl came, with a smile soft and slow. Ollie, my dear, there's a trick you should know.", "visual": "a kind old grandmother owl with tiny glasses smiling at Ollie in the tree hollow"},
+    {"say": "Breathe in like you're smelling a flower so sweet, then out like a candle, all gentle and neat.", "visual": "Ollie with eyes closed breathing in, a glowing flower in front of him"},
+    {"say": "Ollie breathed in, and he breathed out once more. His eyes became heavy, much heavier than before.", "visual": "Ollie yawning sleepily, eyelids heavy, warm lantern glow"},
+    {"say": "With Grandma beside him, all cozy and warm, he drifted to dreams, safe from every storm.", "visual": "Ollie asleep snuggled against grandmother owl under the moon"},
+    {"say": "So when you can't sleep, just remember this tale. Breathe slow like Ollie, and dreams never fail.", "visual": "the whole tree with a sleeping owl family under a starry sky, peaceful"}
+  ]
+}
