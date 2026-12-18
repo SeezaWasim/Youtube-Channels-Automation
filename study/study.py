@@ -69,6 +69,7 @@ for name, env in ACCOUNTS.items():
                 out, err = ytdlp("--flat-playlist", "-J", f"{base.rstrip('/')}/{tab}")
                 try:
                     j = json.loads(out)
+                    assert isinstance(j, dict)
                     rep.setdefault("yt_channel", {k: j.get(k) for k in ("channel", "channel_id", "uploader_id", "channel_follower_count", "description", "channel_url")})
                     for e in j.get("entries") or []:
                         vids.append({"tab": tab, "id": e.get("id"), "title": e.get("title"), "views": e.get("view_count"), "duration": e.get("duration")})
@@ -83,6 +84,7 @@ for name, env in ACCOUNTS.items():
             out, err = ytdlp("-J", "--skip-download", f"https://www.youtube.com/watch?v={v['id']}")
             try:
                 j = json.loads(out)
+                assert isinstance(j, dict)
             except Exception:
                 details.append({"id": v["id"], "error": err})
                 continue
