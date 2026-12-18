@@ -1,0 +1,38 @@
+name: Study channels (read-only)
+
+# Lists each Buffer account's channels and the existing YouTube videos into study/out/.
+# Reads only; posts nothing.
+on:
+  push:
+    branches: [claude/project-thread-yxmb0a]
+    paths: [study/study.py, .github/workflows/study.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  study:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q requests yt-dlp
+      - name: Study
+        env:
+          TTL_BUFFER_API: ${{ secrets.TTL_BUFFER_API }}
+          TBH_BUFFER_API: ${{ secrets.TBH_BUFFER_API }}
+          TTT_BUFFER_API: ${{ secrets.TTT_BUFFER_API }}
+        run: python study/study.py
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "Channel study"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add study/out
+          git diff --cached --quiet && exit 0
+          git commit -q -m "study: channel report"
+          git push -q origin HEAD:${{ github.ref_name }}
