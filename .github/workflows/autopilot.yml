@@ -1,0 +1,55 @@
+name: Channel shorts autopilot
+
+# Makes each channel's daily short and schedules it in that channel's Buffer account.
+# A channel only posts once it is switched on ("enabled": true) in maker/channels.json.
+on:
+  schedule:
+    - cron: "41 2,14 * * *"   # 2:41 and 14:41 UTC
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only show what it would do"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: autopilot
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q requests edge-tts
+      - name: Run
+        env:
+          TTL_BUFFER_API: ${{ secrets.TTL_BUFFER_API }}
+          TBH_BUFFER_API: ${{ secrets.TBH_BUFFER_API }}
+          TTT_BUFFER_API: ${{ secrets.TTT_BUFFER_API }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python maker/poster.py ${{ inputs.dry_run && '--dry-run' || '' }}
+      - name: Save queue and state
+        if: always()
+        run: |
+          git config user.name "Channel autopilot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add queue state 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "autopilot: update state"
+          for i in 1 2 3; do
+            git pull -q --rebase origin ${{ github.ref_name }} && git push -q origin HEAD:${{ github.ref_name }} && exit 0
+            sleep 10
+          done
+          exit 1

@@ -17,7 +17,13 @@
     "made_for_kids": false,
     "tagline": "📖 Follow for a new Bible fact every day.",
     "caption_end": "",
-    "style": "epic cinematic biblical digital painting, dramatic golden god rays, rich warm colors, highly detailed, reverent, ancient Middle East setting"
+    "style": "epic cinematic biblical digital painting, dramatic golden god rays, rich warm colors, highly detailed, reverent, ancient Middle East setting",
+    "enabled": false,
+    "channel_ids": [
+      "6b25387bb77058c0400fc0d1",
+      "6b2539cdb77058c0400fcdda",
+      "6b253a3fb77058c0400fd1fa"
+    ]
   },
   "the-better-habit": {
     "name": "The Better Habit",
@@ -37,7 +43,13 @@
     "made_for_kids": false,
     "tagline": "🌱 Follow for one better habit a day.",
     "caption_end": "Not medical advice.",
-    "style": "photorealistic, bright clean studio lighting, sharp focus, high detail, appetizing"
+    "style": "photorealistic, bright clean studio lighting, sharp focus, high detail, appetizing",
+    "enabled": false,
+    "channel_ids": [
+      "6b253dc5b77058c0401017f1",
+      "6b253decb77058c040101b92",
+      "6b253ecfb77058c040102da8"
+    ]
   },
   "tinkle-town-tales": {
     "name": "Tinkletown Tales",
@@ -57,6 +69,12 @@
     "youtube_category": "1",
     "made_for_kids": true,
     "tagline": "✨ A new Tinkletown tale every day.",
-    "caption_end": ""
+    "caption_end": "",
+    "enabled": false,
+    "channel_ids": [
+      "6b253f41b77058c0401035b8",
+      "6b253f9db77058c040103bf4",
+      "6b254140b77058c040105466"
+    ]
   }
 }

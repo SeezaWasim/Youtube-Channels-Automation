@@ -3,9 +3,6 @@ name: Study channels (read-only)
 # Lists each Buffer account's channels and the existing YouTube videos into study/out/.
 # Reads only; posts nothing.
 on:
-  push:
-    branches: [claude/project-thread-yxmb0a]
-    paths: [study/study.py, .github/workflows/study.yml]
   workflow_dispatch:
 
 permissions:
