@@ -26,6 +26,8 @@ jobs:
       - name: Render
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
         run: |
           pack=$(ls queue/${{ matrix.channel }}/*.json | head -1)
           python maker/make_video.py ${{ matrix.channel }} "$pack" "out/${{ matrix.channel }}-$(basename "$pack" .json).mp4"

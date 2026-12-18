@@ -197,10 +197,41 @@ def pixabay_image(query, work, n, used):
 
 
 def ai_picture(prompt, work, n, seed):
+    """Free AI picture: Cloudflare Workers AI (free 10k neurons/day) if its keys are set, else Pollinations."""
+    import base64
+    dest = work / f"v{n}.jpg"
+    acct, tok = os.environ.get("CF_ACCOUNT_ID"), os.environ.get("CF_API_TOKEN")
+    if acct and tok:
+        base = f"https://api.cloudflare.com/client/v4/accounts/{acct}/ai/run/@cf/black-forest-labs/"
+        h = {"Authorization": f"Bearer {tok}"}
+        attempts = [
+            ("flux-2-klein-4b", dict(files={"prompt": (None, prompt[:2000]), "width": (None, "768"),
+                                            "height": (None, "1344"), "seed": (None, str(seed))})),
+            ("flux-1-schnell", dict(json={"prompt": prompt[:2000], "steps": 6, "seed": seed})),
+        ]
+        for model, kw in attempts:
+            for i in range(3):
+                try:
+                    r = requests.post(base + model, headers=h, timeout=180, **kw)
+                    img = (r.json().get("result") or {}).get("image") if r.headers.get("content-type", "").startswith("application/json") else None
+                    if r.status_code == 200 and img:
+                        dest.write_bytes(base64.b64decode(img))
+                        return dest
+                    if r.status_code == 200 and r.content[:3] == b"\xff\xd8\xff":
+                        dest.write_bytes(r.content)
+                        return dest
+                    log(f"   Cloudflare {model}: {r.status_code} {r.text[:200]}")
+                    if r.status_code in (400, 404, 422):
+                        break
+                except requests.RequestException as e:
+                    log(f"   Cloudflare {model} error: {e.__class__.__name__}")
+                time.sleep(5 * (i + 1))
     url = ("https://image.pollinations.ai/prompt/" + urllib.parse.quote(prompt) +
            f"?width=1080&height=1920&model=flux&nologo=true&seed={seed}")
-    dest = work / f"v{n}.jpg"
-    if get(url, dest, tries=4, timeout=240):
+    params = {}
+    if os.environ.get("POLLINATIONS_TOKEN"):
+        params["token"] = os.environ["POLLINATIONS_TOKEN"]
+    if get(url, dest, tries=3, timeout=240, params=params):
         return dest
     return None
 
