@@ -26,7 +26,20 @@ jobs:
           TTL_BUFFER_API: ${{ secrets.TTL_BUFFER_API }}
           TBH_BUFFER_API: ${{ secrets.TBH_BUFFER_API }}
           TTT_BUFFER_API: ${{ secrets.TTT_BUFFER_API }}
-        run: python study/study.py
+        run: '[ -f study/out/report.json ] || python study/study.py'
+      - name: Thumbnails
+        run: |
+          python - <<'PY'
+          import json, urllib.request
+          r = json.load(open("study/out/report.json"))
+          for n, x in r.items():
+              vids = sorted(x.get("videos", []), key=lambda v: -(v.get("views") or 0))
+              for v in vids[:5] + [v for v in vids if v["tab"] == "shorts"][:3]:
+                  try:
+                      urllib.request.urlretrieve(f"https://i.ytimg.com/vi/{v['id']}/hqdefault.jpg", f"study/out/{n}-{v['id']}.jpg")
+                  except Exception as e:
+                      print(n, v["id"], e)
+          PY
       - name: Save
         if: always()
         run: |
