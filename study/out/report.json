@@ -1,0 +1,1227 @@
+{
+  "the-theology-lab": {
+    "channel_fields": [
+      "id",
+      "avatar",
+      "descriptor",
+      "displayName",
+      "externalLink",
+      "hasActiveMemberDevice",
+      "isDisconnected",
+      "isLocked",
+      "isNew",
+      "isQueuePaused",
+      "name",
+      "organizationId",
+      "service",
+      "serviceId",
+      "showTrendingTopicSuggestions",
+      "timezone",
+      "type",
+      "createdAt",
+      "updatedAt"
+    ],
+    "orgs": [
+      {
+        "id": "6b25385df161f0e7aa4fb8b3",
+        "name": "My organization"
+      }
+    ],
+    "channels": [
+      {
+        "id": "6b253a3fb77058c0400fd1fa",
+        "avatar": "https://buffer-channel-avatars-bucket.s3.amazonaws.com/6b253a3fb77058c0400fd1fa_1797601855491",
+        "descriptor": "TikTok Account",
+        "displayName": "_bible.facts101_",
+        "externalLink": "https://tiktok.com/@_bible.facts101_",
+        "hasActiveMemberDevice": false,
+        "isDisconnected": false,
+        "isLocked": false,
+        "isNew": false,
+        "isQueuePaused": false,
+        "name": "_bible.facts101_",
+        "organizationId": "6b25385df161f0e7aa4fb8b3",
+        "service": "tiktok",
+        "serviceId": "_000WZhQrWE_ZyiQRyBqP953N6p74RlTD99_",
+        "showTrendingTopicSuggestions": true,
+        "timezone": "Asia/Karachi",
+        "type": "account",
+        "createdAt": "2026-12-18T13:50:55.291Z",
+        "updatedAt": "2026-12-18T13:50:55.290Z"
+      },
+      {
+        "id": "6b2539cdb77058c0400fcdda",
+        "avatar": "https://buffer-channel-avatars-bucket.s3.amazonaws.com/6b2539cdb77058c0400fcdda_1797601741311",
+        "descriptor": "Instagram Professional Account",
+        "displayName": "thetheologylab2026",
+        "externalLink": "https://instagram.com/thetheologylab2026",
+        "hasActiveMemberDevice": false,
+        "isDisconnected": false,
+        "isLocked": false,
+        "isNew": false,
+        "isQueuePaused": false,
+        "name": "thetheologylab2026",
+        "organizationId": "6b25385df161f0e7aa4fb8b3",
+        "service": "instagram",
+        "serviceId": "17841414173677313",
+        "showTrendingTopicSuggestions": true,
+        "timezone": "Asia/Karachi",
+        "type": "business",
+        "createdAt": "2026-12-18T13:49:01.052Z",
+        "updatedAt": "2026-12-18T13:49:01.051Z"
+      },
+      {
+        "id": "6b25387bb77058c0400fc0d1",
+        "avatar": "https://yt3.ggpht.com/erKtMoBchwQZka3Z8SwHto5bR0CaNFTFocReI-N8ujhqh52EpuXBpLcvnMcq_eqmh83Lz6XEwQ=s88-c-k-c0x00ffffff-no-rj",
+        "descriptor": "YouTube Channel",
+        "displayName": "Holy Heat Daily",
+        "externalLink": "https://www.youtube.com/channel/UCP87Wm5Yd_7HVJVoGer6i7w",
+        "hasActiveMemberDevice": false,
+        "isDisconnected": false,
+        "isLocked": false,
+        "isNew": false,
+        "isQueuePaused": false,
+        "name": "Holy Heat Daily",
+        "organizationId": "6b25385df161f0e7aa4fb8b3",
+        "service": "youtube",
+        "serviceId": "UCP87Wm5Yd_7HVJVoGer6i7w",
+        "showTrendingTopicSuggestions": true,
+        "timezone": "Asia/Karachi",
+        "type": "channel",
+        "createdAt": "2026-12-18T13:43:23.725Z",
+        "updatedAt": "2026-12-18T13:43:23.724Z"
+      }
+    ],
+    "yt_channel": {
+      "channel": "Holy Heat Daily",
+      "channel_id": "UCP87Wm5Yd_7HVJVoGer6i7w",
+      "uploader_id": "@HolyHeatDaily-l5g",
+      "channel_follower_count": null,
+      "description": "Holy Heat Daily is dedicated to dissecting biblical stories and uncovering the fascinating facts often missed in a casual reading. Whether you are a theology nerd, a history buff, or just curious about the ancient world, this channel is designed to help you understand what the Bible says and why it matters.\n\nWhat you’ll find here:\n\nBiblical Deep Dives: Exploring the cultural context behind famous stories.\n\nTheology Explained: Breaking down complex concepts into plain English.\n\nFact vs. Fiction: Examining archaeology and history to separate myth from truth.\n\nJoin us as we put faith under the microscope. Subscribe for new experiments in theology every week!\n",
+      "channel_url": "https://www.youtube.com/channel/UCP87Wm5Yd_7HVJVoGer6i7w"
+    },
+    "yt_errors": [
+      "https://www.youtube.com/channel/UCP87Wm5Yd_7HVJVoGer6i7w/shorts: ERROR: [youtube:tab] UCP87Wm5Yd_7HVJVoGer6i7w: This channel does not have a shorts tab\n"
+    ],
+    "videos": [
+      {
+        "tab": "videos",
+        "id": "9tviOFSiWic",
+        "title": "Why The 4 Gospels Are Different? | One Jesus, Four Perspectives | Why We Need All 4 Gospels",
+        "views": 41,
+        "duration": 880
+      },
+      {
+        "tab": "videos",
+        "id": "kZ5KkaDTXWQ",
+        "title": "The Story Didn't End At The Cross | What Happened After The Empty Tomb? | The Disciples Beat Fear",
+        "views": 35,
+        "duration": 655
+      },
+      {
+        "tab": "videos",
+        "id": "tCLODFyc3J0",
+        "title": "Stop Waiting For A Special Calling | You Don't Have To Be A Missionary | Jesus Teachings | Bible",
+        "views": 29,
+        "duration": 612
+      },
+      {
+        "tab": "videos",
+        "id": "j6fpNA_vnqU",
+        "title": "What \"The Word\" Actually Means | How God Spoke The World Into Being | Why John Called Him \"The Word\"",
+        "views": 132,
+        "duration": 803
+      },
+      {
+        "tab": "videos",
+        "id": "2nvQSEn_NSk",
+        "title": "Why We Know He Is Alive | The Empty Tomb Is Not A Myth | The Proof That Changed History",
+        "views": 43,
+        "duration": 661
+      },
+      {
+        "tab": "videos",
+        "id": "3-8McPcYHs0",
+        "title": "The Only Way To Save Us | Why God Couldn't Just Forgive? Why The Cross Was Necessary?",
+        "views": 70,
+        "duration": 679
+      },
+      {
+        "tab": "videos",
+        "id": "c5QCjl7M3Ts",
+        "title": "Why Jesus Chose Bread And Wine | The Hidden Meaning Of Communion | From Passover To The Cross",
+        "views": 914,
+        "duration": 661
+      },
+      {
+        "tab": "videos",
+        "id": "xFz5gh8MxF0",
+        "title": "Stop Seeing Him As Just A Man | Why Moses And Elijah Returned | Human Teacher vs. Divine King",
+        "views": 69,
+        "duration": 715
+      },
+      {
+        "tab": "videos",
+        "id": "edeb6EQ4nIA",
+        "title": "Stop Making The Mistake Religious People Make | Here's Why Jesus Warned The \"Good\" Guys?",
+        "views": 99,
+        "duration": 647
+      },
+      {
+        "tab": "videos",
+        "id": "RwJNZLgXmCo",
+        "title": "What Jesus' Miracles Actually Mean For You | Why Jesus Really Healed The Sick | The Hidden Promise",
+        "views": 48,
+        "duration": 756
+      },
+      {
+        "tab": "videos",
+        "id": "NHG6jk6OoBc",
+        "title": "The Prodigal Son: It’s About the Older Brother | The \"Good\" Son Was Actually Lost",
+        "views": 68,
+        "duration": 717
+      },
+      {
+        "tab": "videos",
+        "id": "FIsSSCy6GmA",
+        "title": "Why Parables Confuse You | The Secret of The Sower: Truth Hidden In Plain Sight",
+        "views": 30,
+        "duration": 707
+      },
+      {
+        "tab": "videos",
+        "id": "qM7LHDjMgbk",
+        "title": "The Speech That Changed History | How To Live A Blessed Life  | The Greatest Sermon Ever Preached",
+        "views": 36,
+        "duration": 674
+      },
+      {
+        "tab": "videos",
+        "id": "J1N8FlSbZY8",
+        "title": "STOP TRYING TO ESCAPE EARTH | Heaven Is Not The End Goal",
+        "views": 24,
+        "duration": 738
+      },
+      {
+        "tab": "videos",
+        "id": "8r7JtLI0Ypw",
+        "title": "How To Make Better Life Decisions (The Biblical \"Wisdom Triangle\") | Biblical Exploration",
+        "views": 112,
+        "duration": 600
+      },
+      {
+        "tab": "videos",
+        "id": "cbsriBc-vhY",
+        "title": "The fear of the Lord is the beginning of wisdom. | Biblical Exploration",
+        "views": 55,
+        "duration": 688
+      },
+      {
+        "tab": "videos",
+        "id": "ncDYYJNpcMo",
+        "title": "Who is \"The Satan\" in Job? (The Truth About Ha-Satan) | Biblical Exploration",
+        "views": 33,
+        "duration": 530
+      },
+      {
+        "tab": "videos",
+        "id": "mjbS0KuVp3Q",
+        "title": "Weaponize Your Praise: The Neuroscience of Hallelujah (Psalms) | Biblical Exploration",
+        "views": 42,
+        "duration": 479
+      },
+      {
+        "tab": "videos",
+        "id": "XWYGlYXYAFw",
+        "title": "What the Bible Actually Says About Money: The Truth About Wealth & Debt | Life based on Bible",
+        "views": 52,
+        "duration": 678
+      },
+      {
+        "tab": "videos",
+        "id": "GEHeulpyNLw",
+        "title": "God’s Response to Job: \"Where Were You?\" | Decoding the symbolism of Behemoth and Leviathan | Bible",
+        "views": 47,
+        "duration": 737
+      },
+      {
+        "tab": "videos",
+        "id": "xtTAo4eON9U",
+        "title": "Why You Feel Like You're \"Running Out of Time\" (Ecclesiastes 3) | Biblical Exploration",
+        "views": 117,
+        "duration": 348
+      },
+      {
+        "tab": "videos",
+        "id": "6aLp6Y9m0jM",
+        "title": "The Most Famous Poem in History: A Verse by Verse Study of Psalm 23 | Biblical Exploration",
+        "views": 46,
+        "duration": 613
+      },
+      {
+        "tab": "videos",
+        "id": "jD2Xvxfpna4",
+        "title": "The Two Voices Fighting For Your Soul (Proverbs 1-9) | Biblical Exploration",
+        "views": 12,
+        "duration": 618
+      },
+      {
+        "tab": "videos",
+        "id": "vCdesK9e_58",
+        "title": "Is the Bible Too \"R-Rated\"? The Truth About Song of Solomon | Biblical Exploration",
+        "views": 53,
+        "duration": 520
+      },
+      {
+        "tab": "videos",
+        "id": "T4Tvx-YemGw",
+        "title": "Is Life Meaningless? Why the Bible's Most \"Depressing\" Book is Freeing | Biblical Exploration",
+        "views": 126,
+        "duration": 593
+      },
+      {
+        "tab": "videos",
+        "id": "ITgra6ynLSU",
+        "title": "Why Does God Allow Suffering? The Shocking Truth (Book of Job) | Biblical Exploration",
+        "views": 61,
+        "duration": 654
+      },
+      {
+        "tab": "videos",
+        "id": "Jw8lCWHM0oY",
+        "title": "Solomon's \"Cheat Code\": The Ancient Path to Success & Peace | Biblical Exploration",
+        "views": 296,
+        "duration": 485
+      },
+      {
+        "tab": "videos",
+        "id": "ikpoGE-_i_I",
+        "title": "Is It Sinful to Be Angry at God? (The Lost Art of Lament) | Biblical Exploration",
+        "views": 91,
+        "duration": 698
+      },
+      {
+        "tab": "videos",
+        "id": "UN2qxsk5-d4",
+        "title": "The Book Jesus Quoted Most: The Shocking Message of Deuteronomy | Science Explained",
+        "views": 68,
+        "duration": 666
+      },
+      {
+        "tab": "videos",
+        "id": "xoQL3rH5kGI",
+        "title": "Why You Feel Like You're Wandering In Circles (The Spiritual Root) | Biblical Exploration",
+        "views": 35,
+        "duration": 777
+      },
+      {
+        "tab": "videos",
+        "id": "Yt3pagDuJgY",
+        "title": "The Shocking Truth About Leviticus: It’s Actually About Grace | Biblical Exploration",
+        "views": 43,
+        "duration": 645
+      },
+      {
+        "tab": "videos",
+        "id": "sPUfnLTAl9g",
+        "title": "Why God Gave Strict Blueprints: The Tabernacle Explained | Biblical Exploration",
+        "views": 55,
+        "duration": 691
+      },
+      {
+        "tab": "videos",
+        "id": "3gxjtQ6jfSY",
+        "title": "Did Jesus Abolish the 10 Commandments? The Shocking Truth | Biblical Exploration",
+        "views": 29,
+        "duration": 652
+      },
+      {
+        "tab": "videos",
+        "id": "Gc85Dq8aztQ",
+        "title": "The Shocking Truth Behind \"Let My People Go\" (Exodus Explained) | Biblical Exploration",
+        "views": 166,
+        "duration": 543
+      },
+      {
+        "tab": "videos",
+        "id": "YEtSsOJ9i6o",
+        "title": "From Pit to Palace: Why God Allows Suffering (The Joseph Story) | Biblical Exploration",
+        "views": 49,
+        "duration": 858
+      },
+      {
+        "tab": "videos",
+        "id": "CIse77ouf5g",
+        "title": "Why God Chose a Cheat: The Shocking Truth of Jacob & Esau | Biblical Exploration",
+        "views": 49,
+        "duration": 609
+      },
+      {
+        "tab": "videos",
+        "id": "CXFkRmPBiF0",
+        "title": "Child Sacrifice? The Truth Behind Abraham’s Test | The Sacrifice of Isaac | Biblical Exploration",
+        "views": 84,
+        "duration": 633
+      },
+      {
+        "tab": "videos",
+        "id": "6ZQJdOv9b8Y",
+        "title": "Why God Chose One Man to Save the World: The Abraham Solution | Biblical Exploration",
+        "views": 82,
+        "duration": 575
+      },
+      {
+        "tab": "videos",
+        "id": "zxotmqaC5Wk",
+        "title": "Noah’s Flood: The \"Heart Breaking Sequel\" to Genesis 1 Nobody Talks About | Biblical Exploration",
+        "views": 84,
+        "duration": 589
+      },
+      {
+        "tab": "videos",
+        "id": "YENhVlsIjbs",
+        "title": "Why Is The World Broken? The Shocking Truth of Genesis 3 | Biblical Exploration",
+        "views": 135,
+        "duration": 702
+      },
+      {
+        "tab": "videos",
+        "id": "xc7rfZQ6ajI",
+        "title": "The True Meaning of \"Image of God\" | It’s a Job Description",
+        "views": 110,
+        "duration": 598
+      },
+      {
+        "tab": "videos",
+        "id": "jhpR9QAsGjI",
+        "title": "Creation: It’s Not What You Think (Genesis 1) | The Secret of Genesis 1 Revealed",
+        "views": 629,
+        "duration": 571
+      },
+      {
+        "tab": "videos",
+        "id": "gq21QMqgnBc",
+        "title": "He Lost EVERYTHING. What Happened Next? | The Story of Job | Faith, Love, Steadfastness | BibleStory",
+        "views": 141,
+        "duration": 273
+      }
+    ],
+    "video_details": [
+      {
+        "id": "c5QCjl7M3Ts",
+        "error": "ERROR: [youtube] c5QCjl7M3Ts: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+      },
+      {
+        "id": "jhpR9QAsGjI",
+        "error": "ERROR: [youtube] jhpR9QAsGjI: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+      },
+      {
+        "id": "Jw8lCWHM0oY",
+        "error": "ERROR: [youtube] Jw8lCWHM0oY: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+      },
+      {
+        "id": "Gc85Dq8aztQ",
+        "error": "ERROR: [youtube] Gc85Dq8aztQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+      },
+      {
+        "id": "gq21QMqgnBc",
+        "error": "ERROR: [youtube] gq21QMqgnBc: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+      },
+      {
+        "id": "YENhVlsIjbs",
+        "error": "ERROR: [youtube] YENhVlsIjbs: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+      },
+      {
+        "id": "j6fpNA_vnqU",
+        "error": "ERROR: [youtube] j6fpNA_vnqU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+      },
+      {
+        "id": "T4Tvx-YemGw",
+        "error": "ERROR: [youtube] T4Tvx-YemGw: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+      },
+      {
+        "id": "9tviOFSiWic",
+        "error": "ERROR: [youtube] 9tviOFSiWic: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+      },
+      {
+        "id": "kZ5KkaDTXWQ",
+        "error": "ERROR: [youtube] kZ5KkaDTXWQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+      },
+      {
+        "id": "tCLODFyc3J0",
+        "error": "ERROR: [youtube] tCLODFyc3J0: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+      }
+    ]
+  },
+  "the-better-habit": {
+    "channel_fields": [
+      "id",
+      "avatar",
+      "descriptor",
+      "displayName",
+      "externalLink",
+      "hasActiveMemberDevice",
+      "isDisconnected",
+      "isLocked",
+      "isNew",
+      "isQueuePaused",
+      "name",
+      "organizationId",
+      "service",
+      "serviceId",
+      "showTrendingTopicSuggestions",
+      "timezone",
+      "type",
+      "createdAt",
+      "updatedAt"
+    ],
+    "orgs": [
+      {
+        "id": "6b253ba5299958a77c545837",
+        "name": "My organization"
+      }
+    ],
+    "channels": [
+      {
+        "id": "6b253ecfb77058c040102da8",
+        "avatar": "https://buffer-channel-avatars-bucket.s3.amazonaws.com/6b253ecfb77058c040102da8_1797603023946",
+        "descriptor": "TikTok Account",
+        "displayName": "user5394061995827",
+        "externalLink": "https://tiktok.com/@user5394061995827",
+        "hasActiveMemberDevice": false,
+        "isDisconnected": false,
+        "isLocked": false,
+        "isNew": false,
+        "isQueuePaused": false,
+        "name": "user5394061995827",
+        "organizationId": "6b253ba5299958a77c545837",
+        "service": "tiktok",
+        "serviceId": "_000Qh4c9uDCAJSMmcV4IFynWqQ9juUMGaEm",
+        "showTrendingTopicSuggestions": true,
+        "timezone": "Asia/Karachi",
+        "type": "account",
+        "createdAt": "2026-12-18T14:10:23.745Z",
+        "updatedAt": "2026-12-18T14:10:23.743Z"
+      },
+      {
+        "id": "6b253decb77058c040101b92",
+        "avatar": "https://buffer-channel-avatars-bucket.s3.amazonaws.com/6b253decb77058c040101b92_1797602796893",
+        "descriptor": "Instagram Professional Account",
+        "displayName": "thebetterhabit1",
+        "externalLink": "https://instagram.com/thebetterhabit1",
+        "hasActiveMemberDevice": false,
+        "isDisconnected": false,
+        "isLocked": false,
+        "isNew": false,
+        "isQueuePaused": false,
+        "name": "thebetterhabit1",
+        "organizationId": "6b253ba5299958a77c545837",
+        "service": "instagram",
+        "serviceId": "17841479614027123",
+        "showTrendingTopicSuggestions": true,
+        "timezone": "Asia/Karachi",
+        "type": "business",
+        "createdAt": "2026-12-18T14:06:36.761Z",
+        "updatedAt": "2026-12-18T14:06:36.761Z"
+      },
+      {
+        "id": "6b253dc5b77058c0401017f1",
+        "avatar": "https://yt3.ggpht.com/D5Q4FoFHamAau5jgcagQlXQeOn_fDnM1EvpH2NTs2xJx0djAsrQvbPkSKFZHaBuY_NxVvc9t=s88-c-k-c0x00ffffff-no-rj",
+        "descriptor": "YouTube Channel",
+        "displayName": "The Better Habit",
+        "externalLink": "https://www.youtube.com/channel/UCJKLtByOUfUXBktbPVsHZAQ",
+        "hasActiveMemberDevice": false,
+        "isDisconnected": false,
+        "isLocked": false,
+        "isNew": false,
+        "isQueuePaused": false,
+        "name": "The Better Habit",
+        "organizationId": "6b253ba5299958a77c545837",
+        "service": "youtube",
+        "serviceId": "UCJKLtByOUfUXBktbPVsHZAQ",
+        "showTrendingTopicSuggestions": true,
+        "timezone": "Asia/Karachi",
+        "type": "channel",
+        "createdAt": "2026-12-18T14:05:57.224Z",
+        "updatedAt": "2026-12-18T14:05:57.224Z"
+      }
+    ],
+    "yt_channel": {
+      "channel": "The Better Habit",
+      "channel_id": "UCJKLtByOUfUXBktbPVsHZAQ",
+      "uploader_id": "@TheBetterHabit-l9v",
+      "channel_follower_count": null,
+      "description": "Hey there! Welcome to The Better Habit.\n\nWe all have things we want to change, whether it's waking up earlier, reading more, or just finding a little more peace in a chaotic world. But knowing what to do is easy; actually doing it is the hard part.\n\nThat is why I created The Better Habit: to document the journey of self-improvement and share the honest truth about what it takes to change your life. No perfect filters, just real progress.\n\nOn this channel, we explore:\n\nMindfulness and mental clarity.\n\nBuilding sustainable morning and evening routines.\n\nOvercoming procrastination and burnout.\n\nFinding balance in work and life.\n\nJoin our community of goal-getters and dreamers. Subscribe now, and let's make \"better\" our new normal.\n",
+      "channel_url": "https://www.youtube.com/channel/UCJKLtByOUfUXBktbPVsHZAQ"
+    },
+    "yt_errors": [
+      "https://www.youtube.com/channel/UCJKLtByOUfUXBktbPVsHZAQ/shorts: ERROR: [youtube:tab] UCJKLtByOUfUXBktbPVsHZAQ: This channel does not have a shorts tab\n"
+    ],
+    "videos": [
+      {
+        "tab": "videos",
+        "id": "ZsIzpItCDnA",
+        "title": "Clear Your Skin By Stopping This | Stop Drinking Cow's Milk | The Big Lie About Calcium",
+        "views": 3,
+        "duration": 600
+      },
+      {
+        "tab": "videos",
+        "id": "jnZvcVVgV9A",
+        "title": "Why You Need To Eat More Fungus | Sleep Pills vs. Reishi Mushroom | Start Replacing Pills With This",
+        "views": 14,
+        "duration": 534
+      },
+      {
+        "tab": "videos",
+        "id": "4uOwUyhD2LQ",
+        "title": "Stop Fearing Tofu And Soy Milk | The Truth About Soy And Hormones | Does Soy Actually Harm Men?",
+        "views": 22,
+        "duration": 567
+      },
+      {
+        "tab": "videos",
+        "id": "fchzYFHzCCU",
+        "title": "Stop Buying Fresh Berries | Why Frozen Is Actually Better | Fresh Fruit Is A Scam?",
+        "views": 15,
+        "duration": 544
+      },
+      {
+        "tab": "videos",
+        "id": "SJ5P42zAqv4",
+        "title": "Eat Fat To Lose Fat? The Brain Food You Are Missing | Stop Fearing This High Fat Snack",
+        "views": 8,
+        "duration": 716
+      },
+      {
+        "tab": "videos",
+        "id": "aEdFQVZ612o",
+        "title": "Stop Cooking Garlic Immediately | The 10 Minute Rule For Garlic | Unlock The Medicine In Garlic",
+        "views": 102,
+        "duration": 442
+      },
+      {
+        "tab": "videos",
+        "id": "5lszUvJGPSg",
+        "title": "Stop Eating Turmeric By Itself | Why Your Turmeric Is Useless: Add This Or It Doesn't Work",
+        "views": 44,
+        "duration": 592
+      },
+      {
+        "tab": "videos",
+        "id": "cs4gXp0FXxw",
+        "title": "Stop Buying Fake Olive Oil | Why Your Oil Is Actually Rancid - The Truth About \"Extra Virgin\"",
+        "views": 122,
+        "duration": 499
+      },
+      {
+        "tab": "videos",
+        "id": "hNivXHMmxPk",
+        "title": "Stop Cooking With This Oil | Is Canola Oil Actually Toxic? Throw Away Your Vegetable Oil",
+        "views": 12,
+        "duration": 649
+      },
+      {
+        "tab": "videos",
+        "id": "0gRAU_pghKc",
+        "title": "Stop Taking Probiotics | Take The Supplement You Actually Need | Probiotics Are A Waste Of Money",
+        "views": 6,
+        "duration": 563
+      },
+      {
+        "tab": "videos",
+        "id": "Rqr4ssCVk0A",
+        "title": "Stop Treating Anxiety In Your Head | 90% Of Serotonin Is Not In Your Brain",
+        "views": 7,
+        "duration": 587
+      },
+      {
+        "tab": "videos",
+        "id": "weOHORaB--w",
+        "title": "Is Cold Plunging BS? The Science of Dopamine & Brown Fat | Science Explained",
+        "views": 15,
+        "duration": 508
+      },
+      {
+        "tab": "videos",
+        "id": "zEpZTfA4osE",
+        "title": "Why 20 Mins in a Sauna Reduces Death by 40%Why 20 Mins in a Sauna Reduces Death by 40%",
+        "views": 21,
+        "duration": 402
+      },
+      {
+        "tab": "videos",
+        "id": "FdKIqRXaKD0",
+        "title": "Why Your Grip Strength Predicts Your Death (The #1 Biomarker) | Science Explained",
+        "views": 26,
+        "duration": 441
+      },
+      {
+        "tab": "videos",
+        "id": "0VtdAUpHJB4",
+        "title": "Why Slow Jogging Is Better Than HIIT For Longevity (Zone 2 Cardio) | Science Explained",
+        "views": 26,
+        "duration": 443
+      },
+      {
+        "tab": "videos",
+        "id": "KrUpBIoVLEg",
+        "title": "Sugar Feeds Cancer? The Controversial Science of the Warburg Effect",
+        "views": 20,
+        "duration": 563
+      },
+      {
+        "tab": "videos",
+        "id": "qOHTHm5m0tA",
+        "title": "Can You Actually Unclog Your Arteries? (Reversing Heart Disease) | Science Explained",
+        "views": 9,
+        "duration": 527
+      },
+      {
+        "tab": "videos",
+        "id": "u79a1LyTFec",
+        "title": "The \"Master Mineral\" 80% of People Are Missing (Magnesium Guide) | Science Explained",
+        "views": 13,
+        "duration": 560
+      },
+      {
+        "tab": "videos",
+        "id": "Kqi2ZizAWG0",
+        "title": "It’s Not a Vitamin! Why You Are D3 Deficient (& How to Fix It) | Science Explained",
+        "views": 6,
+        "duration": 563
+      },
+      {
+        "tab": "videos",
+        "id": "bTXAfHVFRU4",
+        "title": "Is Your Brain Shrinking? The Critical Omega-3 Ratio Explained | Science Explained",
+        "views": 10,
+        "duration": 544
+      },
+      {
+        "tab": "videos",
+        "id": "tOoLb78ImUg",
+        "title": "\"Inflammaging\": The Hidden Root of Cancer & Heart Disease | Science Explained",
+        "views": 10,
+        "duration": 455
+      },
+      {
+        "tab": "videos",
+        "id": "YgbDYYgvrp4",
+        "title": "Is Eating Protein All Day Aging You Faster? (mTOR vs. AMPK) | Science Explained",
+        "views": 104,
+        "duration": 409
+      },
+      {
+        "tab": "videos",
+        "id": "gpYoceTTWIA",
+        "title": "What Happens to Your Body After 16 Hours? (Fasting Explained) | Science Explained",
+        "views": 39,
+        "duration": 541
+      },
+      {
+        "tab": "videos",
+        "id": "f2ensVUWFbY",
+        "title": "Can You Actually Lengthen Your DNA? (The Telomere Effect) | Science Explained",
+        "views": 61,
+        "duration": 530
+      },
+      {
+        "tab": "videos",
+        "id": "eiPRuVEnBVM",
+        "title": "The Island Where People \"Forget to Die\" (Blue Zone Secrets) | Science Explained",
+        "views": 96,
+        "duration": 299
+      },
+      {
+        "tab": "videos",
+        "id": "bxM7wZHjAZE",
+        "title": "The Perfect \"Science-Based\" Day of Eating (Full Plan) | Science Explained",
+        "views": 13,
+        "duration": 327
+      },
+      {
+        "tab": "videos",
+        "id": "e8XO9ehwpAQ",
+        "title": "Stop Taking Multivitamins! The Truth About \"Expensive Urine\" | Science Explained",
+        "views": 22,
+        "duration": 498
+      },
+      {
+        "tab": "videos",
+        "id": "-a27HdtNIPA",
+        "title": "Stop Throwing Away the Yolk! The Truth About Eggs & Cholesterol | Science Explained",
+        "views": 41,
+        "duration": 462
+      },
+      {
+        "tab": "videos",
+        "id": "JurD-_zZlks",
+        "title": "Is Salt Actually Bad For You? The Truth About Sodium & Blood Pressure | Science Explained",
+        "views": 9,
+        "duration": 346
+      },
+      {
+        "tab": "videos",
+        "id": "uwF0Ij02Yc4",
+        "title": "Stop Fearing Fat! The Truth About Butter, Olive Oil & Heart Disease | Science Explained",
+        "views": 13,
+        "duration": 451
+      },
+      {
+        "tab": "videos",
+        "id": "lywcCXAhAIc",
+        "title": "95% of People Are Deficient in THIS (And It’s Not Protein) | Science Explained",
+        "views": 10,
+        "duration": 377
+      },
+      {
+        "tab": "videos",
+        "id": "eEp6V9K5B6Y",
+        "title": "Plant vs. Whey Protein: The Truth About Building Muscle | Science Explained",
+        "views": 28,
+        "duration": 508
+      },
+      {
+        "tab": "videos",
+        "id": "YW0HD3NyIYk",
+        "title": "The Protein Myth: Why 0.8g/kg is Destroying Your Muscle & Health | Science Explained",
+        "views": 132,
+        "duration": 519
+      },
+      {
+        "tab": "videos",
+        "id": "kJqksVDTTB8",
+        "title": "Stop Drinking Coffee First Thing in the Morning! (The 90 Minute Rule)",
+        "views": 18,
+        "duration": 336
+      },
+      {
+        "tab": "videos",
+        "id": "JCvkUsbVFmU",
+        "title": "The #1 Health Hack is Free: Why You Can't \"Catch Up\" on Sleep | Amount of Sleep (Science Explained)",
+        "views": 17,
+        "duration": 454
+      },
+      {
+        "tab": "videos",
+        "id": "G9kS02g3_wM",
+        "title": "Is Diet Coke Worse Than Water? | The Truth About Aspartame (Science Explained)",
+        "views": 98,
+        "duration": 532
+      },
+      {
+        "tab": "videos",
+        "id": "fAH-6tyh8sc",
+        "title": "Your Brain on Sugar vs. Cocaine: The Shocking Truth About Your Sugar Addiction (Science Explained)",
+        "views": 55,
+        "duration": 588
+      },
+      {
+        "tab": "videos",
+        "id": "9D-dEVDDsiQ",
+        "title": "Are You Drinking Too Much Water | Stop Drinking 8 Glasses a Day! (Science Explained)",
+        "views": 27,
+        "duration": 449
+      },
+      {
+        "tab": "videos",
+        "id": "LXgFJy1vusQ",
+        "title": "Stop Buying Detox Teas! Do This | The Truth About Cleanses & What Actually Works (Science Explained)",
+        "views": 43,
+        "duration": 556
+      }
+    ],
+    "video_details": [
+      {
+        "id": "YW0HD3NyIYk",
+        "error": "ERROR: [youtube] YW0HD3NyIYk: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+      },
+      {
+        "id": "cs4gXp0FXxw",
+        "error": "ERROR: [youtube] cs4gXp0FXxw: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+      },
+      {
+        "id": "YgbDYYgvrp4",
+        "error": "ERROR: [youtube] YgbDYYgvrp4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+      },
+      {
+        "id": "aEdFQVZ612o",
+        "error": "ERROR: [youtube] aEdFQVZ612o: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+      },
+      {
+        "id": "G9kS02g3_wM",
+        "error": "ERROR: [youtube] G9kS02g3_wM: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+      },
+      {
+        "id": "eiPRuVEnBVM",
+        "error": "ERROR: [youtube] eiPRuVEnBVM: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+      },
+      {
+        "id": "f2ensVUWFbY",
+        "error": "ERROR: [youtube] f2ensVUWFbY: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+      },
+      {
+        "id": "fAH-6tyh8sc",
+        "error": "ERROR: [youtube] fAH-6tyh8sc: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+      },
+      {
+        "id": "ZsIzpItCDnA",
+        "error": "ERROR: [youtube] ZsIzpItCDnA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+      },
+      {
+        "id": "jnZvcVVgV9A",
+        "error": "ERROR: [youtube] jnZvcVVgV9A: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+      },
+      {
+        "id": "4uOwUyhD2LQ",
+        "error": "ERROR: [youtube] 4uOwUyhD2LQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+      },
+      {
+        "id": "fchzYFHzCCU",
+        "error": "ERROR: [youtube] fchzYFHzCCU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+      }
+    ]
+  },
+  "tinkle-town-tales": {
+    "channel_fields": [
+      "id",
+      "avatar",
+      "descriptor",
+      "displayName",
+      "externalLink",
+      "hasActiveMemberDevice",
+      "isDisconnected",
+      "isLocked",
+      "isNew",
+      "isQueuePaused",
+      "name",
+      "organizationId",
+      "service",
+      "serviceId",
+      "showTrendingTopicSuggestions",
+      "timezone",
+      "type",
+      "createdAt",
+      "updatedAt"
+    ],
+    "orgs": [
+      {
+        "id": "6b253f1a1af7489ebde3d520",
+        "name": "My organization"
+      }
+    ],
+    "channels": [
+      {
+        "id": "6b254140b77058c040105466",
+        "avatar": "https://buffer-channel-avatars-bucket.s3.amazonaws.com/6b254140b77058c040105466_1797603649023",
+        "descriptor": "TikTok Account",
+        "displayName": "tinkle.town.tales",
+        "externalLink": "https://tiktok.com/@tinkle.town.tales",
+        "hasActiveMemberDevice": false,
+        "isDisconnected": false,
+        "isLocked": false,
+        "isNew": false,
+        "isQueuePaused": false,
+        "name": "tinkle.town.tales",
+        "organizationId": "6b253f1a1af7489ebde3d520",
+        "service": "tiktok",
+        "serviceId": "_000cYRGhrZDjFQUemNjU_8Dl-ZH7hSwe6J3",
+        "showTrendingTopicSuggestions": true,
+        "timezone": "Asia/Karachi",
+        "type": "account",
+        "createdAt": "2026-12-18T14:20:48.911Z",
+        "updatedAt": "2026-12-18T14:20:48.910Z"
+      },
+      {
+        "id": "6b253f9db77058c040103bf4",
+        "avatar": "https://buffer-channel-avatars-bucket.s3.amazonaws.com/6b253f9db77058c040103bf4_1797603229540",
+        "descriptor": "Instagram Professional Account",
+        "displayName": "tinkletowntales",
+        "externalLink": "https://instagram.com/tinkletowntales",
+        "hasActiveMemberDevice": false,
+        "isDisconnected": false,
+        "isLocked": false,
+        "isNew": false,
+        "isQueuePaused": false,
+        "name": "tinkletowntales",
+        "organizationId": "6b253f1a1af7489ebde3d520",
+        "service": "instagram",
+        "serviceId": "17841479729274200",
+        "showTrendingTopicSuggestions": true,
+        "timezone": "Asia/Karachi",
+        "type": "business",
+        "createdAt": "2026-12-18T14:13:49.397Z",
+        "updatedAt": "2026-12-18T14:13:49.396Z"
+      },
+      {
+        "id": "6b253f41b77058c0401035b8",
+        "avatar": "https://yt3.ggpht.com/0dKbojLDtOUp7pdjFFW0o08OlY8jg--brpR85PXkNK5ru9o9s0RAQNiNsk-0pbUEv0sJr-14IQ=s88-c-k-c0x00ffffff-no-rj",
+        "descriptor": "YouTube Channel",
+        "displayName": "Tinkletown Tales",
+        "externalLink": "https://www.youtube.com/channel/UClju5AhRQxKvwbPlp0XF8YQ",
+        "hasActiveMemberDevice": false,
+        "isDisconnected": false,
+        "isLocked": false,
+        "isNew": false,
+        "isQueuePaused": false,
+        "name": "Tinkletown Tales",
+        "organizationId": "6b253f1a1af7489ebde3d520",
+        "service": "youtube",
+        "serviceId": "UClju5AhRQxKvwbPlp0XF8YQ",
+        "showTrendingTopicSuggestions": true,
+        "timezone": "Asia/Karachi",
+        "type": "channel",
+        "createdAt": "2026-12-18T14:12:17.470Z",
+        "updatedAt": "2026-12-18T14:12:17.469Z"
+      }
+    ],
+    "yt_channel": {
+      "channel": "Tinkletown Tales",
+      "channel_id": "UClju5AhRQxKvwbPlp0XF8YQ",
+      "uploader_id": "@TinkletownTales",
+      "channel_follower_count": null,
+      "description": "Welcome to Tinkletown Tales, a magical place where every story holds a special secret! ✨📖\n\nHere in Tinkletown, we believe that the best way to learn is by having fun. Our channel is dedicated to creating short stories and rhyming poems featuring a cast of adorable cartoon characters. From Zippy & Barnaby in the woods to Gerry the Giraffe on the plains, every citizen of Tinkletown has a tale to tell.\n\nOur videos are designed to entertain your little ones while hiding everyday life lessons inside the fun. Whether it’s learning to share, finding courage, or understanding emotions, we make growing up a little bit easier and a lot more colorful.\n\nWhat you’ll find in Tinkletown:\n\n🌟 Original Rhymes: Catchy poems that are easy to remember.\n\n🐾 Cute Characters: Friends your kids will love to watch.\n\n❤️ Hidden Lessons: Gentle morals about kindness, patience, and self-love.\n\nSubscribe to join the community and let’s discover the magic of learning together!\n",
+      "channel_url": "https://www.youtube.com/channel/UClju5AhRQxKvwbPlp0XF8YQ"
+    },
+    "videos": [
+      {
+        "tab": "videos",
+        "id": "XoBfjY6vttE",
+        "title": "Milo Wants That Tail 🐒😒 #Jealousy #Gratitude #TinkletownTales #Kids",
+        "views": 18,
+        "duration": 114
+      },
+      {
+        "tab": "videos",
+        "id": "QTNh5KYHfoM",
+        "title": "Luna Sees the Sun! The Moon’s Daytime Adventure | Magical Bedtime Story about Belonging",
+        "views": 95,
+        "duration": 181
+      },
+      {
+        "tab": "shorts",
+        "id": "8XJyScriufY",
+        "title": "The Bear Who Wouldn't Share: Benny’s Sticky Lesson  #tinkletowntales #bedtimestories #animation",
+        "views": null,
+        "duration": null
+      },
+      {
+        "tab": "shorts",
+        "id": "pktHpHhjiJc",
+        "title": "Benny Fixes It 🦫🔨 #Apology #Responsibility #TinkletownTales #Kids",
+        "views": null,
+        "duration": null
+      },
+      {
+        "tab": "shorts",
+        "id": "jCARFcf9-xI",
+        "title": "Tessa’s Whispering Words 🦜🤫 #Gossip #KindWords #TinkletownTales #Kids",
+        "views": null,
+        "duration": null
+      },
+      {
+        "tab": "shorts",
+        "id": "CtjF8yzhxXY",
+        "title": "Rory Rhino in Line 🦏🛑 #Patience #TakingTurns #TinkletownTales #Kids",
+        "views": null,
+        "duration": null
+      },
+      {
+        "tab": "shorts",
+        "id": "Wv5IndqdBCo",
+        "title": "Callie the Caterpillar Changes 🐛🦋 #Change #Growth #TinkletownTales #Nature",
+        "views": null,
+        "duration": null
+      },
+      {
+        "tab": "shorts",
+        "id": "ZkzP-844URA",
+        "title": "Penny Pig’s Magic Word 🐷✨ #Manners #Politeness #TinkletownTales #Kids",
+        "views": null,
+        "duration": null
+      },
+      {
+        "tab": "shorts",
+        "id": "yYCL4I-4jb8",
+        "title": "Spencer the Spider’s Web 🕷️🎨 #Don'tJudge #Kindness #TinkletownTales #Inclusion",
+        "views": null,
+        "duration": null
+      },
+      {
+        "tab": "shorts",
+        "id": "fFjiz9krCJ0",
+        "title": "Rigby Raccoon Cleans Up 🦝🧹 #Responsibility #CleanUp #TinkletownTales",
+        "views": null,
+        "duration": null
+      },
+      {
+        "tab": "shorts",
+        "id": "x43aAsmgMsc",
+        "title": "Gus the Grumpy Goat 🐐🌧️ #Gratitude #Positivity #TinkletownTales #Kids",
+        "views": null,
+        "duration": null
+      },
+      {
+        "tab": "shorts",
+        "id": "mM7uhOluD9M",
+        "title": "Harry Shares a Treat 🐹🍓 #SharingIsCaring #Generosity #TinkletownTales",
+        "views": null,
+        "duration": null
+      },
+      {
+        "tab": "shorts",
+        "id": "KivKPML6s1A",
+        "title": "Ollie’s Busy Arms 🐙🛑 #SlowingDown #StressRelief #TinkletownTales #Kids",
+        "views": null,
+        "duration": null
+      },
+      {
+        "tab": "shorts",
+        "id": "SP0RJPGFshQ",
+        "title": "Fiona’s Heavy Lie 🦊🤥 #Honesty #TellingTheTruth #TinkletownTales #Kids",
+        "views": null,
+        "duration": null
+      },
+      {
+        "tab": "shorts",
+        "id": "b6LIHzjuiZA",
+        "title": "Daisy’s Wobbly Ballet 🩰🦆 #Practice #GrowthMindset #TinkletownTales #Dance",
+        "views": null,
+        "duration": null
+      },
+      {
+        "tab": "shorts",
+        "id": "Xk2l1zzcPfU",
+        "title": "Dante’s Fire Breath 🔥😤 #AngerManagement #CalmDown #TinkletownTales #Kids",
+        "views": null,
+        "duration": null
+      },
+      {
+        "tab": "shorts",
+        "id": "LrUytQ4NkUI",
+        "title": "The Lion Who Roared Too Loud: Leo’s Gentle Lesson | Kids Story About Kindness",
+        "views": null,
+        "duration": null
+      },
+      {
+        "tab": "shorts",
+        "id": "QZN81PBMkWA",
+        "title": "The Ruined Picnic? Bella Badger Finds Joy in the Rain | Kids Story About Flexibility",
+        "views": null,
+        "duration": null
+      },
+      {
+        "tab": "shorts",
+        "id": "FxuhuNHHCHo",
+        "title": "Too Spiky to Hug? Hank the Hedgehog’s Special Gift | Kids Story About Self-Worth #KidsStories",
+        "views": null,
+        "duration": null
+      },
+      {
+        "tab": "shorts",
+        "id": "ISuowFCA9bw",
+        "title": "Camo the Chameleon’s Superpower: Why Being Different is Good | Kids Story About Self-Love",
+        "views": null,
+        "duration": null
+      },
+      {
+        "tab": "shorts",
+        "id": "gLn4XS-_rz8",
+        "title": "Too Heavy for One! Andy the Ant Learns to Ask for Help | Kids Teamwork Story",
+        "views": null,
+        "duration": null
+      },
+      {
+        "tab": "shorts",
+        "id": "xU9RBXg8GOk",
+        "title": "The Penguin Who Was Scared to Swim: Pip’s Brave Splash | Kids Story About Courage",
+        "views": null,
+        "duration": null
+      },
+      {
+        "tab": "shorts",
+        "id": "rs5zdSsH27A",
+        "title": "The Firefly Who Wouldn't Sleep: Flicker’s Important Lesson | Kids Story About Rest",
+        "views": null,
+        "duration": null
+      },
+      {
+        "tab": "shorts",
+        "id": "O0ArUHC2fSg",
+        "title": "The Turtle Who Never Gave Up: Tumble’s Steep Climb | Kids Story About Perseverance",
+        "views": null,
+        "duration": null
+      },
+      {
+        "tab": "shorts",
+        "id": "Hmr0udQ1w6A",
+        "title": "The Cloud Who Wouldn't Rain: Nimbus’s Emotional Lesson | Kids Story About Feelings",
+        "views": null,
+        "duration": null
+      },
+      {
+        "tab": "shorts",
+        "id": "rkgMN7h_L1Y",
+        "title": "The Loudest Parrot in the Jungle: Percy’s Important Lesson | Fun Story for Kids About Listening",
+        "views": null,
+        "duration": null
+      },
+      {
+        "tab": "shorts",
+        "id": "EAp6EkjOnYU",
+        "title": "The Tugboat Who Wanted Wheels: Barnaby’s Big Mistake | Story About Belonging #kidsstories #cartoon",
+        "views": null,
+        "duration": null
+      },
+      {
+        "tab": "shorts",
+        "id": "9GnWUj9_0zA",
+        "title": "Gerry the Giraffe's Amazing Discovery | Inspiring Animated Story for Kids",
+        "views": null,
+        "duration": null
+      },
+      {
+        "tab": "shorts",
+        "id": "-7UPDVm9Pa4",
+        "title": "The Great Glitter-Berry Hunt | A Story About Patience & Mindfulness for Kids",
+        "views": null,
+        "duration": null
+      }
+    ],
+    "video_details": [
+      {
+        "id": "QTNh5KYHfoM",
+        "error": "ERROR: [youtube] QTNh5KYHfoM: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+      },
+      {
+        "id": "XoBfjY6vttE",
+        "error": "ERROR: [youtube] XoBfjY6vttE: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+      },
+      {
+        "id": "8XJyScriufY",
+        "error": "ERROR: [youtube] 8XJyScriufY: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+      },
+      {
+        "id": "pktHpHhjiJc",
+        "error": "ERROR: [youtube] pktHpHhjiJc: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+      },
+      {
+        "id": "jCARFcf9-xI",
+        "error": "ERROR: [youtube] jCARFcf9-xI: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+      },
+      {
+        "id": "CtjF8yzhxXY",
+        "error": "ERROR: [youtube] CtjF8yzhxXY: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+      },
+      {
+        "id": "Wv5IndqdBCo",
+        "error": "ERROR: [youtube] Wv5IndqdBCo: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+      },
+      {
+        "id": "ZkzP-844URA",
+        "error": "ERROR: [youtube] ZkzP-844URA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+      }
+    ]
+  }
+}
