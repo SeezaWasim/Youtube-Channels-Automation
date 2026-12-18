@@ -1,0 +1,497 @@
+{
+  "account": "The Better Habit",
+  "updated": "2026-12-18T15:57:04+00:00",
+  "channels": [
+    {
+      "id": "6b253ecfb77058c040102da8",
+      "name": "user5394061995827",
+      "service": "tiktok"
+    },
+    {
+      "id": "6b253decb77058c040101b92",
+      "name": "thebetterhabit1",
+      "service": "instagram"
+    },
+    {
+      "id": "6b253dc5b77058c0401017f1",
+      "name": "The Better Habit",
+      "service": "youtube"
+    }
+  ],
+  "youtube": {
+    "subscribers": null,
+    "long_videos": 39,
+    "long_video_views": 1337
+  },
+  "scheduled_posts": 0,
+  "posts": [
+    {
+      "service": "youtube",
+      "sentAt": "2026-02-25T06:57:21.000Z",
+      "link": "https://www.youtube.com/watch?v=ZsIzpItCDnA",
+      "text_start": "MOST HUMANS WERE NEVER MEANT TO DIGEST COW'S MILK.\nLearn how dropping this one d",
+      "metrics": {
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 3
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-02-22T02:05:09.000Z",
+      "link": "https://www.youtube.com/watch?v=jnZvcVVgV9A",
+      "text_start": "MUSHROOMS ARE NOT VEGETABLES; THEY ARE MEDICAL FUNGI.\nLearn how replacing your n",
+      "metrics": {
+        "reactions": 3,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 14
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-02-20T23:17:56.000Z",
+      "link": "https://www.youtube.com/watch?v=4uOwUyhD2LQ",
+      "text_start": "EATING SOY DOES NOT DESTROY YOUR TESTOSTERONE.\nLearn the truth about plant hormo",
+      "metrics": {
+        "reactions": 3,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 22
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-02-19T18:25:27.000Z",
+      "link": "https://www.youtube.com/watch?v=fchzYFHzCCU",
+      "text_start": "FRESH BERRIES ARE DYING BEFORE YOU EAT THEM.\nDiscover why the freezer aisle migh",
+      "metrics": {
+        "reactions": 4,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 15
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-02-17T21:52:02.000Z",
+      "link": "https://www.youtube.com/watch?v=SJ5P42zAqv4",
+      "text_start": "YOU AREN'T ABSORBING ALL THE CALORIES IN NUTS.\nLearn why the \"Food Matrix\" allow",
+      "metrics": {
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 8
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-02-17T05:29:01.000Z",
+      "link": "https://www.youtube.com/watch?v=aEdFQVZ612o",
+      "text_start": "COOKING GARLIC INSTANTLY DESTROYS THE MEDICINE.\nLearn the simple \"Chop and Stop\"",
+      "metrics": {
+        "reactions": 3,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 102
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-02-10T20:38:44.000Z",
+      "link": "https://www.youtube.com/watch?v=5lszUvJGPSg",
+      "text_start": "TURMERIC IS USELESS IF YOU EAT IT WRONG. Learn the 2-second kitchen hack that un",
+      "metrics": {
+        "reactions": 3,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 44
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-02-09T05:32:40.000Z",
+      "link": "https://www.youtube.com/watch?v=cs4gXp0FXxw",
+      "text_start": "YOUR OLIVE OIL MIGHT BE FAKE \"INDUSTRIAL\" SLUDGE. Learn the 2-second taste test ",
+      "metrics": {
+        "reactions": 6,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 122
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-02-08T03:08:57.000Z",
+      "link": "https://www.youtube.com/watch?v=hNivXHMmxPk",
+      "text_start": "YOUR COOKING OIL MIGHT BE INFLAMING YOUR ENTIRE BODY. Discover the truth about O",
+      "metrics": {
+        "reactions": 3,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 12
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-02-05T01:27:33.000Z",
+      "link": "https://www.youtube.com/watch?v=0gRAU_pghKc",
+      "text_start": "YOUR PROBIOTICS ARE STARVING TO DEATH. Learn the difference between \"The Bugs\" a",
+      "metrics": {
+        "reactions": 3,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 6
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-02-03T17:59:46.000Z",
+      "link": "https://www.youtube.com/watch?v=Rqr4ssCVk0A",
+      "text_start": "YOUR BRAIN IS NOT IN CONTROL OF YOUR MOOD. Learn how to hack the Vagus Nerve to ",
+      "metrics": {
+        "reactions": 3,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 7
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-02-02T01:30:23.000Z",
+      "link": "https://www.youtube.com/watch?v=weOHORaB--w",
+      "text_start": "It seems like everyone on the internet is jumping into freezing tubs of water. B",
+      "metrics": {
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 15
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-02-01T01:10:19.000Z",
+      "link": "https://www.youtube.com/watch?v=zEpZTfA4osE",
+      "text_start": "Is sitting in a hot room actually a workout? The science says yes.\n\nFor decades,",
+      "metrics": {
+        "reactions": 3,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 21
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-01-30T20:09:09.000Z",
+      "link": "https://www.youtube.com/watch?v=FdKIqRXaKD0",
+      "text_start": "Could a simple handshake predict how long you have left to live?\n\nIt sounds like",
+      "metrics": {
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 26
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-01-29T03:56:27.000Z",
+      "link": "https://www.youtube.com/watch?v=0VtdAUpHJB4",
+      "text_start": "We are taught \"no pain, no gain,\" but what if the true secret to living longer i",
+      "metrics": {
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 26
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-01-27T19:19:45.000Z",
+      "link": "https://www.youtube.com/watch?v=KrUpBIoVLEg",
+      "text_start": "It is one of the most controversial claims in health: Does eating sugar directly",
+      "metrics": {
+        "reactions": 3,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 20
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-01-25T02:47:58.000Z",
+      "link": "https://www.youtube.com/watch?v=qOHTHm5m0tA",
+      "text_start": "Heart disease is the number one killer in the world. But is it a death sentence,",
+      "metrics": {
+        "reactions": 3,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 9
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-01-24T04:51:29.000Z",
+      "link": "https://www.youtube.com/watch?v=u79a1LyTFec",
+      "text_start": "Are you tired, anxious, or suffering from muscle twitches and poor sleep?\n\nYou m",
+      "metrics": {
+        "reactions": 3,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 13
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-01-23T06:31:53.000Z",
+      "link": "https://www.youtube.com/watch?v=Kqi2ZizAWG0",
+      "text_start": "Are you tired, sick often, or feeling low during the winter months?\n\nYou are lik",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 6
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-01-21T22:45:28.000Z",
+      "link": "https://www.youtube.com/watch?v=bTXAfHVFRU4",
+      "text_start": "Did you kDid you know that your brain is mostly made of fat? The problem is, you",
+      "metrics": {
+        "reactions": 3,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 10
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-01-20T20:24:51.000Z",
+      "link": "https://www.youtube.com/watch?v=tOoLb78ImUg",
+      "text_start": "You can't feel it, but there is a \"silent fire\" burning inside your body right n",
+      "metrics": {
+        "reactions": 3,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 10
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-01-20T07:27:31.000Z",
+      "link": "https://www.youtube.com/watch?v=YgbDYYgvrp4",
+      "text_start": "We are constantly told to eat more protein to grow muscle. But what if constant ",
+      "metrics": {
+        "reactions": 3,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 104
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-01-19T05:49:14.000Z",
+      "link": "https://www.youtube.com/watch?v=gpYoceTTWIA",
+      "text_start": "Is skipping breakfast just a trend, or is it the secret to living longer?\n\nInter",
+      "metrics": {
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 39
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-01-18T06:49:27.000Z",
+      "link": "https://www.youtube.com/watch?v=f2ensVUWFbY",
+      "text_start": "Is your biological clock ticking faster than your actual age?\n\nInside every one ",
+      "metrics": {
+        "reactions": 4,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 61
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-01-17T05:04:18.000Z",
+      "link": "https://www.youtube.com/watch?v=eiPRuVEnBVM",
+      "text_start": "Is it possible to live to 100 without medication, gym memberships, or strict die",
+      "metrics": {
+        "reactions": 4,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 96
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-01-16T02:33:28.000Z",
+      "link": "https://www.youtube.com/watch?v=bxM7wZHjAZE",
+      "text_start": "We’ve talked about protein, fiber, hydration, and fats individually. But what do",
+      "metrics": {
+        "reactions": 3,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 13
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-01-15T04:17:04.000Z",
+      "link": "https://www.youtube.com/watch?v=e8XO9ehwpAQ",
+      "text_start": "Are you flushing your money down the toilet every morning?\n\nFor years, we’ve bee",
+      "metrics": {
+        "reactions": 3,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 22
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-01-13T04:14:58.000Z",
+      "link": "https://www.youtube.com/watch?v=-a27HdtNIPA",
+      "text_start": "First they said eggs were a superfood. Then they said they would cause a heart a",
+      "metrics": {
+        "reactions": 5,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 41
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-01-12T07:51:03.000Z",
+      "link": "https://www.youtube.com/watch?v=JurD-_zZlks",
+      "text_start": "For decades, health guidelines have yelled one thing: \"Cut the sodium!\"\n\nWe have",
+      "metrics": {
+        "reactions": 3,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 9
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-01-11T02:06:43.000Z",
+      "link": "https://www.youtube.com/watch?v=uwF0Ij02Yc4",
+      "text_start": "We have been whipped back and forth between the \"Low-Fat\" craze of the 90s and t",
+      "metrics": {
+        "reactions": 4,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 13
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-01-10T00:34:04.000Z",
+      "link": "https://www.youtube.com/watch?v=lywcCXAhAIc",
+      "text_start": "We are all obsessed with protein, but 95% of us are completely ignoring the nutr",
+      "metrics": {
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 10
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-01-08T18:50:20.000Z",
+      "link": "https://www.youtube.com/watch?v=eEp6V9K5B6Y",
+      "text_start": "Can you actually build as much muscle on a vegan diet as you can with whey?\n\nThe",
+      "metrics": {
+        "reactions": 3,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 28
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-01-08T01:39:51.000Z",
+      "link": "https://www.youtube.com/watch?v=YW0HD3NyIYk",
+      "text_start": "Are you eating enough protein just to survive, or enough to thrive?\n\nFor decades",
+      "metrics": {
+        "reactions": 3,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 132
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-01-06T19:53:24.000Z",
+      "link": "https://www.youtube.com/watch?v=kJqksVDTTB8",
+      "text_start": "",
+      "metrics": {
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 18
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-01-05T20:25:05.000Z",
+      "link": "https://www.youtube.com/watch?v=JCvkUsbVFmU",
+      "text_start": "Do you think you can survive on 5 hours of sleep during the week and \"catch up\" ",
+      "metrics": {
+        "reactions": 4,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 17
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-01-04T16:02:11.000Z",
+      "link": "https://www.youtube.com/watch?v=G9kS02g3_wM",
+      "text_start": "",
+      "metrics": {
+        "reactions": 4,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 98
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-01-03T19:47:20.000Z",
+      "link": "https://www.youtube.com/watch?v=fAH-6tyh8sc",
+      "text_start": "Is your sweet tooth actually a drug addiction?\n\nWe've always been told sugar is ",
+      "metrics": {
+        "reactions": 3,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 55
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-01-03T00:50:24.000Z",
+      "link": "https://www.youtube.com/watch?v=9D-dEVDDsiQ",
+      "text_start": "Is the \"8 glasses a day\" rule actually hurting your health?\n\nWe have been told f",
+      "metrics": {
+        "reactions": 6,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 27
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-01-01T23:24:37.000Z",
+      "link": "https://www.youtube.com/watch?v=LXgFJy1vusQ",
+      "text_start": "Feeling sluggish, bloated, or just \"off\"? We've all been tempted by those ads fo",
+      "metrics": {
+        "reactions": 9,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 43
+      }
+    }
+  ]
+}
