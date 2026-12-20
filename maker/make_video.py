@@ -112,6 +112,15 @@ def narrate(scenes, voice, rate, work):
             log(f"   voice retry ({e})")
             time.sleep(10)
     total = duration(mp3)
+    # edge-tts can report a word twice; keep one per start time, in order
+    seen, clean = set(), []
+    for w in sorted(words, key=lambda w: w["start"]):
+        k = round(w["start"], 2)
+        if k in seen:
+            continue
+        seen.add(k)
+        clean.append(w)
+    words = clean
     # map scenes onto word timings by word count
     starts, idx = [], 0
     for s in scenes:
@@ -295,7 +304,7 @@ def ass_escape(s):
 
 def captions(cfg, pack, words, total, path):
     font = "Luckiest Guy" if cfg.get("font") == "Baloo" else cfg.get("font", "Anton")
-    hl = cfg.get("highlight", "&H0000E5FF")
+    hl = cfg.get("highlight", "&H0000E5FF").rstrip("&") + "&"
     hook_col = cfg.get("hook_color", "&H0000E5FF")
     head = f"""[Script Info]
 ScriptType: v4.00+
@@ -314,7 +323,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     ev = []
     hook = pack.get("hook_text", "").strip()
     if hook:
-        ev.append(f"Dialogue: 1,{ts(0)},{ts(min(3.2, total))},Hook,,0,0,0,,{{\\fad(150,250)}}{ass_escape(hook.upper() if font == 'Anton' else hook)}")
+        ev.append(f"Dialogue: 1,{ts(0)},{ts(min(3.2, total))},Hook,,0,0,0,,{{\\an8\\pos({W // 2},260)\\fad(150,250)}}{ass_escape(hook.upper() if font == 'Anton' else hook)}")
     n = max(int(cfg.get("words_per_line", 3)), 1)
     groups = [words[i:i + n] for i in range(0, len(words), n)]
     for gi, g in enumerate(groups):
@@ -329,7 +338,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                     parts.append(f"{{\\c{hl}\\fscx112\\fscy112}}{t}{{\\c&H00FFFFFF&\\fscx100\\fscy100}}")
                 else:
                     parts.append(t)
-            ev.append(f"Dialogue: 0,{ts(start)},{ts(end)},Cap,,0,0,0,,{' '.join(parts)}")
+            ev.append(f"Dialogue: 0,{ts(start)},{ts(end)},Cap,,0,0,0,,{{\\an2\\pos({W // 2},{H - 560})}}{' '.join(parts)}")
     pathlib.Path(path).write_text(head + "\n".join(ev) + "\n", encoding="utf-8")
 
 
