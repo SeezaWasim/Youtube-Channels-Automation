@@ -7,6 +7,10 @@ on:
     branches: [claude/project-thread-yxmb0a]
     paths: [maker/**, queue/**, .github/workflows/samples.yml]
   workflow_dispatch:
+    inputs:
+      channel:
+        description: "Only this channel (blank = all)"
+        default: ""
 
 permissions:
   contents: write
@@ -20,6 +24,9 @@ jobs:
       matrix:
         channel: [the-theology-lab, the-better-habit, tinkle-town-tales]
     steps:
+      - name: Skip?
+        if: inputs.channel != '' && inputs.channel != matrix.channel
+        run: exit 1
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:

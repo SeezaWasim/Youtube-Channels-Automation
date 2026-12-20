@@ -30,7 +30,7 @@
     "buffer_key_env": "TBH_BUFFER_API",
     "voice": "en-US-AriaNeural",
     "rate": "+6%",
-    "visuals": "pixabay",
+    "visuals": "ai_pictures",
     "slot": [
       12,
       30
@@ -43,7 +43,7 @@
     "made_for_kids": false,
     "tagline": "🌱 Follow for one better habit a day.",
     "caption_end": "Not medical advice.",
-    "style": "photorealistic, bright clean studio lighting, sharp focus, high detail, appetizing",
+    "style": "photorealistic food and health photography, bright clean studio lighting, sharp focus, vivid colors, high detail",
     "enabled": false,
     "channel_ids": [
       "6b253dc5b77058c0401017f1",

@@ -6,35 +6,35 @@
   "scenes": [
     {
       "say": "Stop throwing garlic in the pan the second you chop it.",
-      "visual": "chopping garlic"
+      "visual": "ai: hands chopping fresh garlic cloves on a wooden cutting board with a chef's knife, kitchen"
     },
     {
       "say": "Garlic's main health compound, allicin, isn't actually in the clove.",
-      "visual": "ai: a single garlic clove cut open glowing green with tiny sparkles, dark background"
+      "visual": "ai: a peeled garlic clove sliced in half glowing green from inside with tiny sparkles, dark background, garlic not onion"
     },
     {
       "say": "It only forms when you crush or chop it, and an enzyme called alliinase starts the reaction.",
-      "visual": "crushing garlic"
+      "visual": "ai: a garlic press crushing garlic cloves, juicy minced garlic, macro close up"
     },
     {
       "say": "The catch? Heat kills that enzyme in about sixty seconds.",
-      "visual": "frying pan oil sizzling"
+      "visual": "ai: minced garlic sizzling in a hot frying pan with oil and steam, red warning glow"
     },
     {
       "say": "Studies found that cooking garlic right after chopping blocked most of its benefits.",
-      "visual": "ai: split image, left side garlic burning in a hot pan with a red X, right side chopped garlic resting on a cutting board next to a kitchen timer with a green check mark"
+      "visual": "ai: split image, left side garlic burning in a hot pan with a big red X, right side chopped garlic resting on a cutting board next to a kitchen timer with a big green check mark"
     },
     {
       "say": "But letting it rest for ten minutes first kept much more of them, even after cooking.",
-      "visual": "kitchen timer"
+      "visual": "ai: a kitchen timer showing 10 minutes next to a small bowl of minced garlic on a marble counter"
     },
     {
       "say": "So chop it first, start everything else, and add the garlic last.",
-      "visual": "cooking vegetables pan"
+      "visual": "ai: a home cook adding chopped garlic last into a pan of colorful vegetables"
     },
     {
       "say": "Same garlic, same meal, far more benefit. Follow for one better habit a day.",
-      "visual": "healthy meal plate"
+      "visual": "ai: a healthy colorful dinner plate with roasted vegetables and garlic, warm light"
     }
   ]
 }
