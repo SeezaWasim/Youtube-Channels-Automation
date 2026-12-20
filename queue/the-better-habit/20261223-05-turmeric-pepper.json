@@ -1,0 +1,40 @@
+{
+  "youtube_title": "Stop Eating Turmeric By Itself 🌶️ Add This #Shorts",
+  "caption": "On its own, very little curcumin gets into your blood. Black pepper changes that.\n\n#turmeric #nutrition #healthyeating #spices #health",
+  "hook_text": "STOP EATING TURMERIC ALONE",
+  "comment_prompt": "Do you cook with turmeric?",
+  "scenes": [
+    {
+      "say": "If you take turmeric on its own, most of it may be going straight through you.",
+      "visual": "ai: a spoonful of bright orange turmeric powder, dramatic lighting"
+    },
+    {
+      "say": "Its star compound, curcumin, is poorly absorbed. Your liver breaks it down fast.",
+      "visual": "ai: turmeric powder dissolving in a glass of water, macro"
+    },
+    {
+      "say": "But black pepper contains piperine, and one study found it raised curcumin levels by around two thousand percent.",
+      "visual": "ai: split image, left turmeric alone with a red X, right turmeric with black peppercorns and a green check"
+    },
+    {
+      "say": "Curcumin also dissolves in fat, so cooking it with oil helps too.",
+      "visual": "ai: turmeric sizzling in a pan with oil and black pepper"
+    },
+    {
+      "say": "So the old curry recipes had it right. Turmeric, pepper and fat together.",
+      "visual": "ai: a colorful curry in a bowl with turmeric, pepper and herbs"
+    },
+    {
+      "say": "Try it in eggs, soups, rice or a warm turmeric latte with a pinch of pepper.",
+      "visual": "ai: a golden turmeric latte in a mug on a wooden table"
+    },
+    {
+      "say": "If you take a supplement, check it includes black pepper extract, and ask your doctor if you take blood thinners.",
+      "visual": "ai: supplement capsules next to turmeric root and black pepper"
+    },
+    {
+      "say": "Small tweak, big difference. Follow for one better habit a day.",
+      "visual": "ai: a bright healthy meal with golden rice and vegetables"
+    }
+  ]
+}

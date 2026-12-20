@@ -1,0 +1,40 @@
+{
+  "youtube_title": "Your Brain on Sugar 🍩 Why You Can't Stop #Shorts",
+  "caption": "Sugar lights up the same reward system as other habits that are hard to break. Here's how to calm the cravings.\n\n#sugar #cravings #brain #nutrition #health",
+  "hook_text": "YOUR BRAIN ON SUGAR",
+  "comment_prompt": "What's your sugar weakness?",
+  "scenes": [
+    {
+      "say": "Ever eaten one cookie and somehow finished the box? That's your brain, not your willpower.",
+      "visual": "ai: a hand reaching for cookies in an open box late at night"
+    },
+    {
+      "say": "Sugar triggers a dopamine release in the brain's reward system.",
+      "visual": "ai: a glowing human brain with bright golden pathways lighting up, dark background"
+    },
+    {
+      "say": "Your brain remembers that feeling and starts asking for it again, especially when you're tired or stressed.",
+      "visual": "ai: a tired person at a desk at night staring at a donut"
+    },
+    {
+      "say": "A sugary snack spikes your blood sugar, then it crashes, and the crash makes you crave more.",
+      "visual": "ai: split image, left a donut with a red X and a crashing line graph, right an apple with nuts and a green check"
+    },
+    {
+      "say": "The fix isn't willpower. It's pairing. Add protein, fat or fibre to anything sweet.",
+      "visual": "ai: an apple with peanut butter and a handful of almonds on a plate"
+    },
+    {
+      "say": "Sleep matters too. Short sleep makes sugar cravings noticeably stronger.",
+      "visual": "ai: a person sleeping peacefully in a cozy bedroom at night"
+    },
+    {
+      "say": "And give it two weeks with less sugar. Your taste buds adjust and fruit starts tasting sweeter.",
+      "visual": "ai: a bowl of fresh berries and sliced fruit in bright morning light"
+    },
+    {
+      "say": "Train your brain, not just your diet. Follow for one better habit a day.",
+      "visual": "ai: a happy person eating a healthy breakfast by a sunny window"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "youtube_title": "Is Diet Coke Worse Than Water? 🥤 The Truth #Shorts",
+  "caption": "Diet soda isn't poison, but it isn't water either. Here's what the research actually says.\n\n#dietcoke #aspartame #nutrition #health #hydration",
+  "hook_text": "DIET COKE vs WATER",
+  "comment_prompt": "Diet soda or water, what's your go-to?",
+  "scenes": [
+    {
+      "say": "Diet Coke has zero calories. So it's basically water, right? Not quite.",
+      "visual": "ai: a can of diet soda next to a glass of water on a table, studio light"
+    },
+    {
+      "say": "At normal amounts, the main sweetener, aspartame, is considered safe by major food safety agencies.",
+      "visual": "ai: a scientist looking at a can of soda in a bright lab"
+    },
+    {
+      "say": "But the sweet taste with no sugar can keep cravings for sweet things going.",
+      "visual": "ai: a person holding a diet soda while staring at desserts"
+    },
+    {
+      "say": "The acid in cola can also wear down tooth enamel over time.",
+      "visual": "ai: close up of teeth with a glass of cola, dental clinic lighting"
+    },
+    {
+      "say": "Switching from regular soda to diet is a real upgrade for your blood sugar.",
+      "visual": "ai: split image, left a regular soda with sugar cubes and a red X, right a diet soda with a green check"
+    },
+    {
+      "say": "But switching from diet soda to water or sparkling water is an upgrade too.",
+      "visual": "ai: sparkling water with lemon and mint in a tall glass, bright light"
+    },
+    {
+      "say": "Try sparkling water with a squeeze of lemon. Same fizz, none of the sweet.",
+      "visual": "ai: a hand squeezing a lemon into sparkling water"
+    },
+    {
+      "say": "Better, then best. Follow for one better habit a day.",
+      "visual": "ai: a happy person drinking water outdoors in the sunshine"
+    }
+  ]
+}

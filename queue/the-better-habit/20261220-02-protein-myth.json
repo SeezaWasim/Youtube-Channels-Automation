@@ -1,0 +1,40 @@
+{
+  "youtube_title": "Are You Eating Enough Protein? 🥩 The 0.8g Myth #Shorts",
+  "caption": "The protein number on most charts is the minimum to avoid deficiency, not the amount to thrive.\n\n#protein #nutrition #muscle #fitness #health",
+  "hook_text": "THE PROTEIN MYTH",
+  "comment_prompt": "How much protein do you eat in a day?",
+  "scenes": [
+    {
+      "say": "The famous protein number, zero point eight grams per kilo, is not what you think.",
+      "visual": "ai: a nutrition label close up with protein highlighted, dramatic lighting"
+    },
+    {
+      "say": "It's the minimum to avoid deficiency in most adults. Not the amount for strong muscles.",
+      "visual": "ai: split image, left a small plate with a tiny piece of chicken and a red X, right a plate with eggs and steak and a green check"
+    },
+    {
+      "say": "After forty, we lose muscle every year unless we fight back.",
+      "visual": "ai: an older man lifting dumbbells in a bright gym"
+    },
+    {
+      "say": "Studies on active and older adults suggest closer to one point two to one point six grams per kilo helps keep it.",
+      "visual": "ai: a kitchen scale with a chicken breast and a notepad, bright kitchen"
+    },
+    {
+      "say": "And timing matters. Spreading it across meals works better than one huge dinner.",
+      "visual": "ai: three balanced meals with eggs, yogurt, fish laid out on a table"
+    },
+    {
+      "say": "Easy wins: Greek yogurt, eggs, beans, fish and lentils.",
+      "visual": "ai: greek yogurt, eggs, beans, salmon and lentils arranged on a marble counter"
+    },
+    {
+      "say": "Talk to your doctor first if you have kidney problems.",
+      "visual": "ai: a doctor talking with a patient in a bright clinic"
+    },
+    {
+      "say": "Eat for strength, not just survival. Follow for one better habit a day.",
+      "visual": "ai: a strong healthy woman smiling after a workout in morning light"
+    }
+  ]
+}

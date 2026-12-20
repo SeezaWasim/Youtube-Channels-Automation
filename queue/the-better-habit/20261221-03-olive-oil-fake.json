@@ -1,0 +1,40 @@
+{
+  "youtube_title": "Your Olive Oil Might Be Fake 🫒 How to Check #Shorts",
+  "caption": "Tests have found many supermarket extra virgin olive oils don't meet the extra virgin standard. Here's how to pick a real one.\n\n#oliveoil #nutrition #healthyeating #food #kitchen",
+  "hook_text": "FAKE vs REAL OLIVE OIL",
+  "comment_prompt": "What olive oil do you use?",
+  "scenes": [
+    {
+      "say": "That extra virgin olive oil in your kitchen might not be extra virgin at all.",
+      "visual": "ai: a bottle of olive oil on a supermarket shelf under harsh light"
+    },
+    {
+      "say": "Lab tests have found many supermarket bottles fail the extra virgin standard. Some are old, some are blended.",
+      "visual": "ai: split image, left a cheap clear plastic oil bottle with a red X, right a dark glass olive oil bottle with a green check"
+    },
+    {
+      "say": "Real extra virgin oil is full of polyphenols. Those are the compounds linked to heart health.",
+      "visual": "ai: olive oil pouring onto a spoon glowing golden green, macro"
+    },
+    {
+      "say": "Light and heat break them down, so the bottle matters.",
+      "visual": "ai: olive oil bottles in a sunny window, light shining through"
+    },
+    {
+      "say": "Buy dark glass or tins. Look for a harvest date, not just a best before date.",
+      "visual": "ai: a hand holding a dark glass olive oil bottle showing a harvest date label"
+    },
+    {
+      "say": "Real oil often tastes peppery and catches your throat a little. That's the good stuff.",
+      "visual": "ai: a person tasting olive oil from a small glass, surprised expression"
+    },
+    {
+      "say": "Keep it away from the stove and use it within a few months of opening.",
+      "visual": "ai: a kitchen cupboard with olive oil stored away from the stove"
+    },
+    {
+      "say": "Same price, far more benefit. Follow for one better habit a day.",
+      "visual": "ai: a fresh salad drizzled with golden olive oil, bright natural light"
+    }
+  ]
+}

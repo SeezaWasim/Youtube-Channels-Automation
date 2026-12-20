@@ -1,0 +1,40 @@
+{
+  "youtube_title": "What Happens After 16 Hours Without Food? ⏰ #Shorts",
+  "caption": "Your body changes fuel after a long overnight fast. Here's the timeline, and who should skip it.\n\n#fasting #intermittentfasting #metabolism #health #nutrition",
+  "hook_text": "16 HOURS WITHOUT FOOD",
+  "comment_prompt": "Have you tried intermittent fasting?",
+  "scenes": [
+    {
+      "say": "Here's what happens in your body when you go sixteen hours without food.",
+      "visual": "ai: a clock showing sixteen hours next to an empty plate, dramatic light"
+    },
+    {
+      "say": "For the first few hours, you're running on your last meal.",
+      "visual": "ai: a person finishing dinner at a table in the evening"
+    },
+    {
+      "say": "After around twelve hours, insulin drops and your body leans more on stored fat for energy.",
+      "visual": "ai: a glowing human body silhouette with energy flowing, blue light"
+    },
+    {
+      "say": "Your cells also ramp up a clean-up process called autophagy, recycling old parts.",
+      "visual": "ai: microscopic view of glowing cells, scientific illustration"
+    },
+    {
+      "say": "Some studies link time-restricted eating to better blood sugar control and easier weight loss.",
+      "visual": "ai: split image, left late night snacking with a red X, right breakfast at a bright table with a green check"
+    },
+    {
+      "say": "The biggest win for most people is simple. No late-night snacking.",
+      "visual": "ai: a dark kitchen at night with the fridge closed"
+    },
+    {
+      "say": "But it's not for everyone. Skip it if you're pregnant, diabetic on medication, or have a history of eating disorders.",
+      "visual": "ai: a doctor giving advice to a patient in a bright clinic"
+    },
+    {
+      "say": "Start with twelve hours and see how you feel. Follow for one better habit a day.",
+      "visual": "ai: a healthy breakfast bowl on a sunny morning table"
+    }
+  ]
+}
