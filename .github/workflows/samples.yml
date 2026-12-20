@@ -8,6 +8,9 @@ on:
     paths: [maker/**, queue/**, .github/workflows/samples.yml]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   sample:
     runs-on: ubuntu-latest
@@ -37,3 +40,15 @@ jobs:
           name: sample-${{ matrix.channel }}
           path: out/
           if-no-files-found: ignore
+      - name: Save sample in the repo (samples/)
+        if: success()
+        run: |
+          mkdir -p samples && cp out/*.mp4 samples/
+          git config user.name "Sample maker"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add samples && git commit -q -m "sample: ${{ matrix.channel }} [skip ci]"
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase origin ${{ github.ref_name }} && git push -q origin HEAD:${{ github.ref_name }} && exit 0
+            sleep $((RANDOM % 20 + 5))
+          done
+          exit 1
