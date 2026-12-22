@@ -381,7 +381,7 @@ def long_scene_clips(cfg, pack, scene, dur, work, i, used):
     for j in range(shots):
         n = i * 100 + j
         src = None
-        if j == 0:
+        if j == 0 and i % 2 == 0:   # AI picture on every other scene keeps two episodes a day inside Cloudflare's free allowance
             try:
                 src = make_visual(cfg, pack, scene, work, n, used)
             except Exception as e:
