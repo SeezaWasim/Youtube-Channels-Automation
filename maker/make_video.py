@@ -192,7 +192,7 @@ def pixabay_image(query, work, n, used):
         return None
     try:
         hits = requests.get("https://pixabay.com/api/", params={"key": key, "q": query, "per_page": 20,
-                            "safesearch": "true", "orientation": "vertical"}, timeout=60).json().get("hits", [])
+                            "safesearch": "true", "orientation": "horizontal" if W > H else "vertical"}, timeout=60).json().get("hits", [])
     except Exception:
         return None
     for h in hits:
@@ -214,8 +214,8 @@ def ai_picture(prompt, work, n, seed):
         base = f"https://api.cloudflare.com/client/v4/accounts/{acct}/ai/run/@cf/black-forest-labs/"
         h = {"Authorization": f"Bearer {tok}"}
         attempts = [
-            ("flux-2-klein-4b", dict(files={"prompt": (None, prompt[:2000]), "width": (None, "768"),
-                                            "height": (None, "1344"), "seed": (None, str(seed))})),
+            ("flux-2-klein-4b", dict(files={"prompt": (None, prompt[:2000]), "width": (None, "1344" if W > H else "768"),
+                                            "height": (None, "768" if W > H else "1344"), "seed": (None, str(seed))})),
             ("flux-1-schnell", dict(json={"prompt": prompt[:2000], "steps": 6, "seed": seed})),
         ]
         for model, kw in attempts:
@@ -236,7 +236,7 @@ def ai_picture(prompt, work, n, seed):
                     log(f"   Cloudflare {model} error: {e.__class__.__name__}")
                 time.sleep(5 * (i + 1))
     url = ("https://image.pollinations.ai/prompt/" + urllib.parse.quote(prompt) +
-           f"?width=1080&height=1920&model=flux&nologo=true&seed={seed}")
+           f"?width={W}&height={H}&model=flux&nologo=true&seed={seed}")
     params = {}
     if os.environ.get("POLLINATIONS_TOKEN"):
         params["token"] = os.environ["POLLINATIONS_TOKEN"]
@@ -256,7 +256,8 @@ def make_visual(cfg, pack, scene, work, n, used):
     elif src == "pixabay":
         path = pixabay_video(q, work, n, used) or pixabay_video(q.split()[0], work, n, used)
     elif src == "ai_pictures":
-        prompt = f"{cfg.get('style', '')}. {pack.get('character', '')}. Scene: {q}. Vertical composition. No text, no words, no letters."
+        orientation = "Horizontal 16:9 composition" if W > H else "Vertical composition"
+        prompt = f"{cfg.get('style', '')}. {pack.get('character', '')}. Scene: {q}. {orientation}. No text, no words, no letters."
         seed = int(hashlib.md5(pack["youtube_title"].encode()).hexdigest()[:6], 16) + n
         path = ai_picture(prompt, work, n, seed)
     if not path:
@@ -304,6 +305,9 @@ def ass_escape(s):
 
 def captions(cfg, pack, words, total, path):
     font = "Luckiest Guy" if cfg.get("font") == "Baloo" else cfg.get("font", "Anton")
+    landscape = W > H
+    cap_size, hook_size = (58, 76) if landscape else (92, 112)
+    cap_y, hook_y = (H - 115, 105) if landscape else (H - 560, 260)
     hl = cfg.get("highlight", "&H0000E5FF").rstrip("&") + "&"
     hook_col = cfg.get("hook_color", "&H0000E5FF")
     head = f"""[Script Info]
@@ -314,8 +318,8 @@ WrapStyle: 0
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Cap,{font},92,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,1,0,1,7,3,2,80,80,560,1
-Style: Hook,{font},112,{hook_col},&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,1,0,1,9,4,8,70,70,260,1
+Style: Cap,{font},{cap_size},&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,1,0,1,7,3,2,80,80,115,1
+Style: Hook,{font},{hook_size},{hook_col},&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,1,0,1,9,4,8,70,70,105,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -323,7 +327,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     ev = []
     hook = pack.get("hook_text", "").strip()
     if hook:
-        ev.append(f"Dialogue: 1,{ts(0)},{ts(min(3.2, total))},Hook,,0,0,0,,{{\\an8\\pos({W // 2},260)\\fad(150,250)}}{ass_escape(hook.upper() if font == 'Anton' else hook)}")
+        ev.append(f"Dialogue: 1,{ts(0)},{ts(min(3.2, total))},Hook,,0,0,0,,{{\\an8\\pos({W // 2},{hook_y})\\fad(150,250)}}{ass_escape(hook.upper() if font == 'Anton' else hook)}")
     n = max(int(cfg.get("words_per_line", 3)), 1)
     groups = [words[i:i + n] for i in range(0, len(words), n)]
     for gi, g in enumerate(groups):
@@ -338,15 +342,17 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                     parts.append(f"{{\\c{hl}\\fscx112\\fscy112}}{t}{{\\c&H00FFFFFF&\\fscx100\\fscy100}}")
                 else:
                     parts.append(t)
-            ev.append(f"Dialogue: 0,{ts(start)},{ts(end)},Cap,,0,0,0,,{{\\an2\\pos({W // 2},{H - 560})}}{' '.join(parts)}")
+            ev.append(f"Dialogue: 0,{ts(start)},{ts(end)},Cap,,0,0,0,,{{\\an2\\pos({W // 2},{cap_y})}}{' '.join(parts)}")
     pathlib.Path(path).write_text(head + "\n".join(ev) + "\n", encoding="utf-8")
 
 
 # ------------------------------------------------------------------ main
-def make(channel, pack_path, out):
+def make(channel, pack_path, out, landscape=False):
+    global W, H
+    W, H = (1920, 1080) if landscape else (1080, 1920)
     cfg = json.loads((HERE / "channels.json").read_text())[channel]
     pack = json.loads(pathlib.Path(pack_path).read_text())
-    work = CACHE / "work" / pathlib.Path(pack_path).stem
+    work = CACHE / "work" / (pathlib.Path(pack_path).stem + ("-landscape" if landscape else "-portrait"))
     shutil.rmtree(work, ignore_errors=True)
     work.mkdir(parents=True)
     fonts()

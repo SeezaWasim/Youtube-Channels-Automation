@@ -1,6 +1,7 @@
 {
   "the-theology-lab": {
     "name": "The Theology Lab",
+    "youtube_channel_id": "UCP87Wm5Yd_7HVJVoGer6i7w",
     "buffer_key_env": "TTL_BUFFER_API",
     "voice": "en-US-AndrewNeural",
     "rate": "-4%",
@@ -18,7 +19,7 @@
     "tagline": "📖 Follow for a new Bible fact every day.",
     "caption_end": "",
     "style": "epic cinematic biblical digital painting, dramatic golden god rays, rich warm colors, highly detailed, reverent, ancient Middle East setting",
-    "enabled": false,
+    "enabled": true,
     "channel_ids": [
       "6b25387bb77058c0400fc0d1",
       "6b2539cdb77058c0400fcdda",
@@ -27,6 +28,7 @@
   },
   "the-better-habit": {
     "name": "The Better Habit",
+    "youtube_channel_id": "UCJKLtByOUfUXBktbPVsHZAQ",
     "buffer_key_env": "TBH_BUFFER_API",
     "voice": "en-US-AriaNeural",
     "rate": "+6%",
@@ -44,7 +46,7 @@
     "tagline": "🌱 Follow for one better habit a day.",
     "caption_end": "Not medical advice.",
     "style": "photorealistic food and health photography, bright clean studio lighting, sharp focus, vivid colors, high detail",
-    "enabled": false,
+    "enabled": true,
     "channel_ids": [
       "6b253dc5b77058c0401017f1",
       "6b253decb77058c040101b92",
@@ -70,7 +72,7 @@
     "made_for_kids": true,
     "tagline": "✨ A new Tinkletown tale every day.",
     "caption_end": "",
-    "enabled": false,
+    "enabled": true,
     "channel_ids": [
       "6b253f41b77058c0401035b8",
       "6b253f9db77058c040103bf4",

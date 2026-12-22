@@ -30,6 +30,9 @@ HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import make_video  # noqa: E402
+import expand_long  # noqa: E402
+import youtube_upload  # noqa: E402
+import refill_queue  # noqa: E402
 
 STATE_DIR = ROOT / "state"
 MADE = ROOT / ".cache" / "made"
@@ -103,15 +106,15 @@ def create_post(key, inp):
     return data["post"]["id"]
 
 
-def caption(cfg, pack, platform):
+def caption(cfg, pack, platform, long_url=None):
     hook = pack["caption"].split("\n\n")[0].strip()
     tags = pack.get("hashtags") or re.findall(r"#\w+", pack["caption"])
     tags = [t if t.startswith("#") else "#" + t for t in tags if t.lower() != "#shorts"][:5]
     parts = [hook]
     if pack.get("comment_prompt") and not cfg.get("made_for_kids"):
         parts.append("💬 " + pack["comment_prompt"])
-    if pack.get("long_video") and platform == "youtube":
-        parts.append(f"Full story: \"{pack['long_video']}\" on our channel.")
+    if long_url:
+        parts.append(f"Watch the full episode: {long_url}")
     parts.append(cfg.get("tagline", ""))
     if cfg.get("caption_end"):
         parts.append(cfg["caption_end"])
@@ -123,12 +126,14 @@ def metadata(cfg, pack, platform):
     title = pack["youtube_title"][:100]
     if platform == "youtube":
         return {"youtube": {"title": title, "type": "short", "categoryId": cfg.get("youtube_category", "22"),
+                            "isAiGenerated": True,
                             "privacy": "public", "madeForKids": bool(cfg.get("made_for_kids")),
                             "notifySubscribers": True, "embeddable": True, "license": "youtube"}}
     if platform == "instagram":
-        return {"instagram": {"type": "reel", "shouldShareToFeed": True}}
+        return {"instagram": {"type": "reel", "shouldShareToFeed": True, "isAiGenerated": True}}
     if platform == "tiktok":
-        return {"tiktok": {"title": re.sub(r"#\w+", "", title).strip()[:90]}}
+        return {"tiktok": {"title": re.sub(r"#\w+", "", title).strip()[:90],
+                           "isAiGenerated": True}}
     return None
 
 
@@ -209,6 +214,15 @@ def upcoming_slots(cfg, now):
 
 def run_channel(slug, cfg, pages, dry):
     log(f"=== {cfg['name']}")
+    is_long_channel = slug in youtube_upload.PREFIX
+    if is_long_channel and not dry:
+        prefix = youtube_upload.PREFIX[slug]
+        required = ("CF_ACCOUNT_ID", "CF_API_TOKEN", "YOUTUBE_CLIENT_ID", "YOUTUBE_CLIENT_SECRET",
+                    f"{prefix}_YOUTUBE_REFRESH_TOKEN")
+        missing = [name for name in required if not os.environ.get(name)]
+        if missing:
+            log(f"   full-video credentials missing ({', '.join(missing)}) - skipping channel")
+            return
     key = os.environ.get(cfg["buffer_key_env"])
     if not key:
         log(f"   {cfg['buffer_key_env']} secret is missing - skipping")
@@ -219,7 +233,8 @@ def run_channel(slug, cfg, pages, dry):
         d.mkdir(parents=True, exist_ok=True)
     STATE_DIR.mkdir(exist_ok=True)
     sp = STATE_DIR / f"{slug}.json"
-    state = json.loads(sp.read_text()) if sp.exists() else {"booked": []}
+    state = json.loads(sp.read_text()) if sp.exists() else {"booked": [], "long_uploaded": {}}
+    state.setdefault("long_uploaded", {})
     now = dt.datetime.now(dt.timezone.utc)
 
     def save():
@@ -245,7 +260,8 @@ def run_channel(slug, cfg, pages, dry):
             log(f"   cleanup skipped: {e}")
 
     waiting = [b for b in state["booked"] if parse(b["slot"]) > now]
-    if len(waiting) >= MAX_QUEUED:
+    max_queued = 1 if is_long_channel else MAX_QUEUED
+    if len(waiting) >= max_queued:
         log(f"   {len(waiting)} posts already waiting - nothing to do")
         save()
         return
@@ -256,7 +272,12 @@ def run_channel(slug, cfg, pages, dry):
         taken = set()
     booked = {b["slot"] for b in state["booked"]}
     slots = [s for s in upcoming_slots(cfg, now) if iso(s) not in booked
-             and not any(t == iso(s) for _, t in taken)][:MAX_QUEUED - len(waiting)]
+             and not any(t == iso(s) for _, t in taken)][:max_queued - len(waiting)]
+    if not dry:
+        try:
+            refill_queue.refill(slug, queue)
+        except Exception as e:
+            log(f"   topic refill failed; using current queue: {e}")
     packs = sorted(queue.glob("*.json"))
     log(f"   open slots: {len(slots)} | topics waiting: {len(packs)}")
     for slot in slots:
@@ -269,6 +290,26 @@ def run_channel(slug, cfg, pages, dry):
         if dry:
             continue
         try:
+            long_url = None
+            if is_long_channel:
+                long_id = state["long_uploaded"].get(pp.stem)
+                if not long_id:
+                    long_pack_path = expand_long.generate(slug, pp)
+                    long_pack = json.loads(long_pack_path.read_text())
+                    long_mp4 = MADE / f"{slug}-{pp.stem}-full.mp4"
+                    if not long_mp4.exists():
+                        make_video.make(slug, long_pack_path, long_mp4, landscape=True)
+                    long_id = youtube_upload.upload(
+                        slug, long_mp4, long_pack["youtube_title"],
+                        (pack.get("caption", "") + "\n\n" + cfg.get("caption_end", "")).strip(),
+                        cfg["youtube_channel_id"],
+                        category=cfg.get("youtube_category", "22"),
+                        made_for_kids=bool(cfg.get("made_for_kids")),
+                    )
+                    state["long_uploaded"][pp.stem] = long_id
+                    save()
+                    log(f"   full episode uploaded: https://www.youtube.com/watch?v={long_id}")
+                long_url = f"https://www.youtube.com/watch?v={long_id}"
             mp4 = MADE / f"{slug}-{pp.stem}.mp4"
             if not mp4.exists():
                 make_video.make(slug, pp, mp4)
@@ -278,7 +319,7 @@ def run_channel(slug, cfg, pages, dry):
             log(f"   public at {url}")
             ids = {}
             for ch in chans:
-                inp = {"channelId": ch["id"], "text": caption(cfg, pack, ch["service"]),
+                inp = {"channelId": ch["id"], "text": caption(cfg, pack, ch["service"], long_url),
                        "schedulingType": "automatic", "mode": "customScheduled", "dueAt": iso(slot),
                        "needsApproval": False,
                        "assets": [{"video": {"url": url, "metadata": {"thumbnailOffset": 0,
