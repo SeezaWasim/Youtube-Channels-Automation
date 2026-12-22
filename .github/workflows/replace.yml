@@ -1,0 +1,50 @@
+name: Replace a booked short
+
+on:
+  workflow_dispatch:
+    inputs:
+      channel:
+        required: true
+      pack:
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: autopilot
+  cancel-in-progress: false
+
+jobs:
+  replace:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q requests edge-tts
+      - name: Replace
+        env:
+          TTL_BUFFER_API: ${{ secrets.TTL_BUFFER_API }}
+          TBH_BUFFER_API: ${{ secrets.TBH_BUFFER_API }}
+          TTT_BUFFER_API: ${{ secrets.TTT_BUFFER_API }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: cd maker && python replace_post.py "${{ inputs.channel }}" "${{ inputs.pack }}"
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "Channel autopilot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state queue 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "replace booked short: ${{ inputs.pack }}"
+          for i in 1 2 3; do
+            git pull -q --rebase origin ${{ github.ref_name }} && git push -q origin HEAD:${{ github.ref_name }} && exit 0
+            sleep 10
+          done

@@ -6,7 +6,7 @@
   "scenes": [
     {
       "say": "The famous protein number, zero point eight grams per kilo, is not what you think.",
-      "visual": "ai: a nutrition label close up with protein highlighted, dramatic lighting"
+      "visual": "ai: a dramatic close up of a raw steak, eggs and a glass of milk on a dark slate surface, moody lighting"
     },
     {
       "say": "It's the minimum to avoid deficiency in most adults. Not the amount for strong muscles.",
@@ -18,7 +18,7 @@
     },
     {
       "say": "Studies on active and older adults suggest closer to one point two to one point six grams per kilo helps keep it.",
-      "visual": "ai: a kitchen scale with a chicken breast and a notepad, bright kitchen"
+      "visual": "ai: a chicken breast on a kitchen scale in a bright kitchen"
     },
     {
       "say": "And timing matters. Spreading it across meals works better than one huge dinner.",

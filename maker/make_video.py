@@ -257,7 +257,7 @@ def make_visual(cfg, pack, scene, work, n, used):
         path = pixabay_video(q, work, n, used) or pixabay_video(q.split()[0], work, n, used)
     elif src == "ai_pictures":
         orientation = "Horizontal 16:9 composition" if W > H else "Vertical composition"
-        prompt = f"{cfg.get('style', '')}. {pack.get('character', '')}. Scene: {q}. {orientation}. No text, no words, no letters."
+        prompt = f"{cfg.get('style', '')}. {pack.get('character', '')}. Scene: {q}. {orientation}. No text, no words, no letters, no labels, no signs, no packaging print."
         seed = int(hashlib.md5(pack["youtube_title"].encode()).hexdigest()[:6], 16) + n
         path = ai_picture(prompt, work, n, seed)
     if not path:
