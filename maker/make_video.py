@@ -346,6 +346,59 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     pathlib.Path(path).write_text(head + "\n".join(ev) + "\n", encoding="utf-8")
 
 
+# ------------------------------------------------------------------ long episodes
+SHOT_SECONDS = 12   # a new visual about this often in full-length episodes
+STOP = set("a an the of and or in on at to with for from by into over under near its his her their this that "
+           "is are be showing shows show while as very small large big close up shot scene image photo picture "
+           "realistic cinematic dramatic beautiful soft warm bright light lighting background".split())
+
+
+def stock_terms(scene):
+    """Short search terms for free stock/painting libraries: the pack's own keywords, else words from the prompt."""
+    terms = [k for k in scene.get("keywords") or [] if isinstance(k, str) and k.strip()]
+    if terms:
+        return terms
+    words = [w for w in re.findall(r"[A-Za-z']+", scene["visual"].replace("ai:", "").lower()) if w not in STOP]
+    out = [" ".join(words[i:i + 2]) for i in range(0, min(len(words), 10), 2)]
+    return [t for t in out if t] or ["nature"]
+
+
+def free_visual(cfg, channel_paintings, term, work, n, used):
+    if channel_paintings:
+        return (wikimedia_painting(f"{term} painting", work, n, used)
+                or wikimedia_painting(term, work, n, used) or pixabay_image(term, work, n, used))
+    return pixabay_video(term, work, n, used) or pixabay_image(term, work, n, used)
+
+
+def long_scene_clips(cfg, pack, scene, dur, work, i, used):
+    """One AI picture for the scene's key moment, then free stock video (Better Habit) or classic
+    paintings (Theology Lab) so the picture changes every ~SHOT_SECONDS."""
+    shots = max(2, round(dur / SHOT_SECONDS))
+    per = dur / shots
+    paintings = cfg.get("name") == "The Theology Lab" or cfg.get("long_visuals") == "paintings"
+    terms = stock_terms(scene)
+    clips, first = [], None
+    for j in range(shots):
+        n = i * 100 + j
+        src = None
+        if j == 0:
+            try:
+                src = make_visual(cfg, pack, scene, work, n, used)
+            except Exception as e:
+                log(f"   AI picture skipped ({e})")
+        if src is None:
+            src = free_visual(cfg, paintings, terms[j % len(terms)], work, n, used)
+        if src is None:
+            src = first
+        if src is None:
+            raise RuntimeError(f"no visual found for scene {i}")
+        first = first or src
+        motion = "pan" if paintings and src.suffix != ".mp4" else "zoom"
+        clips.append(clip_from(src, per, work, n, motion))
+    log(f"   {shots} shots")
+    return clips
+
+
 # ------------------------------------------------------------------ main
 def make(channel, pack_path, out, landscape=False):
     global W, H
@@ -365,6 +418,9 @@ def make(channel, pack_path, out, landscape=False):
         end = starts[i + 1] if i + 1 < len(starts) else total
         dur = max(end - starts[i], 0.8)
         log(f"Scene {i + 1}/{len(pack['scenes'])} ({dur:.1f}s): {scene['visual']}")
+        if landscape and dur > SHOT_SECONDS * 1.5:
+            clips += long_scene_clips(cfg, pack, scene, dur, work, i, used)
+            continue
         src = make_visual(cfg, pack, scene, work, i, used)
         motion = "pan" if cfg["visuals"] == "paintings" else "zoom"
         clips.append(clip_from(src, dur, work, i, motion))

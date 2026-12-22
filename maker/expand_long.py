@@ -15,7 +15,8 @@ SCHEMA = {
         "youtube_title": {"type": "string"},
         "hook_text": {"type": "string"},
         "scenes": {"type": "array", "items": {"type": "object", "properties": {
-            "say": {"type": "string"}, "visual": {"type": "string"}},
+            "say": {"type": "string"}, "visual": {"type": "string"},
+            "keywords": {"type": "array", "items": {"type": "string"}}},
             "required": ["say", "visual"]}},
     },
     "required": ["youtube_title", "hook_text", "scenes"],
@@ -58,7 +59,9 @@ def generate(channel, seed_path):
     prompt = (
         f"Write an original {kind} video based on this approved short topic. "
         "Return JSON with keys youtube_title, hook_text, scenes. Scenes is an array of "
-        "10 to 14 objects, each with say (spoken narration) and visual (specific image prompt). "
+        "10 to 14 objects, each with say (spoken narration), visual (specific image prompt) and "
+        "keywords (6 short 1-3 word search terms for stock footage or classic paintings of that scene, "
+        "e.g. 'olive oil pouring', 'Moses Red Sea'). "
         "Total spoken narration must be 950 to 1500 words, for an 8–12 minute video. "
         "Use a clear beginning, explanation, useful takeaway, and ending. "
         "Each scene should be 75–115 words and have one visually coherent subject. "

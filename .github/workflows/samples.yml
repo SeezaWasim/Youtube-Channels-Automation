@@ -11,6 +11,10 @@ on:
       channel:
         description: "Only this channel (blank = all)"
         default: ""
+      long:
+        description: "Render a full 16:9 episode instead of a short"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -18,7 +22,7 @@ permissions:
 jobs:
   sample:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     strategy:
       fail-fast: false
       matrix:
@@ -40,7 +44,15 @@ jobs:
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
         run: |
           pack=$(ls queue/${{ matrix.channel }}/*.json | head -1)
-          python maker/make_video.py ${{ matrix.channel }} "$pack" "out/${{ matrix.channel }}-$(basename "$pack" .json).mp4"
+          if [ "${{ inputs.long }}" = "true" ]; then
+            cd maker && python -c "
+          import sys, expand_long, make_video
+          lp = expand_long.generate('${{ matrix.channel }}', '../$pack')
+          make_video.make('${{ matrix.channel }}', lp, '../out/${{ matrix.channel }}-full-$(basename "$pack" .json).mp4', landscape=True)
+          "
+          else
+            python maker/make_video.py ${{ matrix.channel }} "$pack" "out/${{ matrix.channel }}-$(basename "$pack" .json).mp4"
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -53,7 +65,7 @@ jobs:
           mkdir -p samples && cp out/*.mp4 samples/
           git config user.name "Sample maker"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add samples && git commit -q -m "sample: ${{ matrix.channel }} [skip ci]"
+          git add samples queue/*/long 2>/dev/null; git commit -q -m "sample: ${{ matrix.channel }} [skip ci]"
           for i in 1 2 3 4 5; do
             git pull -q --rebase origin ${{ github.ref_name }} && git push -q origin HEAD:${{ github.ref_name }} && exit 0
             sleep $((RANDOM % 20 + 5))
