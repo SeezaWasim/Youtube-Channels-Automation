@@ -214,6 +214,8 @@ def upcoming_slots(cfg, now):
 
 def run_channel(slug, cfg, pages, dry):
     log(f"=== {cfg['name']}")
+    # Full 16:9 episodes go straight to YouTube, so they need the channel's Google sign-in.
+    # Without it the channel still posts its daily short through Buffer.
     is_long_channel = slug in youtube_upload.PREFIX
     if is_long_channel and not dry:
         prefix = youtube_upload.PREFIX[slug]
@@ -221,8 +223,8 @@ def run_channel(slug, cfg, pages, dry):
                     f"{prefix}_YOUTUBE_REFRESH_TOKEN")
         missing = [name for name in required if not os.environ.get(name)]
         if missing:
-            log(f"   full-video credentials missing ({', '.join(missing)}) - skipping channel")
-            return
+            log(f"   full episodes off until these secrets exist: {', '.join(missing)} - posting shorts only")
+            is_long_channel = False
     key = os.environ.get(cfg["buffer_key_env"])
     if not key:
         log(f"   {cfg['buffer_key_env']} secret is missing - skipping")
@@ -260,7 +262,8 @@ def run_channel(slug, cfg, pages, dry):
             log(f"   cleanup skipped: {e}")
 
     waiting = [b for b in state["booked"] if parse(b["slot"]) > now]
-    max_queued = 1 if is_long_channel else MAX_QUEUED
+    # with full episodes on, keep one day ahead so pictures stay inside Cloudflare's free daily allowance
+    max_queued = 1 if is_long_channel else 3
     if len(waiting) >= max_queued:
         log(f"   {len(waiting)} posts already waiting - nothing to do")
         save()

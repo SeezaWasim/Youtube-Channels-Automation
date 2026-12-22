@@ -13,6 +13,7 @@ SCHEMA = {
         "youtube_title": {"type": "string"},
         "caption": {"type": "string"},
         "hook_text": {"type": "string"},
+        "character": {"type": "string"},
         "scenes": {"type": "array", "items": {"type": "object", "properties": {
             "say": {"type": "string"}, "visual": {"type": "string"}},
             "required": ["say", "visual"]}},
@@ -43,9 +44,13 @@ def refill(channel, queue, minimum=3):
         topic = ("A practical food or daily habit explainer. Avoid medical advice, disease claims, "
                  "dramatic health promises, and exact statistics. Keep it useful and cautious.")
     else:
-        topic = ("An original, gentle Tinkletown bedtime tale for young children, with one animal "
-                 "character, a small relatable challenge, and a comforting resolution. "
-                 "No scary content, audience comments, or calls to follow.")
+        topic = ("An original, gentle Tinkletown bedtime tale for young children, told in rhyming "
+                 "couplets (each scene's say is one couplet), with one named animal character, a small "
+                 "relatable challenge, a comforting resolution and one clear lesson (sharing, patience, "
+                 "saying sorry, courage, kindness). Also return 'character': a one-line visual "
+                 "description of the main character (species, colour, one clothing item) so every "
+                 "picture shows the same character. youtube_title style: 'Toby Tortoise Keeps Going "
+                 "🐢🏁 #Perseverance #TinkletownTales'. No scary content, audience comments, or calls to follow.")
     prompt = (
         f"Create one NEW video topic pack for {channel}: {topic} "
         "Return JSON with youtube_title (under 90 chars), caption, hook_text, and scenes. "

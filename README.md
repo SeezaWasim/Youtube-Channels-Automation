@@ -11,6 +11,7 @@ one vertical cutdown per day; Tinkletown Tales remains vertical.
   Reels, and TikTok through each channel's existing Buffer account.
 - One 8–12 minute 16:9 episode per day goes directly to the relevant YouTube
   channel for Theology Lab and Better Habit. Buffer does not handle that upload.
+  Until the YouTube secrets below exist, those two channels post shorts only.
 - A single topic pack drives both versions. The vertical cutdown is a concise
   retelling of the same topic with visuals composed for phones. The long script is cached in
   queue/<channel>/long/ for stable retries.
@@ -40,6 +41,5 @@ copyrighted music.
 
 ## Checks
 
-Run `python -m unittest discover -s tests -v` and
-`python -m compileall -q maker`. A sample workflow renders the current short
+Run `python -m compileall -q maker`. A sample workflow renders the current short
 pack without publishing. Check a live run and each destination after enabling.
