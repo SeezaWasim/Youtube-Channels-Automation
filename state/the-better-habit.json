@@ -1,0 +1,41 @@
+{
+  "booked": [
+    {
+      "slot": "2026-12-22T18:30:00.000Z",
+      "pack": "20261219-01-garlic-10-minutes",
+      "title": "Stop Cooking Garlic Right Away 🧄 The 10 Minute Rule #Shorts",
+      "repo_path": "v/the-better-habit/20261219-01-garlic-10-minutes.mp4",
+      "url": "https://seezawasim.github.io/Youtube-Channels-Automation/v/the-better-habit/20261219-01-garlic-10-minutes.mp4",
+      "post_ids": {
+        "tiktok": "6b2a5dce4922e6db938270a7",
+        "instagram": "6b2a5dcf706b0a7980891a38",
+        "youtube": "6b2a5dcf706b0a7980891a3a"
+      }
+    },
+    {
+      "slot": "2026-12-23T18:30:00.000Z",
+      "pack": "20261220-02-protein-myth",
+      "title": "Are You Eating Enough Protein? 🥩 The 0.8g Myth #Shorts",
+      "repo_path": "v/the-better-habit/20261220-02-protein-myth.mp4",
+      "url": "https://seezawasim.github.io/Youtube-Channels-Automation/v/the-better-habit/20261220-02-protein-myth.mp4",
+      "post_ids": {
+        "tiktok": "6b2a5e7cc25139f5a6ec8a5c",
+        "instagram": "6b2a5e7c706b0a7980894e14",
+        "youtube": "6b2a5e7d0a319e7d228c9735"
+      }
+    },
+    {
+      "slot": "2026-12-24T18:30:00.000Z",
+      "pack": "20261221-03-olive-oil-fake",
+      "title": "Your Olive Oil Might Be Fake 🫒 How to Check #Shorts",
+      "repo_path": "v/the-better-habit/20261221-03-olive-oil-fake.mp4",
+      "url": "https://seezawasim.github.io/Youtube-Channels-Automation/v/the-better-habit/20261221-03-olive-oil-fake.mp4",
+      "post_ids": {
+        "tiktok": "6b2a5f120a319e7d228cb646",
+        "instagram": "6b2a5f13706b0a7980897937",
+        "youtube": "6b2a5f13c25139f5a6ecbf07"
+      }
+    }
+  ],
+  "long_uploaded": {}
+}
