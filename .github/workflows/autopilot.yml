@@ -1,4 +1,4 @@
-name: Channel shorts autopilot
+name: Three channel video autopilot
 
 # Makes each channel's daily short and schedules it in that channel's Buffer account.
 # A channel only posts once it is switched on ("enabled": true) in maker/channels.json.
@@ -38,6 +38,10 @@ jobs:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          TTL_YOUTUBE_REFRESH_TOKEN: ${{ secrets.TTL_YOUTUBE_REFRESH_TOKEN }}
+          TBH_YOUTUBE_REFRESH_TOKEN: ${{ secrets.TBH_YOUTUBE_REFRESH_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python maker/poster.py ${{ inputs.dry_run && '--dry-run' || '' }}
       - name: Save queue and state
