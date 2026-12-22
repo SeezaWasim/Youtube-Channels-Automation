@@ -1,0 +1,41 @@
+{
+  "booked": [
+    {
+      "slot": "2026-12-23T00:00:00.000Z",
+      "pack": "20261219-01-ollie-owl-cant-sleep",
+      "title": "Ollie Owl Can't Fall Asleep 🦉🌙 #Patience #BedtimeStory #TinkletownTales",
+      "repo_path": "v/tinkle-town-tales/20261219-01-ollie-owl-cant-sleep.mp4",
+      "url": "https://seezawasim.github.io/Youtube-Channels-Automation/v/tinkle-town-tales/20261219-01-ollie-owl-cant-sleep.mp4",
+      "post_ids": {
+        "tiktok": "6b2a2c63b3fbd43a63c453e6",
+        "instagram": "6b2a2c6463db521ce1321d7a",
+        "youtube": "6b2a2c6457f52dcb110cc99c"
+      }
+    },
+    {
+      "slot": "2026-12-24T00:00:00.000Z",
+      "pack": "20261220-02-penny-shares-umbrella",
+      "title": "Penny Panda's Big Umbrella ☔🐼 #Sharing #Kindness #TinkletownTales",
+      "repo_path": "v/tinkle-town-tales/20261220-02-penny-shares-umbrella.mp4",
+      "url": "https://seezawasim.github.io/Youtube-Channels-Automation/v/tinkle-town-tales/20261220-02-penny-shares-umbrella.mp4",
+      "post_ids": {
+        "tiktok": "6b2a2d33b3b57be55d2c3fa5",
+        "instagram": "6b2a2d3457f52dcb110d20eb",
+        "youtube": "6b2a2d34b73269c566314e51"
+      }
+    },
+    {
+      "slot": "2026-12-25T00:00:00.000Z",
+      "pack": "20261221-03-toby-tortoise-race",
+      "title": "Toby Tortoise Keeps Going 🐢🏁 #Perseverance #TinkletownTales",
+      "repo_path": "v/tinkle-town-tales/20261221-03-toby-tortoise-race.mp4",
+      "url": "https://seezawasim.github.io/Youtube-Channels-Automation/v/tinkle-town-tales/20261221-03-toby-tortoise-race.mp4",
+      "post_ids": {
+        "tiktok": "6b2a2dffb3b57be55d2c8cfb",
+        "instagram": "6b2a2e018ce2727aa1309ff5",
+        "youtube": "6b2a2e018ce2727aa1309ffe"
+      }
+    }
+  ],
+  "long_uploaded": {}
+}
