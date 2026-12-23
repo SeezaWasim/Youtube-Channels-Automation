@@ -162,6 +162,19 @@ def wikimedia_painting(query, work, n, used):
     return None
 
 
+STOP = {"with", "from", "into", "over", "under", "that", "this", "your", "close", "shot", "macro", "bright",
+        "fresh", "small", "big", "dramatic", "lighting", "table", "wooden", "kitchen", "healthy"}
+
+
+def tags_match(query, tags):
+    """Pixabay ranks by popularity, so keep only hits whose tags share a real word with the search."""
+    words = [w.rstrip("s") for w in re.findall(r"[a-z]+", query.lower()) if len(w) > 3 and w not in STOP]
+    if not words:
+        return True
+    t = tags.lower()
+    return any(w[:5] in t for w in words)
+
+
 def pixabay_video(query, work, n, used):
     key = os.environ.get("PIXABAY_API_KEY")
     if not key:
@@ -174,7 +187,7 @@ def pixabay_video(query, work, n, used):
         return None
     random.Random(query).shuffle(hits)
     for h in sorted(hits, key=lambda h: h.get("duration", 0) < 6):
-        if h["id"] in used:
+        if h["id"] in used or not tags_match(query, h.get("tags", "")):
             continue
         vids = h.get("videos", {})
         v = vids.get("large") if vids.get("large", {}).get("url") else vids.get("medium")
@@ -197,7 +210,7 @@ def pixabay_image(query, work, n, used):
     except Exception:
         return None
     for h in hits:
-        if h["id"] in used:
+        if h["id"] in used or not tags_match(query, h.get("tags", "")):
             continue
         dest = work / f"v{n}.jpg"
         if get(h["largeImageURL"], dest):
