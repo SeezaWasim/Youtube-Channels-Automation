@@ -31,7 +31,7 @@ ROOT = HERE.parent
 CACHE = ROOT / ".cache"
 FONTS = CACHE / "fonts"
 W, H, FPS = 1080, 1920, 30
-UA = {"User-Agent": "ChannelShortsMaker/1.0 (GitHub Actions; contact via repository owner)"}
+UA = {"User-Agent": "ChannelShortsMaker/1.1 (https://github.com/SeezaWasim/Youtube-Channels-Automation) python-requests"}
 
 FONT_FILES = {
     "Anton": "https://raw.githubusercontent.com/google/fonts/main/ofl/anton/Anton-Regular.ttf",
@@ -135,7 +135,7 @@ def wikimedia_painting(query, work, n, used):
     api = "https://commons.wikimedia.org/w/api.php"
     params = {"action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
               "gsrsearch": f"{query} filetype:bitmap", "gsrlimit": 25, "prop": "imageinfo",
-              "iiprop": "url|size|mime", "iiurlwidth": 2400}
+              "iiprop": "url|size|mime", "iiurlwidth": 1920}
     try:
         pages = requests.get(api, params=params, headers=UA, timeout=60).json().get("query", {}).get("pages", {})
     except Exception as e:
@@ -155,6 +155,7 @@ def wikimedia_painting(query, work, n, used):
         cands.append(url)
     for url in cands[:4]:
         dest = work / f"v{n}.jpg"
+        time.sleep(1)
         if get(url, dest):
             used.add(url)
             return dest
@@ -191,7 +192,7 @@ def pixabay_image(query, work, n, used):
     if not key:
         return None
     try:
-        hits = requests.get("https://pixabay.com/api/", params={"key": key, "q": query, "per_page": 20,
+        hits = requests.get("https://pixabay.com/api/", params={"key": key, "q": query, "per_page": 20, "image_type": "photo",
                             "safesearch": "true", "orientation": "horizontal" if W > H else "vertical"}, timeout=60).json().get("hits", [])
     except Exception:
         return None
@@ -334,7 +335,7 @@ def ass_escape(s):
 def captions(cfg, pack, words, total, path):
     font = "Luckiest Guy" if cfg.get("font") == "Baloo" else cfg.get("font", "Anton")
     landscape = W > H
-    cap_size, hook_size = (58, 76) if landscape else (92, 112)
+    cap_size, hook_size = (74, 92) if landscape else (92, 112)
     cap_y, hook_y = (H - 115, 105) if landscape else (H - 560, 260)
     hl = cfg.get("highlight", "&H0000E5FF").rstrip("&") + "&"
     hook_col = cfg.get("hook_color", "&H0000E5FF")

@@ -28,8 +28,8 @@ def validate(pack, seed):
     if not isinstance(scenes, list) or not 10 <= len(scenes) <= 14:
         raise ValueError("Long episode needs 10–14 scenes")
     words = sum(len(re.findall(r"\b[\w']+\b", s.get("say", ""))) for s in scenes)
-    if not 950 <= words <= 1500:
-        raise ValueError(f"Long episode needs 950–1500 words; got {words}")
+    if not 1300 <= words <= 1900:
+        raise ValueError(f"Long episode needs 1300–1900 words; got {words}")
     if any(not s.get("say") or not s.get("visual") for s in scenes):
         raise ValueError("Every scene needs narration and a visual")
     pack["youtube_title"] = re.sub(r"\s*#Shorts\b", "", pack.get("youtube_title") or
@@ -62,9 +62,9 @@ def generate(channel, seed_path):
         "10 to 14 objects, each with say (spoken narration), visual (specific image prompt) and "
         "keywords (6 short 1-3 word search terms for stock footage or classic paintings of that scene, "
         "e.g. 'olive oil pouring', 'Moses Red Sea'). "
-        "Total spoken narration must be 950 to 1500 words, for an 8–12 minute video. "
+        "Total spoken narration must be 1400 to 1800 words, for an 8–12 minute video. "
         "Use a clear beginning, explanation, useful takeaway, and ending. "
-        "Each scene should be 75–115 words and have one visually coherent subject. "
+        "Each scene should be 110–150 words and have one visually coherent subject. "
         "Use 16:9 imagery. No calls to buy, no fake quotations, no repetition to pad length. "
         f"{guard}\nSeed: {json.dumps(seed, ensure_ascii=False)}"
     )
