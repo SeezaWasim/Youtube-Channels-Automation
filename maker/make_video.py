@@ -223,7 +223,7 @@ CF_EXHAUSTED = False   # set once Cloudflare says the free daily allowance is us
 
 
 def ai_picture(prompt, work, n, seed):
-    """Free AI picture: Cloudflare Workers AI (free 10k neurons/day) if its keys are set, else Pollinations."""
+    """Free AI picture from Cloudflare Workers AI (free 10k neurons/day); None if it can't make one."""
     import base64
     dest = work / f"v{n}.jpg"
     global CF_EXHAUSTED
@@ -234,7 +234,7 @@ def ai_picture(prompt, work, n, seed):
         attempts = [
             ("flux-2-klein-4b", dict(files={"prompt": (None, prompt[:2000]), "width": (None, "1344" if W > H else "768"),
                                             "height": (None, "768" if W > H else "1344"), "seed": (None, str(seed))})),
-            ("flux-1-schnell", dict(json={"prompt": prompt[:2000], "steps": 6, "seed": seed})),
+            ("flux-1-schnell", dict(json={"prompt": prompt[:2000], "steps": 6})),   # schnell rejects a seed
         ]
         for model, kw in attempts:
             if CF_EXHAUSTED:
@@ -259,13 +259,8 @@ def ai_picture(prompt, work, n, seed):
                 except requests.RequestException as e:
                     log(f"   Cloudflare {model} error: {e.__class__.__name__}")
                 time.sleep(5 * (i + 1))
-    url = ("https://image.pollinations.ai/prompt/" + urllib.parse.quote(prompt) +
-           f"?width={W}&height={H}&model=flux&nologo=true&seed={seed}")
-    params = {}
-    if os.environ.get("POLLINATIONS_TOKEN"):
-        params["token"] = os.environ["POLLINATIONS_TOKEN"]
-    if get(url, dest, tries=3, timeout=240, params=params):
-        return dest
+    # No Pollinations fallback: without a key it stamps a "pollinations.ai" watermark on the picture.
+    # make_visual() falls back to free stock pictures or paintings instead.
     return None
 
 
@@ -299,7 +294,8 @@ def make_visual(cfg, pack, scene, work, n, used):
                     break
         else:
             for t in terms[:3]:
-                path = pixabay_video(t, work, n, used)
+                path = (pixabay_image(t, work, n, used) or pixabay_video(t, work, n, used)) \
+                    if cfg.get("long_stock") == "photos" else pixabay_video(t, work, n, used)
                 if path:
                     break
     if not path:
