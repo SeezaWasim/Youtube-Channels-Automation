@@ -205,12 +205,16 @@ def pixabay_image(query, work, n, used):
     return None
 
 
+CF_EXHAUSTED = False   # set once Cloudflare says the free daily allowance is used up
+
+
 def ai_picture(prompt, work, n, seed):
     """Free AI picture: Cloudflare Workers AI (free 10k neurons/day) if its keys are set, else Pollinations."""
     import base64
     dest = work / f"v{n}.jpg"
+    global CF_EXHAUSTED
     acct, tok = os.environ.get("CF_ACCOUNT_ID"), os.environ.get("CF_API_TOKEN")
-    if acct and tok:
+    if acct and tok and not CF_EXHAUSTED:
         base = f"https://api.cloudflare.com/client/v4/accounts/{acct}/ai/run/@cf/black-forest-labs/"
         h = {"Authorization": f"Bearer {tok}"}
         attempts = [
@@ -219,6 +223,8 @@ def ai_picture(prompt, work, n, seed):
             ("flux-1-schnell", dict(json={"prompt": prompt[:2000], "steps": 6, "seed": seed})),
         ]
         for model, kw in attempts:
+            if CF_EXHAUSTED:
+                break
             for i in range(3):
                 try:
                     r = requests.post(base + model, headers=h, timeout=180, **kw)
@@ -230,6 +236,10 @@ def ai_picture(prompt, work, n, seed):
                         dest.write_bytes(r.content)
                         return dest
                     log(f"   Cloudflare {model}: {r.status_code} {r.text[:200]}")
+                    if r.status_code == 429 and "daily free allocation" in r.text:
+                        CF_EXHAUSTED = True
+                        log("   Cloudflare's free daily allowance is used up - using free stock pictures for the rest of this run")
+                        break
                     if r.status_code in (400, 404, 422):
                         break
                 except requests.RequestException as e:
@@ -260,6 +270,24 @@ def make_visual(cfg, pack, scene, work, n, used):
         prompt = f"{cfg.get('style', '')}. {pack.get('character', '')}. Scene: {q}. {orientation}. No text, no words, no letters, no labels, no signs, no packaging print."
         seed = int(hashlib.md5(pack["youtube_title"].encode()).hexdigest()[:6], 16) + n
         path = ai_picture(prompt, work, n, seed)
+    if not path and src == "ai_pictures":
+        # free fallbacks when no AI picture could be made (e.g. Cloudflare's daily allowance is used up)
+        terms = stock_terms({"visual": q})
+        if cfg.get("name") == "The Theology Lab":
+            for t in terms[:3]:
+                path = wikimedia_painting(f"{t} painting", work, n, used)
+                if path:
+                    break
+        elif cfg.get("made_for_kids"):
+            for t in terms[:3]:
+                path = pixabay_image(f"{t} cartoon", work, n, used) or pixabay_image(t, work, n, used)
+                if path:
+                    break
+        else:
+            for t in terms[:3]:
+                path = pixabay_video(t, work, n, used)
+                if path:
+                    break
     if not path:
         path = pixabay_image(q, work, n, used)
     if not path:
