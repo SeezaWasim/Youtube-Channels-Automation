@@ -409,6 +409,8 @@ def free_visual(cfg, channel_paintings, term, work, n, used):
     if channel_paintings:
         return (wikimedia_painting(f"{term} painting", work, n, used)
                 or wikimedia_painting(term, work, n, used) or pixabay_image(term, work, n, used))
+    if cfg.get("long_stock") == "photos":   # food footage on Pixabay is hit and miss; photos match far better
+        return pixabay_image(term, work, n, used) or pixabay_video(term, work, n, used)
     return pixabay_video(term, work, n, used) or pixabay_image(term, work, n, used)
 
 
@@ -423,7 +425,7 @@ def long_scene_clips(cfg, pack, scene, dur, work, i, used):
     for j in range(shots):
         n = i * 100 + j
         src = None
-        if j == 0 and i % 2 == 0:   # AI picture on every other scene keeps two episodes a day inside Cloudflare's free allowance
+        if j == 0 and (i % 2 == 0 or cfg.get("long_ai_every_scene")):   # AI picture on every other scene keeps two episodes a day inside Cloudflare's free allowance
             try:
                 src = make_visual(cfg, pack, scene, work, n, used)
             except Exception as e:

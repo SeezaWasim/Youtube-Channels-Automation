@@ -51,7 +51,9 @@
       "6b253dc5b77058c0401017f1",
       "6b253decb77058c040101b92",
       "6b253ecfb77058c040102da8"
-    ]
+    ],
+    "long_stock": "photos",
+    "long_ai_every_scene": true
   },
   "tinkle-town-tales": {
     "name": "Tinkletown Tales",
