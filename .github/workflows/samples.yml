@@ -62,7 +62,17 @@ jobs:
       - name: Save sample in the repo (samples/)
         if: success()
         run: |
-          mkdir -p samples && cp out/*.mp4 samples/
+          mkdir -p samples
+          for f in out/*.mp4; do
+            # GitHub refuses files over 100 MB: keep a smaller 720p preview copy of long episodes
+            if [ $(stat -c%s "$f") -gt 95000000 ]; then
+              d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")
+              kbps=$(python3 -c "print(int(85e6*8/1000/float('$d')) - 128)")
+              ffmpeg -v error -y -i "$f" -vf scale=1280:-2 -c:v libx264 -preset veryfast -b:v ${kbps}k -maxrate ${kbps}k -bufsize $((kbps*2))k -c:a aac -b:a 96k -movflags +faststart "samples/$(basename "$f")"
+            else
+              cp "$f" samples/
+            fi
+          done
           git config user.name "Sample maker"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add samples queue/*/long 2>/dev/null; git commit -q -m "sample: ${{ matrix.channel }} [skip ci]"
