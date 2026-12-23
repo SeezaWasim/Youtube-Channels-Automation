@@ -470,7 +470,9 @@ def make(channel, pack_path, out, landscape=False):
                 "-map", "[v]", "-map", "[a]"]
     else:
         cmd += ["-vf", vf, "-map", "0:v", "-map", "1:a"]
-    cmd += ["-t", f"{total:.3f}", "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-pix_fmt", "yuv420p",
+    # cap the bitrate so a 12-minute 1080p episode stays well under GitHub Pages' 100 MB file limit
+    cap = ["-maxrate", "6M", "-bufsize", "12M"] if W > H else ["-maxrate", "8M", "-bufsize", "16M"]
+    cmd += ["-t", f"{total:.3f}", "-c:v", "libx264", "-preset", "medium", "-crf", "21", *cap, "-pix_fmt", "yuv420p",
             "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(out)]
     run(cmd)
     log(f"Done: {out} ({out.stat().st_size / 1e6:.1f} MB, {duration(out):.1f}s)")
