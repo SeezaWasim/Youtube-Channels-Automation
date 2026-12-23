@@ -1,6 +1,6 @@
 {
   "account": "The Theology Lab",
-  "updated": "2026-12-22T19:34:33+00:00",
+  "updated": "2026-12-23T19:14:56+00:00",
   "channels": [
     {
       "id": "6b253a3fb77058c0400fd1fa",
@@ -27,6 +27,41 @@
   "posts": [
     {
       "service": "tiktok",
+      "sentAt": "2026-12-23T13:14:11.493Z",
+      "link": "https://tiktok.com/@_bible.facts101_/video/7722483952451210510",
+      "text_start": "Genesis 1 reads like an ancient temple dedication, not a science textbook.\n\n💬 Ha",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "sentAt": "2026-12-23T13:06:14.567Z",
+      "link": "https://www.instagram.com/reel/DhSsP1AyQf1/",
+      "text_start": "Genesis 1 reads like an ancient temple dedication, not a science textbook.\n\n💬 Ha",
+      "metrics": {}
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-12-23T13:03:07.741Z",
+      "link": "https://www.youtube.com/shorts/kYdOQThcQ04",
+      "text_start": "Genesis 1 reads like an ancient temple dedication, not a science textbook.\n\n💬 Ha",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
+    {
+      "service": "tiktok",
       "sentAt": "2026-12-22T13:03:40.366Z",
       "link": "https://www.tiktok.com/@_bible.facts101_/video/7722112408063347981?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "text_start": "Jesus didn't pick bread and wine at random. Every piece of that last meal was al",
@@ -34,10 +69,10 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 75,
+        "views": 76,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 4.32,
+        "totalTimeWatched": 4.38,
         "averageTimeWatched": 3.29
       }
     },
@@ -46,7 +81,17 @@
       "sentAt": "2026-12-22T13:02:10.762Z",
       "link": "https://www.instagram.com/reel/DhQHJS5ByV8/",
       "text_start": "Jesus didn't pick bread and wine at random. Every piece of that last meal was al",
-      "metrics": {}
+      "metrics": {
+        "reactions": 6,
+        "comments": 0,
+        "engagementRate": 6.31,
+        "views": 146,
+        "shares": 0,
+        "saves": 1,
+        "totalTimeWatched": 43.56,
+        "averageTimeWatched": 23.13,
+        "reach": 111
+      }
     },
     {
       "service": "youtube",
@@ -54,10 +99,10 @@
       "link": "https://www.youtube.com/shorts/BXR1KpaGcW4",
       "text_start": "Jesus didn't pick bread and wine at random. Every piece of that last meal was al",
       "metrics": {
-        "reactions": 0,
+        "reactions": 51,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 0
+        "engagementRate": 15.84,
+        "views": 322
       }
     },
     {

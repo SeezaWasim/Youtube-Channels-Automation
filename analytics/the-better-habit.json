@@ -1,6 +1,6 @@
 {
   "account": "The Better Habit",
-  "updated": "2026-12-22T19:34:34+00:00",
+  "updated": "2026-12-23T19:14:58+00:00",
   "channels": [
     {
       "id": "6b253ecfb77058c040102da8",
@@ -27,10 +27,55 @@
   "posts": [
     {
       "service": "instagram",
+      "sentAt": "2026-12-23T18:33:15.198Z",
+      "link": "https://www.instagram.com/reel/DhTRz2JhtYq/",
+      "text_start": "The protein number on most charts is the minimum to avoid deficiency, not the am",
+      "metrics": {}
+    },
+    {
+      "service": "tiktok",
+      "sentAt": "2026-12-23T18:32:47.690Z",
+      "link": "https://tiktok.com/@user5394061995827/video/7722568802805763346",
+      "text_start": "The protein number on most charts is the minimum to avoid deficiency, not the am",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-12-23T18:31:09.774Z",
+      "link": "https://www.youtube.com/shorts/hadP5A-c95Y",
+      "text_start": "The protein number on most charts is the minimum to avoid deficiency, not the am",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
+    {
+      "service": "instagram",
       "sentAt": "2026-12-22T18:33:38.909Z",
       "link": "https://www.instagram.com/reel/DhQtBkazBTu/",
       "text_start": "You might be cooking the best part of garlic away. Chop it, then wait 10 minutes",
-      "metrics": {}
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 0.97,
+        "views": 113,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 11.48,
+        "averageTimeWatched": 6.56,
+        "reach": 103
+      }
     },
     {
       "service": "tiktok",
@@ -41,11 +86,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0,
+        "views": 34,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0
+        "totalTimeWatched": 2.85,
+        "averageTimeWatched": 2.39
       }
     },
     {
