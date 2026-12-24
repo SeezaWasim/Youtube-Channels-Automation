@@ -1,6 +1,6 @@
 {
   "account": "The Better Habit",
-  "updated": "2026-12-23T19:14:58+00:00",
+  "updated": "2026-12-24T19:08:16+00:00",
   "channels": [
     {
       "id": "6b253ecfb77058c040102da8",
@@ -27,16 +27,16 @@
   "posts": [
     {
       "service": "instagram",
-      "sentAt": "2026-12-23T18:33:15.198Z",
-      "link": "https://www.instagram.com/reel/DhTRz2JhtYq/",
-      "text_start": "The protein number on most charts is the minimum to avoid deficiency, not the am",
+      "sentAt": "2026-12-24T18:32:51.573Z",
+      "link": "https://www.instagram.com/reel/DhV2l1PqgOs/",
+      "text_start": "Tests have found many supermarket extra virgin olive oils don't meet the extra v",
       "metrics": {}
     },
     {
       "service": "tiktok",
-      "sentAt": "2026-12-23T18:32:47.690Z",
-      "link": "https://tiktok.com/@user5394061995827/video/7722568802805763346",
-      "text_start": "The protein number on most charts is the minimum to avoid deficiency, not the am",
+      "sentAt": "2026-12-24T18:32:18.486Z",
+      "link": "https://tiktok.com/@user5394061995827/video/7722939975741951240",
+      "text_start": "Tests have found many supermarket extra virgin olive oils don't meet the extra v",
       "metrics": {
         "reactions": 0,
         "comments": 0,
@@ -50,6 +50,51 @@
     },
     {
       "service": "youtube",
+      "sentAt": "2026-12-24T18:31:30.380Z",
+      "link": "https://www.youtube.com/shorts/EZ9Yt82x3WM",
+      "text_start": "Tests have found many supermarket extra virgin olive oils don't meet the extra v",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "sentAt": "2026-12-23T18:33:15.198Z",
+      "link": "https://www.instagram.com/reel/DhTRz2JhtYq/",
+      "text_start": "The protein number on most charts is the minimum to avoid deficiency, not the am",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 107,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 9.15,
+        "averageTimeWatched": 5.28,
+        "reach": 104
+      }
+    },
+    {
+      "service": "tiktok",
+      "sentAt": "2026-12-23T18:32:47.690Z",
+      "link": "https://tiktok.com/@user5394061995827/video/7722568802805763346",
+      "text_start": "The protein number on most charts is the minimum to avoid deficiency, not the am",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 15,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 1.07,
+        "averageTimeWatched": 2.81
+      }
+    },
+    {
+      "service": "youtube",
       "sentAt": "2026-12-23T18:31:09.774Z",
       "link": "https://www.youtube.com/shorts/hadP5A-c95Y",
       "text_start": "The protein number on most charts is the minimum to avoid deficiency, not the am",
@@ -57,7 +102,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0
+        "views": 18
       }
     },
     {
@@ -86,11 +131,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 34,
+        "views": 43,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 2.85,
-        "averageTimeWatched": 2.39
+        "reach": 17,
+        "totalTimeWatched": 3.27,
+        "averageTimeWatched": 2.28
       }
     },
     {

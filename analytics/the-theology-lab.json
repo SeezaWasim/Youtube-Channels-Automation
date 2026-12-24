@@ -1,6 +1,6 @@
 {
   "account": "The Theology Lab",
-  "updated": "2026-12-23T19:14:56+00:00",
+  "updated": "2026-12-24T19:08:11+00:00",
   "channels": [
     {
       "id": "6b253a3fb77058c0400fd1fa",
@@ -26,10 +26,17 @@
   "scheduled_posts": 6,
   "posts": [
     {
+      "service": "instagram",
+      "sentAt": "2026-12-24T13:06:11.319Z",
+      "link": "https://www.instagram.com/reel/DhVRKSUxzNh/",
+      "text_start": "Job lost his wealth, his children and his health in a single season. What he did",
+      "metrics": {}
+    },
+    {
       "service": "tiktok",
-      "sentAt": "2026-12-23T13:14:11.493Z",
-      "link": "https://tiktok.com/@_bible.facts101_/video/7722483952451210510",
-      "text_start": "Genesis 1 reads like an ancient temple dedication, not a science textbook.\n\n💬 Ha",
+      "sentAt": "2026-12-24T13:04:51.073Z",
+      "link": "https://tiktok.com/@_bible.facts101_/video/7722855580695612685",
+      "text_start": "Job lost his wealth, his children and his health in a single season. What he did",
       "metrics": {
         "reactions": 0,
         "comments": 0,
@@ -42,11 +49,49 @@
       }
     },
     {
+      "service": "youtube",
+      "sentAt": "2026-12-24T13:03:49.196Z",
+      "link": "https://www.youtube.com/shorts/tPrHPlRJXHk",
+      "text_start": "Job lost his wealth, his children and his health in a single season. What he did",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
+    {
+      "service": "tiktok",
+      "sentAt": "2026-12-23T13:14:11.493Z",
+      "link": "https://tiktok.com/@_bible.facts101_/video/7722483952451210510",
+      "text_start": "Genesis 1 reads like an ancient temple dedication, not a science textbook.\n\n💬 Ha",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 74,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 8.53,
+        "averageTimeWatched": 6.18
+      }
+    },
+    {
       "service": "instagram",
       "sentAt": "2026-12-23T13:06:14.567Z",
       "link": "https://www.instagram.com/reel/DhSsP1AyQf1/",
       "text_start": "Genesis 1 reads like an ancient temple dedication, not a science textbook.\n\n💬 Ha",
-      "metrics": {}
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 20,
+        "views": 6,
+        "shares": 0,
+        "saves": 1,
+        "totalTimeWatched": 0.89,
+        "averageTimeWatched": 10.69,
+        "reach": 5
+      }
     },
     {
       "service": "youtube",
@@ -54,10 +99,10 @@
       "link": "https://www.youtube.com/shorts/kYdOQThcQ04",
       "text_start": "Genesis 1 reads like an ancient temple dedication, not a science textbook.\n\n💬 Ha",
       "metrics": {
-        "reactions": 0,
+        "reactions": 22,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 0
+        "engagementRate": 10.28,
+        "views": 214
       }
     },
     {
@@ -71,7 +116,7 @@
         "engagementRate": 0,
         "views": 76,
         "shares": 0,
-        "reach": 0,
+        "reach": 76,
         "totalTimeWatched": 4.38,
         "averageTimeWatched": 3.29
       }
@@ -84,13 +129,13 @@
       "metrics": {
         "reactions": 6,
         "comments": 0,
-        "engagementRate": 6.31,
-        "views": 146,
+        "engagementRate": 6.25,
+        "views": 147,
         "shares": 0,
         "saves": 1,
-        "totalTimeWatched": 43.56,
-        "averageTimeWatched": 23.13,
-        "reach": 111
+        "totalTimeWatched": 43.62,
+        "averageTimeWatched": 22.96,
+        "reach": 112
       }
     },
     {
@@ -101,8 +146,8 @@
       "metrics": {
         "reactions": 51,
         "comments": 0,
-        "engagementRate": 15.84,
-        "views": 322
+        "engagementRate": 15.36,
+        "views": 332
       }
     },
     {

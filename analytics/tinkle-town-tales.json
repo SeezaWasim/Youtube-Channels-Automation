@@ -1,6 +1,6 @@
 {
   "account": "Tinkletown Tales",
-  "updated": "2026-12-23T19:15:00+00:00",
+  "updated": "2026-12-24T19:08:32+00:00",
   "channels": [
     {
       "id": "6b254140b77058c040105466",
@@ -27,9 +27,9 @@
   "posts": [
     {
       "service": "instagram",
-      "sentAt": "2026-12-23T00:05:23.617Z",
-      "link": "https://www.instagram.com/reel/DhRS3omzWd-/",
-      "text_start": "Ollie Owl tries everything to fall asleep. Then Grandma Owl shares a secret. 🦉🌙\n",
+      "sentAt": "2026-12-24T00:08:43.483Z",
+      "link": "https://www.instagram.com/reel/DhT35GDhEVi/",
+      "text_start": "When the rain comes pouring down, Penny Panda learns that an umbrella is better ",
       "metrics": {
         "reactions": 0,
         "comments": 0,
@@ -37,9 +37,54 @@
         "views": 5,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 0.1,
-        "averageTimeWatched": 1.25,
+        "totalTimeWatched": 0.12,
+        "averageTimeWatched": 1.39,
         "reach": 5
+      }
+    },
+    {
+      "service": "tiktok",
+      "sentAt": "2026-12-24T00:03:38.653Z",
+      "link": "https://tiktok.com/@tinkle.town.tales/video/7722654218628222260",
+      "text_start": "When the rain comes pouring down, Penny Panda learns that an umbrella is better ",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 19,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 4.02,
+        "averageTimeWatched": 2.57
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-12-24T00:02:03.282Z",
+      "link": "https://www.youtube.com/shorts/dHiq87es0eo",
+      "text_start": "When the rain comes pouring down, Penny Panda learns that an umbrella is better ",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "sentAt": "2026-12-23T00:05:23.617Z",
+      "link": "https://www.instagram.com/reel/DhRS3omzWd-/",
+      "text_start": "Ollie Owl tries everything to fall asleep. Then Grandma Owl shares a secret. 🦉🌙\n",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 7,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 0.14,
+        "averageTimeWatched": 1.43,
+        "reach": 6
       }
     },
     {
@@ -54,8 +99,8 @@
         "views": 23,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 3.27,
-        "averageTimeWatched": 2.16
+        "totalTimeWatched": 3.28,
+        "averageTimeWatched": 2.15
       }
     },
     {
@@ -64,10 +109,10 @@
       "link": "https://www.youtube.com/shorts/ay7NFMlCOjM",
       "text_start": "Ollie Owl tries everything to fall asleep. Then Grandma Owl shares a secret. 🦉🌙\n",
       "metrics": {
-        "reactions": 0,
+        "reactions": 1,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 0
+        "engagementRate": 100,
+        "views": 1
       }
     },
     {
