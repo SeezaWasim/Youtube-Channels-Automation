@@ -10,7 +10,8 @@
         "tiktok": "6b2a5b0a4922e6db93814885",
         "instagram": "6b2a5b0bc25139f5a6eb2485",
         "youtube": "6b2a5b0c0a319e7d228b3d03"
-      }
+      },
+      "cleaned": true
     },
     {
       "slot": "2026-12-23T13:00:00.000Z",
@@ -71,6 +72,18 @@
         "tiktok": "6b2d7dff9b795f9a8dc287fe",
         "instagram": "6b2d7e0061e424a9f8b73889",
         "youtube": "6b2d7e00a2e99338950630be"
+      }
+    },
+    {
+      "slot": "2026-12-28T13:00:00.000Z",
+      "pack": "20261225-07-the-word",
+      "title": "Why John Called Jesus \"The Word\" ✨ John 1 #Shorts",
+      "repo_path": "v/the-theology-lab/20261225-07-the-word.mp4",
+      "url": "https://seezawasim.github.io/Youtube-Channels-Automation/v/the-theology-lab/20261225-07-the-word.mp4",
+      "post_ids": {
+        "tiktok": "6b2ecd6c73b72b98a4d09876",
+        "instagram": "6b2ecd6d9150bd720a623c80",
+        "youtube": "6b2ecd6d1190b2fe84ba6404"
       }
     }
   ],

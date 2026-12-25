@@ -10,7 +10,8 @@
         "tiktok": "6b2a5dce4922e6db938270a7",
         "instagram": "6b2a5dcf706b0a7980891a38",
         "youtube": "6b2a5dcf706b0a7980891a3a"
-      }
+      },
+      "cleaned": true
     },
     {
       "slot": "2026-12-23T18:30:00.000Z",
@@ -72,6 +73,18 @@
         "tiktok": "6b2d7eccbc1a406ff0c02981",
         "instagram": "6b2d7ecd780f48bf2a814c09",
         "youtube": "6b2d7ecd61e424a9f8b7848b"
+      }
+    },
+    {
+      "slot": "2026-12-28T18:30:00.000Z",
+      "pack": "20261225-07-fasting-16-hours",
+      "title": "What Happens After 16 Hours Without Food? ⏰ #Shorts",
+      "repo_path": "v/the-better-habit/20261225-07-fasting-16-hours.mp4",
+      "url": "https://seezawasim.github.io/Youtube-Channels-Automation/v/the-better-habit/20261225-07-fasting-16-hours.mp4",
+      "post_ids": {
+        "tiktok": "6b2ece1920526577bb7bed7d",
+        "instagram": "6b2ece1a2b0a871074f4ad22",
+        "youtube": "6b2ece1a6a8dfd2bf7eaed4d"
       }
     }
   ],
