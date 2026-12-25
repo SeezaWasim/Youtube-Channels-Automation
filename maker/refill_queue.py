@@ -35,8 +35,8 @@ def problems(pack, titles):
     if not 7 <= len(scenes) <= 10:
         bad.append(f"It has {len(scenes)} scenes; write exactly 8.")
     if count < MIN_WORDS:
-        bad.append(f"The spoken text is only {count} words; write about 120 by making every "
-                   "scene's say 14 to 18 words long.")
+        bad.append(f"The spoken text is only {count} words; write about 120. Add one concrete detail "
+                   "or example to each scene. Do not pad sentences with filler words.")
     if count > MAX_WORDS:
         bad.append(f"The spoken text is {count} words; cut it to about 130.")
     if any(not s.get("say") or not s.get("visual") for s in scenes):
@@ -120,6 +120,9 @@ def refill(channel, queue, minimum=3):
             "Write exactly 8 scenes, each with say (one or two spoken sentences, 14 to 18 words) and "
             "visual (one specific image prompt, with no text or labels in the picture). "
             "The spoken text must total 110 to 140 words. "
+            "Scene 1 opens with a surprising question or claim. Every scene adds a new, true, specific point, "
+            "in plain spoken English with no filler words and no repeated ideas. "
+            "Pictures must fit the time and place of the story, with nothing modern in ancient scenes. "
             "No copyrighted characters or brand names. No duplicate of these prior titles: "
             + json.dumps(titles[-60:], ensure_ascii=False)
             + ("\nCopy the format, tone and length of this example, but not its subject:\n"
