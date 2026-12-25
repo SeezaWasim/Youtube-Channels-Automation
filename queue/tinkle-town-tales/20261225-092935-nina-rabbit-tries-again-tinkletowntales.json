@@ -1,0 +1,36 @@
+{
+  "youtube_title": "Nina Rabbit Tries Again 🐰💪 #TinkletownTales",
+  "caption": "Nina Rabbit learns to keep trying after making a mistake.",
+  "hook_text": "Meet Nina Rabbit, who learns a valuable lesson about perseverance.",
+  "character": "A little white rabbit wearing a pink bow",
+  "scenes": [
+    {
+      "say": "Nina Rabbit tried to bake a cake, but it didn't turn out right, what a mistake!",
+      "visual": "A little white rabbit in a pink bow standing in front of a messy kitchen with a burnt cake."
+    },
+    {
+      "say": "She felt sad and wanted to quit, but then she thought to try again with all her might.",
+      "visual": "A little white rabbit in a pink bow sitting on the floor with a mixing bowl and ingredients."
+    },
+    {
+      "say": "Nina measured and mixed with care, and put the cake in the oven to bake and share.",
+      "visual": "A little white rabbit in a pink bow carefully measuring ingredients."
+    },
+    {
+      "say": "This time it turned out perfect and delicious, oh what a wonderful sight!",
+      "visual": "A little white rabbit in a pink bow taking a perfectly baked cake out of the oven."
+    },
+    {
+      "say": "Nina learned that when we make a mistake, we can try again and make it great.",
+      "visual": "A little white rabbit in a pink bow smiling and holding up a plate with a slice of cake."
+    },
+    {
+      "say": "So if you fail, don't give up the quest, just try again and do your best.",
+      "visual": "A little white rabbit in a pink bow standing in front of a blackboard with the words 'Try Again' written on it."
+    },
+    {
+      "say": "You'll be proud of yourself and feel happy too, when you try again and see it through.",
+      "visual": "A little white rabbit in a pink bow jumping up and down with joy, surrounded by balloons and confetti."
+    }
+  ]
+}
