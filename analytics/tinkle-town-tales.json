@@ -1,6 +1,6 @@
 {
   "account": "Tinkletown Tales",
-  "updated": "2026-12-24T19:08:32+00:00",
+  "updated": "2026-12-25T18:56:02+00:00",
   "channels": [
     {
       "id": "6b254140b77058c040105466",
@@ -25,6 +25,51 @@
   },
   "scheduled_posts": 9,
   "posts": [
+    {
+      "service": "instagram",
+      "sentAt": "2026-12-25T00:06:08.156Z",
+      "link": "https://www.instagram.com/reel/DhWck6xBydr/",
+      "text_start": "Toby is the slowest in the Tinkletown race, but he never stops. 🐢🏁\n\n✨ A new Tink",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 6,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 0.26,
+        "averageTimeWatched": 3.14,
+        "reach": 5
+      }
+    },
+    {
+      "service": "tiktok",
+      "sentAt": "2026-12-25T00:03:59.811Z",
+      "link": "https://tiktok.com/@tinkle.town.tales/video/7723025332235799828",
+      "text_start": "Toby is the slowest in the Tinkletown race, but he never stops. 🐢🏁\n\n✨ A new Tink",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 6,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 3.37,
+        "averageTimeWatched": 2.27
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-12-25T00:02:25.476Z",
+      "link": "https://www.youtube.com/shorts/f3ks58xpCy8",
+      "text_start": "Toby is the slowest in the Tinkletown race, but he never stops. 🐢🏁\n\n✨ A new Tink",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
     {
       "service": "instagram",
       "sentAt": "2026-12-24T00:08:43.483Z",
@@ -99,8 +144,8 @@
         "views": 23,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 3.28,
-        "averageTimeWatched": 2.15
+        "totalTimeWatched": 3.33,
+        "averageTimeWatched": 2.13
       }
     },
     {

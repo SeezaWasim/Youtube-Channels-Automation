@@ -1,6 +1,6 @@
 {
   "account": "The Theology Lab",
-  "updated": "2026-12-24T19:08:11+00:00",
+  "updated": "2026-12-25T18:55:58+00:00",
   "channels": [
     {
       "id": "6b253a3fb77058c0400fd1fa",
@@ -27,16 +27,16 @@
   "posts": [
     {
       "service": "instagram",
-      "sentAt": "2026-12-24T13:06:11.319Z",
-      "link": "https://www.instagram.com/reel/DhVRKSUxzNh/",
-      "text_start": "Job lost his wealth, his children and his health in a single season. What he did",
+      "sentAt": "2026-12-25T13:06:58.895Z",
+      "link": "https://www.instagram.com/reel/DhX1_GeM7he/",
+      "text_start": "A time to be born and a time to die. Ecclesiastes 3 was written for people who f",
       "metrics": {}
     },
     {
       "service": "tiktok",
-      "sentAt": "2026-12-24T13:04:51.073Z",
-      "link": "https://tiktok.com/@_bible.facts101_/video/7722855580695612685",
-      "text_start": "Job lost his wealth, his children and his health in a single season. What he did",
+      "sentAt": "2026-12-25T13:04:41.955Z",
+      "link": "https://tiktok.com/@_bible.facts101_/video/7723226573087837453",
+      "text_start": "A time to be born and a time to die. Ecclesiastes 3 was written for people who f",
       "metrics": {
         "reactions": 0,
         "comments": 0,
@@ -50,14 +50,59 @@
     },
     {
       "service": "youtube",
-      "sentAt": "2026-12-24T13:03:49.196Z",
-      "link": "https://www.youtube.com/shorts/tPrHPlRJXHk",
-      "text_start": "Job lost his wealth, his children and his health in a single season. What he did",
+      "sentAt": "2026-12-25T13:04:03.904Z",
+      "link": "https://www.youtube.com/shorts/WyeclEjSCZU",
+      "text_start": "A time to be born and a time to die. Ecclesiastes 3 was written for people who f",
       "metrics": {
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
         "views": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "sentAt": "2026-12-24T13:06:11.319Z",
+      "link": "https://www.instagram.com/reel/DhVRKSUxzNh/",
+      "text_start": "Job lost his wealth, his children and his health in a single season. What he did",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 4,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 0.16,
+        "averageTimeWatched": 2.43,
+        "reach": 4
+      }
+    },
+    {
+      "service": "tiktok",
+      "sentAt": "2026-12-24T13:04:51.073Z",
+      "link": "https://tiktok.com/@_bible.facts101_/video/7722855580695612685",
+      "text_start": "Job lost his wealth, his children and his health in a single season. What he did",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 88,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 2.2,
+        "averageTimeWatched": 1.41
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-12-24T13:03:49.196Z",
+      "link": "https://www.youtube.com/shorts/tPrHPlRJXHk",
+      "text_start": "Job lost his wealth, his children and his health in a single season. What he did",
+      "metrics": {
+        "reactions": 38,
+        "comments": 0,
+        "engagementRate": 10.73,
+        "views": 354
       }
     },
     {
@@ -71,7 +116,7 @@
         "engagementRate": 0,
         "views": 74,
         "shares": 0,
-        "reach": 0,
+        "reach": 73,
         "totalTimeWatched": 8.53,
         "averageTimeWatched": 6.18
       }
@@ -101,8 +146,8 @@
       "metrics": {
         "reactions": 22,
         "comments": 0,
-        "engagementRate": 10.28,
-        "views": 214
+        "engagementRate": 10.14,
+        "views": 217
       }
     },
     {
@@ -146,8 +191,8 @@
       "metrics": {
         "reactions": 51,
         "comments": 0,
-        "engagementRate": 15.36,
-        "views": 332
+        "engagementRate": 14.83,
+        "views": 344
       }
     },
     {

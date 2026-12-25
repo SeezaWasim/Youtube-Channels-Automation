@@ -1,6 +1,6 @@
 {
   "account": "The Better Habit",
-  "updated": "2026-12-24T19:08:16+00:00",
+  "updated": "2026-12-25T18:56:00+00:00",
   "channels": [
     {
       "id": "6b253ecfb77058c040102da8",
@@ -27,16 +27,16 @@
   "posts": [
     {
       "service": "instagram",
-      "sentAt": "2026-12-24T18:32:51.573Z",
-      "link": "https://www.instagram.com/reel/DhV2l1PqgOs/",
-      "text_start": "Tests have found many supermarket extra virgin olive oils don't meet the extra v",
+      "sentAt": "2026-12-25T18:32:25.896Z",
+      "link": "https://www.instagram.com/reel/DhYbYyNxZ7B/",
+      "text_start": "Sugar lights up the same reward system as other habits that are hard to break. H",
       "metrics": {}
     },
     {
       "service": "tiktok",
-      "sentAt": "2026-12-24T18:32:18.486Z",
-      "link": "https://tiktok.com/@user5394061995827/video/7722939975741951240",
-      "text_start": "Tests have found many supermarket extra virgin olive oils don't meet the extra v",
+      "sentAt": "2026-12-25T18:32:17.948Z",
+      "link": "https://tiktok.com/@user5394061995827/video/7723310999620701492",
+      "text_start": "Sugar lights up the same reward system as other habits that are hard to break. H",
       "metrics": {
         "reactions": 0,
         "comments": 0,
@@ -50,6 +50,51 @@
     },
     {
       "service": "youtube",
+      "sentAt": "2026-12-25T18:31:11.277Z",
+      "link": "https://www.youtube.com/shorts/nHw-FjAb2Es",
+      "text_start": "Sugar lights up the same reward system as other habits that are hard to break. H",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "sentAt": "2026-12-24T18:32:51.573Z",
+      "link": "https://www.instagram.com/reel/DhV2l1PqgOs/",
+      "text_start": "Tests have found many supermarket extra virgin olive oils don't meet the extra v",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 12.5,
+        "views": 24,
+        "shares": 3,
+        "saves": 0,
+        "totalTimeWatched": 2.11,
+        "averageTimeWatched": 5.5,
+        "reach": 24
+      }
+    },
+    {
+      "service": "tiktok",
+      "sentAt": "2026-12-24T18:32:18.486Z",
+      "link": "https://tiktok.com/@user5394061995827/video/7722939975741951240",
+      "text_start": "Tests have found many supermarket extra virgin olive oils don't meet the extra v",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 1.43,
+        "views": 70,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 3.78,
+        "averageTimeWatched": 2.3
+      }
+    },
+    {
+      "service": "youtube",
       "sentAt": "2026-12-24T18:31:30.380Z",
       "link": "https://www.youtube.com/shorts/EZ9Yt82x3WM",
       "text_start": "Tests have found many supermarket extra virgin olive oils don't meet the extra v",
@@ -57,7 +102,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0
+        "views": 5
       }
     },
     {
@@ -74,7 +119,7 @@
         "saves": 0,
         "totalTimeWatched": 9.15,
         "averageTimeWatched": 5.28,
-        "reach": 104
+        "reach": 105
       }
     },
     {
@@ -86,11 +131,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 15,
+        "views": 51,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 1.07,
-        "averageTimeWatched": 2.81
+        "reach": 12,
+        "totalTimeWatched": 5.55,
+        "averageTimeWatched": 3.4
       }
     },
     {
@@ -99,10 +144,10 @@
       "link": "https://www.youtube.com/shorts/hadP5A-c95Y",
       "text_start": "The protein number on most charts is the minimum to avoid deficiency, not the am",
       "metrics": {
-        "reactions": 0,
+        "reactions": 1,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 18
+        "engagementRate": 4.55,
+        "views": 22
       }
     },
     {
@@ -131,11 +176,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 43,
+        "views": 45,
         "shares": 0,
         "reach": 17,
-        "totalTimeWatched": 3.27,
-        "averageTimeWatched": 2.28
+        "totalTimeWatched": 4.18,
+        "averageTimeWatched": 2.62
       }
     },
     {
@@ -147,7 +192,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0
+        "views": 1
       }
     },
     {
