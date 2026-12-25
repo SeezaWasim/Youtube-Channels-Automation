@@ -1,0 +1,40 @@
+{
+  "youtube_title": "Why Cold Potatoes Are Different 🥔 Resistant Starch #Shorts",
+  "caption": "Cooking and cooling changes the starch in potatoes, rice and pasta.\n\n#resistantstarch #guthealth #potatoes #nutrition #mealprep",
+  "hook_text": "COOL YOUR POTATOES",
+  "comment_prompt": "Potato salad or hot potatoes?",
+  "scenes": [
+    {
+      "say": "Cook a potato, then let it cool in the fridge. Something inside it changes.",
+      "visual": "ai: a boiled potato cut in half on a plate with gentle steam"
+    },
+    {
+      "say": "Some of its starch turns into what's called resistant starch.",
+      "visual": "ai: glowing microscopic starch granules, scientific illustration"
+    },
+    {
+      "say": "Your small intestine can't fully digest it, so it acts more like fiber.",
+      "visual": "ai: a glowing human silhouette with the digestive system highlighted softly"
+    },
+    {
+      "say": "It travels on and feeds the good bacteria in your gut.",
+      "visual": "ai: colorful friendly gut bacteria, scientific illustration"
+    },
+    {
+      "say": "It happens with rice and pasta too, and gentle reheating keeps some of it.",
+      "visual": "ai: bowls of cooked rice and pasta on a kitchen counter"
+    },
+    {
+      "say": "It's a small change, not magic. A potato is still a potato.",
+      "visual": "ai: a rustic basket of potatoes on a wooden table"
+    },
+    {
+      "say": "Cool leftovers quickly, and get them in the fridge within two hours, especially rice.",
+      "visual": "ai: a person placing a glass container of rice into a fridge"
+    },
+    {
+      "say": "Tomorrow's potato salad just got more interesting. Follow for one better habit a day.",
+      "visual": "ai: a fresh potato salad with herbs in a white bowl, sunny table"
+    }
+  ]
+}

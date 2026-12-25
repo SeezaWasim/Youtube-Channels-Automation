@@ -1,0 +1,40 @@
+{
+  "youtube_title": "Frozen Vegetables vs Fresh 🥦 Which One Wins? #Shorts",
+  "caption": "Frozen isn't the lazy option. Here's when it can match fresh.\n\n#vegetables #healthyeating #mealprep #nutrition #budgetfood",
+  "hook_text": "FROZEN vs FRESH",
+  "comment_prompt": "Do you buy frozen or fresh?",
+  "scenes": [
+    {
+      "say": "Think frozen vegetables are the unhealthy option? You might have it backwards.",
+      "visual": "ai: split image, left frosty frozen broccoli, right fresh broccoli on a wooden board"
+    },
+    {
+      "say": "Fresh produce can spend days in trucks, on shelves, and then in your fridge.",
+      "visual": "ai: crates of fresh vegetables stacked in a delivery truck"
+    },
+    {
+      "say": "Some vitamins, like vitamin C, slowly drop along the way.",
+      "visual": "ai: a wilting bunch of spinach on a fridge shelf"
+    },
+    {
+      "say": "Frozen vegetables are usually packed soon after picking, which helps lock nutrients in.",
+      "visual": "ai: bright green peas covered in frost crystals, close up"
+    },
+    {
+      "say": "Studies comparing the two often find they're about even.",
+      "visual": "ai: two equal bowls of green beans side by side on a white table"
+    },
+    {
+      "say": "Frozen also means less waste, because you only pour out what you need.",
+      "visual": "ai: a hand pouring frozen mixed vegetables into a hot pan"
+    },
+    {
+      "say": "Just pick bags with no added sauce or salt.",
+      "visual": "ai: a colorful stir fry of plain vegetables in a pan, steam rising"
+    },
+    {
+      "say": "The best vegetable is the one you'll actually eat. Follow for one better habit a day.",
+      "visual": "ai: a happy person eating a colorful vegetable bowl at a sunny table"
+    }
+  ]
+}
