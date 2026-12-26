@@ -1,0 +1,36 @@
+{
+  "youtube_title": "Mae Mouse Shares Toys 🐭🎀",
+  "caption": "A gentle Tinkletown tale about sharing and kindness.",
+  "hook_text": "Meet Mae Mouse, who learns to share her favorite toys with friends.",
+  "character": "A small, grey mouse wearing a pink bow",
+  "scenes": [
+    {
+      "say": "Mae Mouse had toys that were fun to play, and she wanted to share them every day.",
+      "visual": "A grey mouse with a pink bow surrounded by toys in a bright room"
+    },
+    {
+      "say": "Her friend Emma came over to stay, and Mae showed her all her toys in a happy way.",
+      "visual": "A grey mouse with a pink bow and another mouse playing with toys together"
+    },
+    {
+      "say": "But then Mae felt sad and didn't want to share, and took all her toys and showed she didn't care.",
+      "visual": "A grey mouse with a pink bow holding all the toys and looking sad"
+    },
+    {
+      "say": "Emma looked sad and was about to leave, and Mae realized she didn't want her to grieve.",
+      "visual": "Another mouse looking sad and walking away, with the grey mouse looking concerned"
+    },
+    {
+      "say": "So Mae said sorry and shared with glee, and they played together happily.",
+      "visual": "A grey mouse with a pink bow and another mouse playing and sharing toys together"
+    },
+    {
+      "say": "Mae learned that sharing is kind and fair, and makes everyone happy, without a single care.",
+      "visual": "A grey mouse with a pink bow smiling and surrounded by happy friends"
+    },
+    {
+      "say": "Now Mae shares her toys every single day, and her friends all come to play.",
+      "visual": "A grey mouse with a pink bow in a playground with many friends playing together"
+    }
+  ]
+}

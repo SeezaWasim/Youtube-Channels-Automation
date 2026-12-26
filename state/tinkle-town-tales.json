@@ -10,7 +10,8 @@
         "tiktok": "6b2a2c63b3fbd43a63c453e6",
         "instagram": "6b2a2c6463db521ce1321d7a",
         "youtube": "6b2a2c6457f52dcb110cc99c"
-      }
+      },
+      "cleaned": true
     },
     {
       "slot": "2026-12-24T00:00:00.000Z",
@@ -70,6 +71,18 @@
         "tiktok": "6b2e387e9150bd720a2f6fdb",
         "instagram": "6b2e387f6a8dfd2bf7b6420f",
         "youtube": "6b2e387f2b0a871074c137f9"
+      }
+    },
+    {
+      "slot": "2026-12-29T00:00:00.000Z",
+      "pack": "20261225-07-christmas-gift-for-grandma",
+      "title": "Benny Bear's Christmas Gift 🎄🐻 #Giving #Christmas #TinkletownTales",
+      "repo_path": "v/tinkle-town-tales/20261225-07-christmas-gift-for-grandma.mp4",
+      "url": "https://seezawasim.github.io/Youtube-Channels-Automation/v/tinkle-town-tales/20261225-07-christmas-gift-for-grandma.mp4",
+      "post_ids": {
+        "tiktok": "6b2f838b2b0a8710742e97d0",
+        "instagram": "6b2f838b6a8dfd2bf7251146",
+        "youtube": "6b2f838c9150bd720a9c477f"
       }
     }
   ],
