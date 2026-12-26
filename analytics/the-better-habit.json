@@ -1,6 +1,6 @@
 {
   "account": "The Better Habit",
-  "updated": "2026-12-25T18:56:00+00:00",
+  "updated": "2026-12-26T17:49:07+00:00",
   "channels": [
     {
       "id": "6b253ecfb77058c040102da8",
@@ -23,14 +23,24 @@
     "long_videos": 39,
     "long_video_views": 1340
   },
-  "scheduled_posts": 6,
+  "scheduled_posts": 9,
   "posts": [
     {
       "service": "instagram",
       "sentAt": "2026-12-25T18:32:25.896Z",
       "link": "https://www.instagram.com/reel/DhYbYyNxZ7B/",
       "text_start": "Sugar lights up the same reward system as other habits that are hard to break. H",
-      "metrics": {}
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 36,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 1.25,
+        "averageTimeWatched": 2.08,
+        "reach": 36
+      }
     },
     {
       "service": "tiktok",
@@ -38,14 +48,14 @@
       "link": "https://tiktok.com/@user5394061995827/video/7723310999620701492",
       "text_start": "Sugar lights up the same reward system as other habits that are hard to break. H",
       "metrics": {
-        "reactions": 0,
+        "reactions": 1,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 0,
+        "engagementRate": 1.92,
+        "views": 52,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0
+        "totalTimeWatched": 4.83,
+        "averageTimeWatched": 3.83
       }
     },
     {
@@ -54,10 +64,10 @@
       "link": "https://www.youtube.com/shorts/nHw-FjAb2Es",
       "text_start": "Sugar lights up the same reward system as other habits that are hard to break. H",
       "metrics": {
-        "reactions": 0,
+        "reactions": 1,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 0
+        "engagementRate": 10,
+        "views": 10
       }
     },
     {
@@ -68,13 +78,13 @@
       "metrics": {
         "reactions": 0,
         "comments": 0,
-        "engagementRate": 12.5,
-        "views": 24,
+        "engagementRate": 9.38,
+        "views": 32,
         "shares": 3,
         "saves": 0,
-        "totalTimeWatched": 2.11,
-        "averageTimeWatched": 5.5,
-        "reach": 24
+        "totalTimeWatched": 3.23,
+        "averageTimeWatched": 6.45,
+        "reach": 32
       }
     },
     {
@@ -85,12 +95,12 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 1.43,
-        "views": 70,
+        "engagementRate": 1.37,
+        "views": 73,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 3.78,
-        "averageTimeWatched": 2.3
+        "reach": 47,
+        "totalTimeWatched": 4.12,
+        "averageTimeWatched": 2.35
       }
     },
     {
@@ -102,7 +112,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 5
+        "views": 7
       }
     },
     {
@@ -133,7 +143,7 @@
         "engagementRate": 0,
         "views": 51,
         "shares": 0,
-        "reach": 12,
+        "reach": 51,
         "totalTimeWatched": 5.55,
         "averageTimeWatched": 3.4
       }
@@ -146,8 +156,8 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 4.55,
-        "views": 22
+        "engagementRate": 4.17,
+        "views": 24
       }
     },
     {
@@ -178,7 +188,7 @@
         "engagementRate": 0,
         "views": 45,
         "shares": 0,
-        "reach": 17,
+        "reach": 45,
         "totalTimeWatched": 4.18,
         "averageTimeWatched": 2.62
       }

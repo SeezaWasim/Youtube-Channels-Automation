@@ -1,6 +1,6 @@
 {
   "account": "The Theology Lab",
-  "updated": "2026-12-25T18:55:58+00:00",
+  "updated": "2026-12-26T17:49:05+00:00",
   "channels": [
     {
       "id": "6b253a3fb77058c0400fd1fa",
@@ -27,16 +27,16 @@
   "posts": [
     {
       "service": "instagram",
-      "sentAt": "2026-12-25T13:06:58.895Z",
-      "link": "https://www.instagram.com/reel/DhX1_GeM7he/",
-      "text_start": "A time to be born and a time to die. Ecclesiastes 3 was written for people who f",
+      "sentAt": "2026-12-26T13:07:35.118Z",
+      "link": "https://www.instagram.com/reel/DhaavpqOVN5/",
+      "text_start": "In the ancient world, a king's image marked whose land it was. Genesis says that",
       "metrics": {}
     },
     {
       "service": "tiktok",
-      "sentAt": "2026-12-25T13:04:41.955Z",
-      "link": "https://tiktok.com/@_bible.facts101_/video/7723226573087837453",
-      "text_start": "A time to be born and a time to die. Ecclesiastes 3 was written for people who f",
+      "sentAt": "2026-12-26T13:05:08.513Z",
+      "link": "https://tiktok.com/@_bible.facts101_/video/7723597572312419598",
+      "text_start": "In the ancient world, a king's image marked whose land it was. Genesis says that",
       "metrics": {
         "reactions": 0,
         "comments": 0,
@@ -50,6 +50,51 @@
     },
     {
       "service": "youtube",
+      "sentAt": "2026-12-26T13:03:46.306Z",
+      "link": "https://www.youtube.com/shorts/xqCLe6f40mE",
+      "text_start": "In the ancient world, a king's image marked whose land it was. Genesis says that",
+      "metrics": {
+        "reactions": 28,
+        "comments": 2,
+        "engagementRate": 25.64,
+        "views": 117
+      }
+    },
+    {
+      "service": "instagram",
+      "sentAt": "2026-12-25T13:06:58.895Z",
+      "link": "https://www.instagram.com/reel/DhX1_GeM7he/",
+      "text_start": "A time to be born and a time to die. Ecclesiastes 3 was written for people who f",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 6,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 0.24,
+        "averageTimeWatched": 2.4,
+        "reach": 6
+      }
+    },
+    {
+      "service": "tiktok",
+      "sentAt": "2026-12-25T13:04:41.955Z",
+      "link": "https://tiktok.com/@_bible.facts101_/video/7723226573087837453",
+      "text_start": "A time to be born and a time to die. Ecclesiastes 3 was written for people who f",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 83,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 3.03,
+        "averageTimeWatched": 1.9
+      }
+    },
+    {
+      "service": "youtube",
       "sentAt": "2026-12-25T13:04:03.904Z",
       "link": "https://www.youtube.com/shorts/WyeclEjSCZU",
       "text_start": "A time to be born and a time to die. Ecclesiastes 3 was written for people who f",
@@ -57,7 +102,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0
+        "views": 2
       }
     },
     {
@@ -88,7 +133,7 @@
         "engagementRate": 0,
         "views": 88,
         "shares": 0,
-        "reach": 0,
+        "reach": 88,
         "totalTimeWatched": 2.2,
         "averageTimeWatched": 1.41
       }
@@ -101,8 +146,8 @@
       "metrics": {
         "reactions": 38,
         "comments": 0,
-        "engagementRate": 10.73,
-        "views": 354
+        "engagementRate": 10.35,
+        "views": 367
       }
     },
     {
@@ -116,7 +161,7 @@
         "engagementRate": 0,
         "views": 74,
         "shares": 0,
-        "reach": 73,
+        "reach": 74,
         "totalTimeWatched": 8.53,
         "averageTimeWatched": 6.18
       }
@@ -191,8 +236,8 @@
       "metrics": {
         "reactions": 51,
         "comments": 0,
-        "engagementRate": 14.83,
-        "views": 344
+        "engagementRate": 14.7,
+        "views": 347
       }
     },
     {

@@ -1,6 +1,6 @@
 {
   "account": "Tinkletown Tales",
-  "updated": "2026-12-25T18:56:02+00:00",
+  "updated": "2026-12-26T17:49:09+00:00",
   "channels": [
     {
       "id": "6b254140b77058c040105466",
@@ -25,6 +25,51 @@
   },
   "scheduled_posts": 9,
   "posts": [
+    {
+      "service": "instagram",
+      "sentAt": "2026-12-26T00:06:20.264Z",
+      "link": "https://www.instagram.com/reel/DhZBWw7iSUe/",
+      "text_start": "Milo knocks over his friend's tower and has to find the bravest word of all. 🐭💛\n",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 4,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 0.12,
+        "averageTimeWatched": 1.87,
+        "reach": 4
+      }
+    },
+    {
+      "service": "tiktok",
+      "sentAt": "2026-12-26T00:04:01.819Z",
+      "link": "https://tiktok.com/@tinkle.town.tales/video/7723396317396962567",
+      "text_start": "Milo knocks over his friend's tower and has to find the bravest word of all. 🐭💛\n",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 6,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 3.52,
+        "averageTimeWatched": 2.12
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-12-26T00:02:14.748Z",
+      "link": "https://www.youtube.com/shorts/0l94ZAQbWIY",
+      "text_start": "Milo knocks over his friend's tower and has to find the bravest word of all. 🐭💛\n",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
     {
       "service": "instagram",
       "sentAt": "2026-12-25T00:06:08.156Z",
@@ -54,8 +99,8 @@
         "views": 6,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 3.37,
-        "averageTimeWatched": 2.27
+        "totalTimeWatched": 3.57,
+        "averageTimeWatched": 2.24
       }
     },
     {
@@ -98,9 +143,9 @@
         "engagementRate": 0,
         "views": 19,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 4.02,
-        "averageTimeWatched": 2.57
+        "reach": 19,
+        "totalTimeWatched": 4.03,
+        "averageTimeWatched": 2.55
       }
     },
     {
@@ -143,7 +188,7 @@
         "engagementRate": 0,
         "views": 23,
         "shares": 0,
-        "reach": 0,
+        "reach": 23,
         "totalTimeWatched": 3.33,
         "averageTimeWatched": 2.13
       }
