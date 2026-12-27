@@ -1,6 +1,6 @@
 {
   "account": "The Better Habit",
-  "updated": "2026-12-26T17:49:07+00:00",
+  "updated": "2026-12-27T18:12:22+00:00",
   "channels": [
     {
       "id": "6b253ecfb77058c040102da8",
@@ -21,10 +21,55 @@
   "youtube": {
     "subscribers": null,
     "long_videos": 39,
-    "long_video_views": 1340
+    "long_video_views": 1341
   },
-  "scheduled_posts": 9,
+  "scheduled_posts": 6,
   "posts": [
+    {
+      "service": "instagram",
+      "sentAt": "2026-12-26T18:33:52.757Z",
+      "link": "https://www.instagram.com/reel/DhbATQSBkns/",
+      "text_start": "On its own, very little curcumin gets into your blood. Black pepper changes that",
+      "metrics": {
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 1.89,
+        "views": 118,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 9.16,
+        "averageTimeWatched": 5.14,
+        "reach": 106
+      }
+    },
+    {
+      "service": "tiktok",
+      "sentAt": "2026-12-26T18:32:34.614Z",
+      "link": "https://www.tiktok.com/@user5394061995827/video/7723682205762899220?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "On its own, very little curcumin gets into your blood. Black pepper changes that",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 15,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0.68,
+        "averageTimeWatched": 2
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-12-26T18:31:15.062Z",
+      "link": "https://www.youtube.com/shorts/EPAXpS755lk",
+      "text_start": "On its own, very little curcumin gets into your blood. Black pepper changes that",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
     {
       "service": "instagram",
       "sentAt": "2026-12-25T18:32:25.896Z",
@@ -34,28 +79,28 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 36,
+        "views": 37,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 1.25,
-        "averageTimeWatched": 2.08,
-        "reach": 36
+        "totalTimeWatched": 1.26,
+        "averageTimeWatched": 2.04,
+        "reach": 37
       }
     },
     {
       "service": "tiktok",
       "sentAt": "2026-12-25T18:32:17.948Z",
-      "link": "https://tiktok.com/@user5394061995827/video/7723310999620701492",
+      "link": "https://www.tiktok.com/@user5394061995827/video/7723310999620701492?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "text_start": "Sugar lights up the same reward system as other habits that are hard to break. H",
       "metrics": {
-        "reactions": 1,
+        "reactions": 2,
         "comments": 0,
-        "engagementRate": 1.92,
-        "views": 52,
+        "engagementRate": 3.57,
+        "views": 56,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 4.83,
-        "averageTimeWatched": 3.83
+        "totalTimeWatched": 5,
+        "averageTimeWatched": 3.67
       }
     },
     {
@@ -90,7 +135,7 @@
     {
       "service": "tiktok",
       "sentAt": "2026-12-24T18:32:18.486Z",
-      "link": "https://tiktok.com/@user5394061995827/video/7722939975741951240",
+      "link": "https://www.tiktok.com/@user5394061995827/video/7722939975741951240?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "text_start": "Tests have found many supermarket extra virgin olive oils don't meet the extra v",
       "metrics": {
         "reactions": 1,
@@ -135,7 +180,7 @@
     {
       "service": "tiktok",
       "sentAt": "2026-12-23T18:32:47.690Z",
-      "link": "https://tiktok.com/@user5394061995827/video/7722568802805763346",
+      "link": "https://www.tiktok.com/@user5394061995827/video/7722568802805763346?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "text_start": "The protein number on most charts is the minimum to avoid deficiency, not the am",
       "metrics": {
         "reactions": 0,
@@ -180,7 +225,7 @@
     {
       "service": "tiktok",
       "sentAt": "2026-12-22T18:31:28.458Z",
-      "link": "https://tiktok.com/@user5394061995827/video/7722197539323186433",
+      "link": "https://www.tiktok.com/@user5394061995827/video/7722197539323186433?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "text_start": "You might be cooking the best part of garlic away. Chop it, then wait 10 minutes",
       "metrics": {
         "reactions": 0,

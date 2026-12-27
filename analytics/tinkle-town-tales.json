@@ -1,6 +1,6 @@
 {
   "account": "Tinkletown Tales",
-  "updated": "2026-12-26T17:49:09+00:00",
+  "updated": "2026-12-27T18:12:24+00:00",
   "channels": [
     {
       "id": "6b254140b77058c040105466",
@@ -27,6 +27,51 @@
   "posts": [
     {
       "service": "instagram",
+      "sentAt": "2026-12-27T00:06:55.753Z",
+      "link": "https://www.instagram.com/reel/DhbmP1ARvbJ/",
+      "text_start": "Little Luna is afraid of the dark, until she finds out she can make her own ligh",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 1,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 0.01,
+        "averageTimeWatched": 0.89,
+        "reach": 1
+      }
+    },
+    {
+      "service": "tiktok",
+      "sentAt": "2026-12-27T00:03:45.832Z",
+      "link": "https://tiktok.com/@tinkle.town.tales/video/7723767516861959444",
+      "text_start": "Little Luna is afraid of the dark, until she finds out she can make her own ligh",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 8,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 3.77,
+        "averageTimeWatched": 2.36
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-12-27T00:02:18.558Z",
+      "link": "https://www.youtube.com/shorts/f8VieLq3lZQ",
+      "text_start": "Little Luna is afraid of the dark, until she finds out she can make her own ligh",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
+    {
+      "service": "instagram",
       "sentAt": "2026-12-26T00:06:20.264Z",
       "link": "https://www.instagram.com/reel/DhZBWw7iSUe/",
       "text_start": "Milo knocks over his friend's tower and has to find the bravest word of all. 🐭💛\n",
@@ -34,19 +79,19 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 4,
+        "views": 6,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 0.12,
-        "averageTimeWatched": 1.87,
-        "reach": 4
+        "totalTimeWatched": 0.3,
+        "averageTimeWatched": 2.97,
+        "reach": 6
       }
     },
     {
       "service": "tiktok",
       "sentAt": "2026-12-26T00:04:01.819Z",
-      "link": "https://tiktok.com/@tinkle.town.tales/video/7723396317396962567",
-      "text_start": "Milo knocks over his friend's tower and has to find the bravest word of all. 🐭💛\n",
+      "link": "https://www.tiktok.com/@tinkle.town.tales/video/7723396317396962567?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Milo knocks over his friend's tower and has to find the bravest word of all. 🐭💛 ",
       "metrics": {
         "reactions": 0,
         "comments": 0,
@@ -54,8 +99,8 @@
         "views": 6,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 3.52,
-        "averageTimeWatched": 2.12
+        "totalTimeWatched": 3.87,
+        "averageTimeWatched": 2.1
       }
     },
     {
@@ -90,8 +135,8 @@
     {
       "service": "tiktok",
       "sentAt": "2026-12-25T00:03:59.811Z",
-      "link": "https://tiktok.com/@tinkle.town.tales/video/7723025332235799828",
-      "text_start": "Toby is the slowest in the Tinkletown race, but he never stops. 🐢🏁\n\n✨ A new Tink",
+      "link": "https://www.tiktok.com/@tinkle.town.tales/video/7723025332235799828?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Toby is the slowest in the Tinkletown race, but he never stops. 🐢🏁 ✨ A new Tinkl",
       "metrics": {
         "reactions": 0,
         "comments": 0,
@@ -99,8 +144,8 @@
         "views": 6,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 3.57,
-        "averageTimeWatched": 2.24
+        "totalTimeWatched": 3.72,
+        "averageTimeWatched": 2.21
       }
     },
     {
@@ -135,7 +180,7 @@
     {
       "service": "tiktok",
       "sentAt": "2026-12-24T00:03:38.653Z",
-      "link": "https://tiktok.com/@tinkle.town.tales/video/7722654218628222260",
+      "link": "https://www.tiktok.com/@tinkle.town.tales/video/7722654218628222260?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "text_start": "When the rain comes pouring down, Penny Panda learns that an umbrella is better ",
       "metrics": {
         "reactions": 0,
@@ -180,8 +225,8 @@
     {
       "service": "tiktok",
       "sentAt": "2026-12-23T00:02:13.122Z",
-      "link": "https://tiktok.com/@tinkle.town.tales/video/7722282857309277492",
-      "text_start": "Ollie Owl tries everything to fall asleep. Then Grandma Owl shares a secret. 🦉🌙\n",
+      "link": "https://www.tiktok.com/@tinkle.town.tales/video/7722282857309277492?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Ollie Owl tries everything to fall asleep. Then Grandma Owl shares a secret. 🦉🌙 ",
       "metrics": {
         "reactions": 0,
         "comments": 0,

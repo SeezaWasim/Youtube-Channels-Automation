@@ -1,6 +1,6 @@
 {
   "account": "The Theology Lab",
-  "updated": "2026-12-26T17:49:05+00:00",
+  "updated": "2026-12-27T18:12:20+00:00",
   "channels": [
     {
       "id": "6b253a3fb77058c0400fd1fa",
@@ -23,20 +23,20 @@
     "long_videos": 43,
     "long_video_views": 4545
   },
-  "scheduled_posts": 6,
+  "scheduled_posts": 3,
   "posts": [
     {
       "service": "instagram",
-      "sentAt": "2026-12-26T13:07:35.118Z",
-      "link": "https://www.instagram.com/reel/DhaavpqOVN5/",
-      "text_start": "In the ancient world, a king's image marked whose land it was. Genesis says that",
+      "sentAt": "2026-12-27T13:05:26.467Z",
+      "link": "https://www.instagram.com/reel/Dhc_cXaxkB0/",
+      "text_start": "Everyone knows Let my people go. Almost nobody quotes the second half.\n\n💬 Did yo",
       "metrics": {}
     },
     {
       "service": "tiktok",
-      "sentAt": "2026-12-26T13:05:08.513Z",
-      "link": "https://tiktok.com/@_bible.facts101_/video/7723597572312419598",
-      "text_start": "In the ancient world, a king's image marked whose land it was. Genesis says that",
+      "sentAt": "2026-12-27T13:04:53.228Z",
+      "link": "https://tiktok.com/@_bible.facts101_/video/7723968537630362893",
+      "text_start": "Everyone knows Let my people go. Almost nobody quotes the second half.\n\n💬 Did yo",
       "metrics": {
         "reactions": 0,
         "comments": 0,
@@ -46,6 +46,51 @@
         "reach": 0,
         "totalTimeWatched": 0,
         "averageTimeWatched": 0
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-12-27T13:03:05.042Z",
+      "link": "https://www.youtube.com/shorts/WBRXsro9FTE",
+      "text_start": "Everyone knows Let my people go. Almost nobody quotes the second half.\n\n💬 Did yo",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "sentAt": "2026-12-26T13:07:35.118Z",
+      "link": "https://www.instagram.com/reel/DhaavpqOVN5/",
+      "text_start": "In the ancient world, a king's image marked whose land it was. Genesis says that",
+      "metrics": {
+        "reactions": 6,
+        "comments": 0,
+        "engagementRate": 4.48,
+        "views": 151,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 20.89,
+        "averageTimeWatched": 9.22,
+        "reach": 134
+      }
+    },
+    {
+      "service": "tiktok",
+      "sentAt": "2026-12-26T13:05:08.513Z",
+      "link": "https://www.tiktok.com/@_bible.facts101_/video/7723597572312419598?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "In the ancient world, a king's image marked whose land it was. Genesis says that",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 34,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 4.5,
+        "averageTimeWatched": 6.77
       }
     },
     {
@@ -80,7 +125,7 @@
     {
       "service": "tiktok",
       "sentAt": "2026-12-25T13:04:41.955Z",
-      "link": "https://tiktok.com/@_bible.facts101_/video/7723226573087837453",
+      "link": "https://www.tiktok.com/@_bible.facts101_/video/7723226573087837453?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "text_start": "A time to be born and a time to die. Ecclesiastes 3 was written for people who f",
       "metrics": {
         "reactions": 0,
@@ -125,7 +170,7 @@
     {
       "service": "tiktok",
       "sentAt": "2026-12-24T13:04:51.073Z",
-      "link": "https://tiktok.com/@_bible.facts101_/video/7722855580695612685",
+      "link": "https://www.tiktok.com/@_bible.facts101_/video/7722855580695612685?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "text_start": "Job lost his wealth, his children and his health in a single season. What he did",
       "metrics": {
         "reactions": 0,
@@ -153,8 +198,8 @@
     {
       "service": "tiktok",
       "sentAt": "2026-12-23T13:14:11.493Z",
-      "link": "https://tiktok.com/@_bible.facts101_/video/7722483952451210510",
-      "text_start": "Genesis 1 reads like an ancient temple dedication, not a science textbook.\n\n💬 Ha",
+      "link": "https://www.tiktok.com/@_bible.facts101_/video/7722483952451210510?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Genesis 1 reads like an ancient temple dedication, not a science textbook. 💬 Had",
       "metrics": {
         "reactions": 0,
         "comments": 0,
@@ -204,11 +249,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 76,
+        "views": 77,
         "shares": 0,
         "reach": 76,
         "totalTimeWatched": 4.38,
-        "averageTimeWatched": 3.29
+        "averageTimeWatched": 3.25
       }
     },
     {
@@ -219,13 +264,13 @@
       "metrics": {
         "reactions": 6,
         "comments": 0,
-        "engagementRate": 6.25,
-        "views": 147,
+        "engagementRate": 6.19,
+        "views": 148,
         "shares": 0,
         "saves": 1,
-        "totalTimeWatched": 43.62,
-        "averageTimeWatched": 22.96,
-        "reach": 112
+        "totalTimeWatched": 43.74,
+        "averageTimeWatched": 22.82,
+        "reach": 113
       }
     },
     {
