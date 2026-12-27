@@ -23,7 +23,8 @@
         "tiktok": "6b2a2d33b3b57be55d2c3fa5",
         "instagram": "6b2a2d3457f52dcb110d20eb",
         "youtube": "6b2a2d34b73269c566314e51"
-      }
+      },
+      "cleaned": true
     },
     {
       "slot": "2026-12-25T00:00:00.000Z",
@@ -83,6 +84,18 @@
         "tiktok": "6b2f838b2b0a8710742e97d0",
         "instagram": "6b2f838b6a8dfd2bf7251146",
         "youtube": "6b2f838c9150bd720a9c477f"
+      }
+    },
+    {
+      "slot": "2026-12-30T00:00:00.000Z",
+      "pack": "20261225-092935-nina-rabbit-tries-again-tinkletowntales",
+      "title": "Nina Rabbit Tries Again 🐰💪 #TinkletownTales",
+      "repo_path": "v/tinkle-town-tales/20261225-092935-nina-rabbit-tries-again-tinkletowntales.mp4",
+      "url": "https://seezawasim.github.io/Youtube-Channels-Automation/v/tinkle-town-tales/20261225-092935-nina-rabbit-tries-again-tinkletowntales.mp4",
+      "post_ids": {
+        "tiktok": "6b30da70d0309689436fba3f",
+        "instagram": "6b30da717b4f623d925a9456",
+        "youtube": "6b30da71d0309689436fba42"
       }
     }
   ],
