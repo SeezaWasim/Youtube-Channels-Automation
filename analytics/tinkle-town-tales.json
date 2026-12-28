@@ -1,6 +1,6 @@
 {
   "account": "Tinkletown Tales",
-  "updated": "2026-12-27T18:12:24+00:00",
+  "updated": "2026-12-28T14:20:38+00:00",
   "channels": [
     {
       "id": "6b254140b77058c040105466",
@@ -25,6 +25,51 @@
   },
   "scheduled_posts": 9,
   "posts": [
+    {
+      "service": "instagram",
+      "sentAt": "2026-12-28T00:07:45.765Z",
+      "link": "https://www.instagram.com/reel/DheLFXhNx8W/",
+      "text_start": "Gus is the tallest in Tinkletown, but catching a snowflake takes more than being",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 3,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 0.09,
+        "averageTimeWatched": 1.8,
+        "reach": 4
+      }
+    },
+    {
+      "service": "tiktok",
+      "sentAt": "2026-12-28T00:03:26.759Z",
+      "link": "https://tiktok.com/@tinkle.town.tales/video/7724138516006915336",
+      "text_start": "Gus is the tallest in Tinkletown, but catching a snowflake takes more than being",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 18,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 4.87,
+        "averageTimeWatched": 2.86
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-12-28T00:02:29.559Z",
+      "link": "https://www.youtube.com/shorts/mhuU-yf1x-k",
+      "text_start": "Gus is the tallest in Tinkletown, but catching a snowflake takes more than being",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    },
     {
       "service": "instagram",
       "sentAt": "2026-12-27T00:06:55.753Z",
@@ -54,8 +99,8 @@
         "views": 8,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 3.77,
-        "averageTimeWatched": 2.36
+        "totalTimeWatched": 3.85,
+        "averageTimeWatched": 2.32
       }
     },
     {
@@ -143,9 +188,9 @@
         "engagementRate": 0,
         "views": 6,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 3.72,
-        "averageTimeWatched": 2.21
+        "reach": 6,
+        "totalTimeWatched": 3.82,
+        "averageTimeWatched": 2.23
       }
     },
     {
@@ -157,7 +202,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0
+        "views": 1
       }
     },
     {

@@ -1,6 +1,6 @@
 {
   "account": "The Theology Lab",
-  "updated": "2026-12-27T18:12:20+00:00",
+  "updated": "2026-12-28T14:20:34+00:00",
   "channels": [
     {
       "id": "6b253a3fb77058c0400fd1fa",
@@ -23,20 +23,20 @@
     "long_videos": 43,
     "long_video_views": 4545
   },
-  "scheduled_posts": 3,
+  "scheduled_posts": 0,
   "posts": [
     {
       "service": "instagram",
-      "sentAt": "2026-12-27T13:05:26.467Z",
-      "link": "https://www.instagram.com/reel/Dhc_cXaxkB0/",
-      "text_start": "Everyone knows Let my people go. Almost nobody quotes the second half.\n\n💬 Did yo",
+      "sentAt": "2026-12-28T13:11:23.318Z",
+      "link": "https://www.instagram.com/reel/DhfkoiCRAVk/",
+      "text_start": "In the beginning was the Word. John picked that word on purpose, and Christmas i",
       "metrics": {}
     },
     {
       "service": "tiktok",
-      "sentAt": "2026-12-27T13:04:53.228Z",
-      "link": "https://tiktok.com/@_bible.facts101_/video/7723968537630362893",
-      "text_start": "Everyone knows Let my people go. Almost nobody quotes the second half.\n\n💬 Did yo",
+      "sentAt": "2026-12-28T13:05:52.749Z",
+      "link": "https://tiktok.com/@_bible.facts101_/video/7724339917240749325",
+      "text_start": "In the beginning was the Word. John picked that word on purpose, and Christmas i",
       "metrics": {
         "reactions": 0,
         "comments": 0,
@@ -50,14 +50,59 @@
     },
     {
       "service": "youtube",
-      "sentAt": "2026-12-27T13:03:05.042Z",
-      "link": "https://www.youtube.com/shorts/WBRXsro9FTE",
-      "text_start": "Everyone knows Let my people go. Almost nobody quotes the second half.\n\n💬 Did yo",
+      "sentAt": "2026-12-28T13:04:28.010Z",
+      "link": "https://www.youtube.com/shorts/YJp4MlwyeLU",
+      "text_start": "In the beginning was the Word. John picked that word on purpose, and Christmas i",
       "metrics": {
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
         "views": 0
+      }
+    },
+    {
+      "service": "instagram",
+      "sentAt": "2026-12-27T13:05:26.467Z",
+      "link": "https://www.instagram.com/reel/Dhc_cXaxkB0/",
+      "text_start": "Everyone knows Let my people go. Almost nobody quotes the second half.\n\n💬 Did yo",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 11,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 0.55,
+        "averageTimeWatched": 3.02,
+        "reach": 12
+      }
+    },
+    {
+      "service": "tiktok",
+      "sentAt": "2026-12-27T13:04:53.228Z",
+      "link": "https://tiktok.com/@_bible.facts101_/video/7723968537630362893",
+      "text_start": "Everyone knows Let my people go. Almost nobody quotes the second half.\n\n💬 Did yo",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 54,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 4.32,
+        "averageTimeWatched": 4.56
+      }
+    },
+    {
+      "service": "youtube",
+      "sentAt": "2026-12-27T13:03:05.042Z",
+      "link": "https://www.youtube.com/shorts/WBRXsro9FTE",
+      "text_start": "Everyone knows Let my people go. Almost nobody quotes the second half.\n\n💬 Did yo",
+      "metrics": {
+        "reactions": 29,
+        "comments": 0,
+        "engagementRate": 24.37,
+        "views": 119
       }
     },
     {
@@ -68,13 +113,13 @@
       "metrics": {
         "reactions": 6,
         "comments": 0,
-        "engagementRate": 4.48,
-        "views": 151,
+        "engagementRate": 4.44,
+        "views": 152,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 20.89,
-        "averageTimeWatched": 9.22,
-        "reach": 134
+        "totalTimeWatched": 20.91,
+        "averageTimeWatched": 9.16,
+        "reach": 135
       }
     },
     {
@@ -86,11 +131,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 34,
+        "views": 35,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 4.5,
-        "averageTimeWatched": 6.77
+        "reach": 34,
+        "totalTimeWatched": 4.57,
+        "averageTimeWatched": 6.69
       }
     },
     {
@@ -99,10 +144,10 @@
       "link": "https://www.youtube.com/shorts/xqCLe6f40mE",
       "text_start": "In the ancient world, a king's image marked whose land it was. Genesis says that",
       "metrics": {
-        "reactions": 28,
+        "reactions": 53,
         "comments": 2,
-        "engagementRate": 25.64,
-        "views": 117
+        "engagementRate": 20.15,
+        "views": 273
       }
     },
     {
@@ -130,12 +175,12 @@
       "metrics": {
         "reactions": 0,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 83,
-        "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 3.03,
-        "averageTimeWatched": 1.9
+        "engagementRate": 2.35,
+        "views": 85,
+        "shares": 2,
+        "reach": 79,
+        "totalTimeWatched": 4.12,
+        "averageTimeWatched": 2.53
       }
     },
     {
@@ -147,7 +192,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 2
+        "views": 4
       }
     },
     {
@@ -189,10 +234,10 @@
       "link": "https://www.youtube.com/shorts/tPrHPlRJXHk",
       "text_start": "Job lost his wealth, his children and his health in a single season. What he did",
       "metrics": {
-        "reactions": 38,
+        "reactions": 39,
         "comments": 0,
-        "engagementRate": 10.35,
-        "views": 367
+        "engagementRate": 10.57,
+        "views": 369
       }
     },
     {
@@ -251,7 +296,7 @@
         "engagementRate": 0,
         "views": 77,
         "shares": 0,
-        "reach": 76,
+        "reach": 77,
         "totalTimeWatched": 4.38,
         "averageTimeWatched": 3.25
       }
@@ -281,8 +326,8 @@
       "metrics": {
         "reactions": 51,
         "comments": 0,
-        "engagementRate": 14.7,
-        "views": 347
+        "engagementRate": 14.61,
+        "views": 349
       }
     },
     {
