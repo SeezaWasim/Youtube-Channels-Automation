@@ -1,0 +1,36 @@
+{
+  "youtube_title": "Winston Worm Tries 🐛💡",
+  "caption": "Winston Worm learns about perseverance.",
+  "hook_text": "Meet Winston Worm, who doesn't give up!",
+  "character": "Winston is a blue worm wearing a yellow hat.",
+  "scenes": [
+    {
+      "say": "Winston Worm wanted to climb up high, to see the world from the bright blue sky.",
+      "visual": "A blue worm with a yellow hat looking up at a blue sky"
+    },
+    {
+      "say": "He tried and tried, but didn't get far, and felt like giving up, near a shining star.",
+      "visual": "A blue worm with a yellow hat sitting near a star"
+    },
+    {
+      "say": "But then he thought, 'I'll try once more,' and climbed up a leaf, to a new shore.",
+      "visual": "A blue worm with a yellow hat climbing a leaf"
+    },
+    {
+      "say": "He kept on going, through mud and dew, and finally reached the top, with a view.",
+      "visual": "A blue worm with a yellow hat at the top of a hill"
+    },
+    {
+      "say": "Winston felt proud, and happy too, because he didn't give up, and saw it through.",
+      "visual": "A blue worm with a yellow hat smiling"
+    },
+    {
+      "say": "He learned that trying, and not giving in, can help you reach your goals, and win.",
+      "visual": "A blue worm with a yellow hat holding a trophy"
+    },
+    {
+      "say": "So if you're feeling stuck, just remember Winston, and keep on trying, you'll win in the end, and have fun.",
+      "visual": "A blue worm with a yellow hat running"
+    }
+  ]
+}

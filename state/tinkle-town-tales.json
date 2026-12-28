@@ -36,7 +36,8 @@
         "tiktok": "6b2a2dffb3b57be55d2c8cfb",
         "instagram": "6b2a2e018ce2727aa1309ff5",
         "youtube": "6b2a2e018ce2727aa1309ffe"
-      }
+      },
+      "cleaned": true
     },
     {
       "slot": "2026-12-26T00:00:00.000Z",
@@ -96,6 +97,18 @@
         "tiktok": "6b30da70d0309689436fba3f",
         "instagram": "6b30da717b4f623d925a9456",
         "youtube": "6b30da71d0309689436fba42"
+      }
+    },
+    {
+      "slot": "2026-12-31T00:00:00.000Z",
+      "pack": "20261226-090236-mae-mouse-shares-toys",
+      "title": "Mae Mouse Shares Toys 🐭🎀",
+      "repo_path": "v/tinkle-town-tales/20261226-090236-mae-mouse-shares-toys.mp4",
+      "url": "https://seezawasim.github.io/Youtube-Channels-Automation/v/tinkle-town-tales/20261226-090236-mae-mouse-shares-toys.mp4",
+      "post_ids": {
+        "tiktok": "6b3238df292e10551fd05459",
+        "instagram": "6b3238e01ba997d516400f1f",
+        "youtube": "6b3238e0db0813d082c42b52"
       }
     }
   ],
