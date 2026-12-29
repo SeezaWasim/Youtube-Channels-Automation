@@ -64,7 +64,8 @@
         "tiktok": "6b2c2be6a67e7d5caa4993c9",
         "instagram": "6b2c2be72880381f190efff5",
         "youtube": "6b2c2be8ee91708c6ecc94d2"
-      }
+      },
+      "cleaned": true
     },
     {
       "slot": "2026-12-27T18:30:00.000Z",
@@ -88,6 +89,17 @@
         "tiktok": "6b2ece1920526577bb7bed7d",
         "instagram": "6b2ece1a2b0a871074f4ad22",
         "youtube": "6b2ece1a6a8dfd2bf7eaed4d"
+      }
+    },
+    {
+      "slot": "2026-12-30T18:30:00.000Z",
+      "pack": "20261229-213250-pantry-organization-tips",
+      "title": "Pantry Organization Tips",
+      "repo_path": "v/the-better-habit/20261229-213250-pantry-organization-tips.mp4",
+      "url": "https://seezawasim.github.io/Youtube-Channels-Automation/v/the-better-habit/20261229-213250-pantry-organization-tips.mp4",
+      "post_ids": {
+        "tiktok": "6b3427c5ee76f8b08e28be5f",
+        "instagram": "6b3427c6816c717eb7523710"
       }
     }
   ],

@@ -1,0 +1,35 @@
+{
+  "youtube_title": "Pantry Organization Tips",
+  "caption": "Improve your daily routine with a well-organized pantry.",
+  "hook_text": "Discover how a tidy pantry can simplify your meal prep and reduce food waste.",
+  "scenes": [
+    {
+      "say": "Start by categorizing your food items into groups like grains, canned goods, and snacks.",
+      "visual": "a person holding a basket of canned goods in front of a pantry shelf"
+    },
+    {
+      "say": "Assign a home for each group, making sure the most used items are easily accessible.",
+      "visual": "a labeled pantry shelf with baskets of snacks and grains"
+    },
+    {
+      "say": "Use storage containers to keep similar items together and protect them from dust and moisture.",
+      "visual": "a set of glass jars filled with different types of grains on a pantry shelf"
+    },
+    {
+      "say": "Keep your pantry organized by setting aside time each week to tidy up and check expiration dates.",
+      "visual": "a person wiping down a pantry shelf with a cloth"
+    },
+    {
+      "say": "A well-organized pantry can help you save time and reduce stress when planning meals.",
+      "visual": "a person smiling while planning a meal in front of an organized pantry"
+    },
+    {
+      "say": "By implementing these simple tips, you can create a more efficient and peaceful cooking environment.",
+      "visual": "a tidy pantry with a few cookbooks and a kitchen utensil holder on the counter"
+    },
+    {
+      "say": "Take control of your pantry and start cooking with ease and confidence.",
+      "visual": "a person confidently cooking in a kitchen with an organized pantry in the background"
+    }
+  ]
+}
