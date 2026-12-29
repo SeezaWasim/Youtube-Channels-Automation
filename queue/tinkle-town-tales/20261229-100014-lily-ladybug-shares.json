@@ -1,0 +1,35 @@
+{
+  "youtube_title": "Lily Ladybug Shares 🐞❤️",
+  "caption": "Lily Ladybug learns to share her favorite flowers with her friends in Tinkletown.",
+  "hook_text": "Meet Lily Ladybug and her beautiful garden!",
+  "scenes": [
+    {
+      "say": "Lily Ladybug had a garden full of flowers so bright, she loved to play there day and night.",
+      "visual": "A small, yellow ladybug with a green hat standing in a garden full of colorful flowers."
+    },
+    {
+      "say": "She didn't want to share them with anyone in sight, and kept them all to herself with all her might.",
+      "visual": "The ladybug standing in front of a closed garden gate with a 'do not enter' sign."
+    },
+    {
+      "say": "But then she saw her friends looking sad and blue, because they couldn't play with the flowers too.",
+      "visual": "A group of sad-looking animal friends standing outside the closed garden gate."
+    },
+    {
+      "say": "So Lily decided to open the gate and share, and soon her garden was filled with friends who cared.",
+      "visual": "The ladybug opening the garden gate and letting her friends in."
+    },
+    {
+      "say": "They played and laughed together in the sunshine bright, and Lily learned that sharing is always right.",
+      "visual": "The ladybug and her friends playing together in the garden."
+    },
+    {
+      "say": "Now Lily's garden is a happy place to be, where friends can play and share wildflowers with glee.",
+      "visual": "A big, sunny garden filled with happy animal friends and colorful flowers."
+    },
+    {
+      "say": "And Lily Ladybug is happy to see, that sharing her flowers brought joy to you and me.",
+      "visual": "The ladybug smiling and surrounded by her happy friends in the garden."
+    }
+  ]
+}
