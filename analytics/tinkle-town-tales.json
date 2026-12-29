@@ -1,6 +1,6 @@
 {
   "account": "Tinkletown Tales",
-  "updated": "2026-12-28T22:53:29+00:00",
+  "updated": "2026-12-29T20:19:27+00:00",
   "channels": [
     {
       "id": "6b254140b77058c040105466",
@@ -25,6 +25,23 @@
   },
   "scheduled_posts": 9,
   "posts": [
+    {
+      "service": "instagram",
+      "sentAt": "2026-12-29T00:09:58.299Z",
+      "link": "https://www.instagram.com/reel/DhgwHRyMYQf/",
+      "text_start": "Benny has no money for a present, so he gives Grandma something even better. 🎄🐻\n",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 1,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 0.04,
+        "averageTimeWatched": 2.41,
+        "reach": 1
+      }
+    },
     {
       "service": "instagram",
       "sentAt": "2026-12-28T00:07:45.765Z",
@@ -54,8 +71,8 @@
         "views": 18,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 4.87,
-        "averageTimeWatched": 2.86
+        "totalTimeWatched": 5.03,
+        "averageTimeWatched": 2.75
       }
     },
     {
@@ -99,8 +116,8 @@
         "views": 8,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 3.85,
-        "averageTimeWatched": 2.32
+        "totalTimeWatched": 3.88,
+        "averageTimeWatched": 2.31
       }
     },
     {
@@ -112,7 +129,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0
+        "views": 2
       }
     },
     {
@@ -143,7 +160,7 @@
         "engagementRate": 0,
         "views": 6,
         "shares": 0,
-        "reach": 0,
+        "reach": 6,
         "totalTimeWatched": 3.87,
         "averageTimeWatched": 2.1
       }
@@ -189,8 +206,8 @@
         "views": 6,
         "shares": 0,
         "reach": 6,
-        "totalTimeWatched": 3.82,
-        "averageTimeWatched": 2.23
+        "totalTimeWatched": 3.85,
+        "averageTimeWatched": 2.22
       }
     },
     {
@@ -234,8 +251,8 @@
         "views": 19,
         "shares": 0,
         "reach": 19,
-        "totalTimeWatched": 4.03,
-        "averageTimeWatched": 2.55
+        "totalTimeWatched": 4.07,
+        "averageTimeWatched": 2.52
       }
     },
     {
@@ -291,8 +308,8 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 100,
-        "views": 1
+        "engagementRate": 50,
+        "views": 2
       }
     },
     {

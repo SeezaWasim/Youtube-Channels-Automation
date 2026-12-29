@@ -1,6 +1,6 @@
 {
   "account": "The Theology Lab",
-  "updated": "2026-12-28T22:53:25+00:00",
+  "updated": "2026-12-29T20:19:21+00:00",
   "channels": [
     {
       "id": "6b253a3fb77058c0400fd1fa",
@@ -21,7 +21,7 @@
   "youtube": {
     "subscribers": null,
     "long_videos": 43,
-    "long_video_views": 4545
+    "long_video_views": 4546
   },
   "scheduled_posts": 0,
   "posts": [
@@ -30,7 +30,17 @@
       "sentAt": "2026-12-28T13:11:23.318Z",
       "link": "https://www.instagram.com/reel/DhfkoiCRAVk/",
       "text_start": "In the beginning was the Word. John picked that word on purpose, and Christmas i",
-      "metrics": {}
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 3,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 0.37,
+        "averageTimeWatched": 7.49,
+        "reach": 3
+      }
     },
     {
       "service": "tiktok",
@@ -41,11 +51,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0,
+        "views": 19,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0
+        "totalTimeWatched": 0.65,
+        "averageTimeWatched": 1.7
       }
     },
     {
@@ -54,10 +64,10 @@
       "link": "https://www.youtube.com/shorts/YJp4MlwyeLU",
       "text_start": "In the beginning was the Word. John picked that word on purpose, and Christmas i",
       "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 0
+        "reactions": 34,
+        "comments": 1,
+        "engagementRate": 14.29,
+        "views": 245
       }
     },
     {
@@ -86,11 +96,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 54,
+        "views": 65,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 4.32,
-        "averageTimeWatched": 4.56
+        "reach": 45,
+        "totalTimeWatched": 4.52,
+        "averageTimeWatched": 3.94
       }
     },
     {
@@ -99,10 +109,10 @@
       "link": "https://www.youtube.com/shorts/WBRXsro9FTE",
       "text_start": "Everyone knows Let my people go. Almost nobody quotes the second half.\n\n💬 Did yo",
       "metrics": {
-        "reactions": 29,
+        "reactions": 33,
         "comments": 0,
-        "engagementRate": 24.37,
-        "views": 119
+        "engagementRate": 19.76,
+        "views": 167
       }
     },
     {
@@ -133,7 +143,7 @@
         "engagementRate": 0,
         "views": 35,
         "shares": 0,
-        "reach": 34,
+        "reach": 35,
         "totalTimeWatched": 4.57,
         "averageTimeWatched": 6.69
       }
@@ -144,10 +154,10 @@
       "link": "https://www.youtube.com/shorts/xqCLe6f40mE",
       "text_start": "In the ancient world, a king's image marked whose land it was. Genesis says that",
       "metrics": {
-        "reactions": 53,
+        "reactions": 57,
         "comments": 2,
-        "engagementRate": 20.15,
-        "views": 273
+        "engagementRate": 20.85,
+        "views": 283
       }
     },
     {
@@ -192,7 +202,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 4
+        "views": 6
       }
     },
     {
@@ -236,8 +246,8 @@
       "metrics": {
         "reactions": 39,
         "comments": 0,
-        "engagementRate": 10.57,
-        "views": 369
+        "engagementRate": 10.51,
+        "views": 371
       }
     },
     {
@@ -281,8 +291,8 @@
       "metrics": {
         "reactions": 22,
         "comments": 0,
-        "engagementRate": 10.14,
-        "views": 217
+        "engagementRate": 10.09,
+        "views": 218
       }
     },
     {

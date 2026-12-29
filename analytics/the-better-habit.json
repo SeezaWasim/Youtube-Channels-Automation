@@ -1,6 +1,6 @@
 {
   "account": "The Better Habit",
-  "updated": "2026-12-28T22:53:27+00:00",
+  "updated": "2026-12-29T20:19:24+00:00",
   "channels": [
     {
       "id": "6b253ecfb77058c040102da8",
@@ -21,7 +21,7 @@
   "youtube": {
     "subscribers": null,
     "long_videos": 39,
-    "long_video_views": 1342
+    "long_video_views": 1344
   },
   "scheduled_posts": 0,
   "posts": [
@@ -30,7 +30,17 @@
       "sentAt": "2026-12-28T18:34:55.403Z",
       "link": "https://www.instagram.com/reel/DhgJ7pMgMc4/",
       "text_start": "Your body changes fuel after a long overnight fast. Here's the timeline, and who",
-      "metrics": {}
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 12,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 0.63,
+        "averageTimeWatched": 3.14,
+        "reach": 12
+      }
     },
     {
       "service": "tiktok",
@@ -38,14 +48,14 @@
       "link": "https://tiktok.com/@user5394061995827/video/7724424471121104129",
       "text_start": "Your body changes fuel after a long overnight fast. Here's the timeline, and who",
       "metrics": {
-        "reactions": 0,
+        "reactions": 3,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 0,
+        "engagementRate": 4,
+        "views": 75,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0
+        "totalTimeWatched": 6.68,
+        "averageTimeWatched": 4.31
       }
     },
     {
@@ -57,7 +67,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0
+        "views": 4
       }
     },
     {
@@ -69,12 +79,12 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 24,
+        "views": 26,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 2.16,
-        "averageTimeWatched": 6.18,
-        "reach": 21
+        "totalTimeWatched": 2.21,
+        "averageTimeWatched": 5.76,
+        "reach": 23
       }
     },
     {
@@ -86,11 +96,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 58,
+        "views": 69,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 4.63,
-        "averageTimeWatched": 4.22
+        "totalTimeWatched": 5.63,
+        "averageTimeWatched": 3.93
       }
     },
     {
@@ -102,7 +112,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 4
+        "views": 10
       }
     },
     {
@@ -133,9 +143,9 @@
         "engagementRate": 0,
         "views": 28,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 3.3,
-        "averageTimeWatched": 4.41
+        "reach": 14,
+        "totalTimeWatched": 3.37,
+        "averageTimeWatched": 4.13
       }
     },
     {
@@ -178,7 +188,7 @@
         "engagementRate": 3.57,
         "views": 56,
         "shares": 0,
-        "reach": 36,
+        "reach": 56,
         "totalTimeWatched": 5,
         "averageTimeWatched": 3.67
       }
