@@ -1,6 +1,6 @@
 {
   "account": "Tinkletown Tales",
-  "updated": "2026-12-29T20:19:27+00:00",
+  "updated": "2026-12-30T20:06:07+00:00",
   "channels": [
     {
       "id": "6b254140b77058c040105466",
@@ -23,8 +23,41 @@
     "long_videos": 2,
     "long_video_views": 113
   },
-  "scheduled_posts": 9,
+  "scheduled_posts": 8,
   "posts": [
+    {
+      "service": "instagram",
+      "sentAt": "2026-12-30T00:12:56.493Z",
+      "link": "https://www.instagram.com/reel/DhjU40hzvCz/",
+      "text_start": "Nina Rabbit learns to keep trying after making a mistake.\n\n✨ A new Tinkletown ta",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 8,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 0.18,
+        "averageTimeWatched": 1.81,
+        "reach": 6
+      }
+    },
+    {
+      "service": "tiktok",
+      "sentAt": "2026-12-30T00:05:01.744Z",
+      "link": "https://tiktok.com/@tinkle.town.tales/video/7724881029588061492",
+      "text_start": "Nina Rabbit learns to keep trying after making a mistake.\n\n✨ A new Tinkletown ta",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0.1,
+        "averageTimeWatched": 1.57
+      }
+    },
     {
       "service": "instagram",
       "sentAt": "2026-12-29T00:09:58.299Z",
@@ -71,8 +104,8 @@
         "views": 18,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 5.03,
-        "averageTimeWatched": 2.75
+        "totalTimeWatched": 5.35,
+        "averageTimeWatched": 2.79
       }
     },
     {
@@ -115,9 +148,9 @@
         "engagementRate": 0,
         "views": 8,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 3.88,
-        "averageTimeWatched": 2.31
+        "reach": 8,
+        "totalTimeWatched": 4,
+        "averageTimeWatched": 2.35
       }
     },
     {
@@ -206,8 +239,8 @@
         "views": 6,
         "shares": 0,
         "reach": 6,
-        "totalTimeWatched": 3.85,
-        "averageTimeWatched": 2.22
+        "totalTimeWatched": 5.48,
+        "averageTimeWatched": 2.97
       }
     },
     {
@@ -296,8 +329,8 @@
         "views": 23,
         "shares": 0,
         "reach": 23,
-        "totalTimeWatched": 3.33,
-        "averageTimeWatched": 2.13
+        "totalTimeWatched": 3.72,
+        "averageTimeWatched": 2.19
       }
     },
     {

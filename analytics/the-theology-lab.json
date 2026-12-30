@@ -1,6 +1,6 @@
 {
   "account": "The Theology Lab",
-  "updated": "2026-12-29T20:19:21+00:00",
+  "updated": "2026-12-30T20:06:03+00:00",
   "channels": [
     {
       "id": "6b253a3fb77058c0400fd1fa",
@@ -21,7 +21,7 @@
   "youtube": {
     "subscribers": null,
     "long_videos": 43,
-    "long_video_views": 4546
+    "long_video_views": 4547
   },
   "scheduled_posts": 0,
   "posts": [
@@ -51,11 +51,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 19,
+        "views": 20,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 0.65,
-        "averageTimeWatched": 1.7
+        "reach": 13,
+        "totalTimeWatched": 0.7,
+        "averageTimeWatched": 1.65
       }
     },
     {
@@ -66,8 +66,8 @@
       "metrics": {
         "reactions": 34,
         "comments": 1,
-        "engagementRate": 14.29,
-        "views": 245
+        "engagementRate": 13.57,
+        "views": 258
       }
     },
     {
@@ -98,7 +98,7 @@
         "engagementRate": 0,
         "views": 65,
         "shares": 0,
-        "reach": 45,
+        "reach": 63,
         "totalTimeWatched": 4.52,
         "averageTimeWatched": 3.94
       }
@@ -109,10 +109,10 @@
       "link": "https://www.youtube.com/shorts/WBRXsro9FTE",
       "text_start": "Everyone knows Let my people go. Almost nobody quotes the second half.\n\n💬 Did yo",
       "metrics": {
-        "reactions": 33,
+        "reactions": 34,
         "comments": 0,
-        "engagementRate": 19.76,
-        "views": 167
+        "engagementRate": 19.43,
+        "views": 175
       }
     },
     {
@@ -304,7 +304,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 77,
+        "views": 78,
         "shares": 0,
         "reach": 77,
         "totalTimeWatched": 4.38,
@@ -336,8 +336,8 @@
       "metrics": {
         "reactions": 51,
         "comments": 0,
-        "engagementRate": 14.61,
-        "views": 349
+        "engagementRate": 14.41,
+        "views": 354
       }
     },
     {
