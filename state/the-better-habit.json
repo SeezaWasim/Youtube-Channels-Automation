@@ -90,7 +90,8 @@
         "tiktok": "6b2ece1920526577bb7bed7d",
         "instagram": "6b2ece1a2b0a871074f4ad22",
         "youtube": "6b2ece1a6a8dfd2bf7eaed4d"
-      }
+      },
+      "cleaned": true
     },
     {
       "slot": "2026-12-30T18:30:00.000Z",
@@ -101,6 +102,17 @@
       "post_ids": {
         "tiktok": "6b3427c5ee76f8b08e28be5f",
         "instagram": "6b3427c6816c717eb7523710"
+      }
+    },
+    {
+      "slot": "2027-01-01T18:30:00.000Z",
+      "pack": "20261231-210251-the-daily-water-habit",
+      "title": "The Daily Water Habit",
+      "repo_path": "v/the-better-habit/20261231-210251-the-daily-water-habit.mp4",
+      "url": "https://seezawasim.github.io/Youtube-Channels-Automation/v/the-better-habit/20261231-210251-the-daily-water-habit.mp4",
+      "post_ids": {
+        "tiktok": "6b36c39f57624d7ef766beda",
+        "instagram": "6b36c39f7dc5efb273e17b80"
       }
     }
   ],

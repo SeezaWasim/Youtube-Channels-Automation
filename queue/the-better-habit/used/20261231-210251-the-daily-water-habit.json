@@ -1,0 +1,35 @@
+{
+  "youtube_title": "The Daily Water Habit",
+  "caption": "Improve your daily routine with a simple water habit.",
+  "hook_text": "Start your day with a refreshing habit.",
+  "scenes": [
+    {
+      "say": "Drinking water first thing in the morning can help boost your energy levels.",
+      "visual": "A person holding a glass of water in front of a sunny window."
+    },
+    {
+      "say": "Try to drink at least one full glass of water before consuming any coffee or tea.",
+      "visual": "A glass of water next to a cup of coffee on a kitchen counter."
+    },
+    {
+      "say": "Infusing your water with slices of lemon or lime can add some flavor and make it more enjoyable to drink.",
+      "visual": "A pitcher of water with slices of lemon and lime."
+    },
+    {
+      "say": "Make it a habit to drink water throughout the day, not just in the morning.",
+      "visual": "A person sipping water from a refillable bottle at their desk."
+    },
+    {
+      "say": "Keep a water bottle with you at all times to remind you to stay hydrated.",
+      "visual": "A refillable water bottle in a bag or backpack."
+    },
+    {
+      "say": "Experiment with different temperatures to find what works best for you, whether it's ice-cold or room temperature.",
+      "visual": "A person holding a glass of ice-cold water and another holding a glass of room temperature water."
+    },
+    {
+      "say": "Developing a daily water habit can have a positive impact on your overall well-being.",
+      "visual": "A person smiling and holding a glass of water in a park."
+    }
+  ]
+}
