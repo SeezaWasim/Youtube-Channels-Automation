@@ -1,6 +1,6 @@
 {
   "account": "Tinkletown Tales",
-  "updated": "2026-12-30T20:06:07+00:00",
+  "updated": "2026-12-31T20:05:34+00:00",
   "channels": [
     {
       "id": "6b254140b77058c040105466",
@@ -23,8 +23,41 @@
     "long_videos": 2,
     "long_video_views": 113
   },
-  "scheduled_posts": 8,
+  "scheduled_posts": 5,
   "posts": [
+    {
+      "service": "instagram",
+      "sentAt": "2026-12-31T00:09:14.661Z",
+      "link": "https://www.instagram.com/reel/Dhl5wa1gpqd/",
+      "text_start": "A gentle Tinkletown tale about sharing and kindness.\n\n✨ A new Tinkletown tale ev",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 1,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 0.01,
+        "averageTimeWatched": 0.77,
+        "reach": 2
+      }
+    },
+    {
+      "service": "tiktok",
+      "sentAt": "2026-12-31T00:05:39.313Z",
+      "link": "https://www.tiktok.com/@tinkle.town.tales/video/7725252292848520500?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "A gentle Tinkletown tale about sharing and kindness. ✨ A new Tinkletown tale eve",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 4,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0.33,
+        "averageTimeWatched": 1.37
+      }
+    },
     {
       "service": "instagram",
       "sentAt": "2026-12-30T00:12:56.493Z",
@@ -34,28 +67,28 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 8,
+        "views": 9,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 0.18,
-        "averageTimeWatched": 1.81,
-        "reach": 6
+        "totalTimeWatched": 0.19,
+        "averageTimeWatched": 1.63,
+        "reach": 7
       }
     },
     {
       "service": "tiktok",
       "sentAt": "2026-12-30T00:05:01.744Z",
-      "link": "https://tiktok.com/@tinkle.town.tales/video/7724881029588061492",
-      "text_start": "Nina Rabbit learns to keep trying after making a mistake.\n\n✨ A new Tinkletown ta",
+      "link": "https://www.tiktok.com/@tinkle.town.tales/video/7724881029588061492?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Nina Rabbit learns to keep trying after making a mistake. ✨ A new Tinkletown tal",
       "metrics": {
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0,
+        "views": 4,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0.1,
-        "averageTimeWatched": 1.57
+        "totalTimeWatched": 0.63,
+        "averageTimeWatched": 1.48
       }
     },
     {
@@ -95,7 +128,7 @@
     {
       "service": "tiktok",
       "sentAt": "2026-12-28T00:03:26.759Z",
-      "link": "https://tiktok.com/@tinkle.town.tales/video/7724138516006915336",
+      "link": "https://www.tiktok.com/@tinkle.town.tales/video/7724138516006915336?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "text_start": "Gus is the tallest in Tinkletown, but catching a snowflake takes more than being",
       "metrics": {
         "reactions": 0,
@@ -103,9 +136,9 @@
         "engagementRate": 0,
         "views": 18,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 5.35,
-        "averageTimeWatched": 2.79
+        "reach": 18,
+        "totalTimeWatched": 5.53,
+        "averageTimeWatched": 2.7
       }
     },
     {
@@ -140,7 +173,7 @@
     {
       "service": "tiktok",
       "sentAt": "2026-12-27T00:03:45.832Z",
-      "link": "https://tiktok.com/@tinkle.town.tales/video/7723767516861959444",
+      "link": "https://www.tiktok.com/@tinkle.town.tales/video/7723767516861959444?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "text_start": "Little Luna is afraid of the dark, until she finds out she can make her own ligh",
       "metrics": {
         "reactions": 0,
@@ -149,8 +182,8 @@
         "views": 8,
         "shares": 0,
         "reach": 8,
-        "totalTimeWatched": 4,
-        "averageTimeWatched": 2.35
+        "totalTimeWatched": 4.03,
+        "averageTimeWatched": 2.33
       }
     },
     {

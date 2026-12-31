@@ -1,6 +1,6 @@
 {
   "account": "The Better Habit",
-  "updated": "2026-12-30T20:06:05+00:00",
+  "updated": "2026-12-31T20:05:32+00:00",
   "channels": [
     {
       "id": "6b253ecfb77058c040102da8",
@@ -21,7 +21,7 @@
   "youtube": {
     "subscribers": null,
     "long_videos": 39,
-    "long_video_views": 1344
+    "long_video_views": 1345
   },
   "scheduled_posts": 0,
   "posts": [
@@ -30,22 +30,32 @@
       "sentAt": "2026-12-30T18:34:14.754Z",
       "link": "https://www.instagram.com/reel/DhlTcu7BMjR/",
       "text_start": "Improve your daily routine with a well-organized pantry.\n\n🌱 Follow for one bette",
-      "metrics": {}
-    },
-    {
-      "service": "tiktok",
-      "sentAt": "2026-12-30T18:31:55.441Z",
-      "link": "https://tiktok.com/@user5394061995827/video/7725166406987386118",
-      "text_start": "Improve your daily routine with a well-organized pantry.\n\n🌱 Follow for one bette",
       "metrics": {
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
         "views": 0,
         "shares": 0,
-        "reach": 0,
+        "saves": 0,
         "totalTimeWatched": 0,
-        "averageTimeWatched": 0
+        "averageTimeWatched": 0,
+        "reach": 0
+      }
+    },
+    {
+      "service": "tiktok",
+      "sentAt": "2026-12-30T18:31:55.441Z",
+      "link": "https://www.tiktok.com/@user5394061995827/video/7725166406987386118?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Improve your daily routine with a well-organized pantry. 🌱 Follow for one better",
+      "metrics": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 1.52,
+        "views": 66,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 4.48,
+        "averageTimeWatched": 2.96
       }
     },
     {
@@ -68,7 +78,7 @@
     {
       "service": "tiktok",
       "sentAt": "2026-12-28T18:33:23.595Z",
-      "link": "https://tiktok.com/@user5394061995827/video/7724424471121104129",
+      "link": "https://www.tiktok.com/@user5394061995827/video/7724424471121104129?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "text_start": "Your body changes fuel after a long overnight fast. Here's the timeline, and who",
       "metrics": {
         "reactions": 3,
@@ -76,7 +86,7 @@
         "engagementRate": 3.45,
         "views": 87,
         "shares": 0,
-        "reach": 0,
+        "reach": 87,
         "totalTimeWatched": 9.28,
         "averageTimeWatched": 5.07
       }
@@ -90,7 +100,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 10
+        "views": 11
       }
     },
     {
@@ -113,7 +123,7 @@
     {
       "service": "tiktok",
       "sentAt": "2026-12-27T18:32:29.009Z",
-      "link": "https://tiktok.com/@user5394061995827/video/7724053193663024405",
+      "link": "https://www.tiktok.com/@user5394061995827/video/7724053193663024405?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "text_start": "Diet soda isn't poison, but it isn't water either. Here's what the research actu",
       "metrics": {
         "reactions": 0,
@@ -121,7 +131,7 @@
         "engagementRate": 0,
         "views": 69,
         "shares": 0,
-        "reach": 52,
+        "reach": 69,
         "totalTimeWatched": 5.63,
         "averageTimeWatched": 3.93
       }
@@ -167,8 +177,8 @@
         "views": 28,
         "shares": 0,
         "reach": 28,
-        "totalTimeWatched": 3.37,
-        "averageTimeWatched": 4.06
+        "totalTimeWatched": 3.42,
+        "averageTimeWatched": 3.87
       }
     },
     {

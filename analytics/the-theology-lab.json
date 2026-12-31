@@ -1,6 +1,6 @@
 {
   "account": "The Theology Lab",
-  "updated": "2026-12-30T20:06:03+00:00",
+  "updated": "2026-12-31T20:05:30+00:00",
   "channels": [
     {
       "id": "6b253a3fb77058c0400fd1fa",
@@ -21,7 +21,7 @@
   "youtube": {
     "subscribers": null,
     "long_videos": 43,
-    "long_video_views": 4547
+    "long_video_views": 4549
   },
   "scheduled_posts": 0,
   "posts": [
@@ -45,7 +45,7 @@
     {
       "service": "tiktok",
       "sentAt": "2026-12-28T13:05:52.749Z",
-      "link": "https://tiktok.com/@_bible.facts101_/video/7724339917240749325",
+      "link": "https://www.tiktok.com/@_bible.facts101_/video/7724339917240749325?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "text_start": "In the beginning was the Word. John picked that word on purpose, and Christmas i",
       "metrics": {
         "reactions": 0,
@@ -53,7 +53,7 @@
         "engagementRate": 0,
         "views": 20,
         "shares": 0,
-        "reach": 13,
+        "reach": 20,
         "totalTimeWatched": 0.7,
         "averageTimeWatched": 1.65
       }
@@ -66,8 +66,8 @@
       "metrics": {
         "reactions": 34,
         "comments": 1,
-        "engagementRate": 13.57,
-        "views": 258
+        "engagementRate": 13.11,
+        "views": 267
       }
     },
     {
@@ -90,8 +90,8 @@
     {
       "service": "tiktok",
       "sentAt": "2026-12-27T13:04:53.228Z",
-      "link": "https://tiktok.com/@_bible.facts101_/video/7723968537630362893",
-      "text_start": "Everyone knows Let my people go. Almost nobody quotes the second half.\n\n💬 Did yo",
+      "link": "https://www.tiktok.com/@_bible.facts101_/video/7723968537630362893?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "text_start": "Everyone knows Let my people go. Almost nobody quotes the second half. 💬 Did you",
       "metrics": {
         "reactions": 0,
         "comments": 0,
@@ -111,8 +111,8 @@
       "metrics": {
         "reactions": 34,
         "comments": 0,
-        "engagementRate": 19.43,
-        "views": 175
+        "engagementRate": 19.32,
+        "views": 176
       }
     },
     {
@@ -259,11 +259,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 74,
+        "views": 75,
         "shares": 0,
         "reach": 74,
-        "totalTimeWatched": 8.53,
-        "averageTimeWatched": 6.18
+        "totalTimeWatched": 8.55,
+        "averageTimeWatched": 6.11
       }
     },
     {
@@ -304,7 +304,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 78,
+        "views": 79,
         "shares": 0,
         "reach": 77,
         "totalTimeWatched": 4.38,
@@ -336,8 +336,8 @@
       "metrics": {
         "reactions": 51,
         "comments": 0,
-        "engagementRate": 14.41,
-        "views": 354
+        "engagementRate": 14.33,
+        "views": 356
       }
     },
     {
