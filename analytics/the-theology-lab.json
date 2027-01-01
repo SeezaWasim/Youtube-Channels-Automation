@@ -1,6 +1,6 @@
 {
   "account": "The Theology Lab",
-  "updated": "2026-12-31T20:05:30+00:00",
+  "updated": "2027-01-01T20:18:53+00:00",
   "channels": [
     {
       "id": "6b253a3fb77058c0400fd1fa",
@@ -259,9 +259,9 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 75,
+        "views": 77,
         "shares": 0,
-        "reach": 74,
+        "reach": 75,
         "totalTimeWatched": 8.55,
         "averageTimeWatched": 6.11
       }
@@ -307,8 +307,8 @@
         "views": 79,
         "shares": 0,
         "reach": 77,
-        "totalTimeWatched": 4.38,
-        "averageTimeWatched": 3.25
+        "totalTimeWatched": 4.12,
+        "averageTimeWatched": 2.98
       }
     },
     {

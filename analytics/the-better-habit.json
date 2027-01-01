@@ -1,6 +1,6 @@
 {
   "account": "The Better Habit",
-  "updated": "2026-12-31T20:05:32+00:00",
+  "updated": "2027-01-01T20:18:56+00:00",
   "channels": [
     {
       "id": "6b253ecfb77058c040102da8",
@@ -27,6 +27,29 @@
   "posts": [
     {
       "service": "instagram",
+      "sentAt": "2027-01-01T18:34:59.775Z",
+      "link": "https://www.instagram.com/reel/DhqdBbLNVfy/",
+      "text_start": "Improve your daily routine with a simple water habit.\n\n🌱 Follow for one better h",
+      "metrics": {}
+    },
+    {
+      "service": "tiktok",
+      "sentAt": "2027-01-01T18:32:02.115Z",
+      "link": "https://tiktok.com/@user5394061995827/video/7725908570964806933",
+      "text_start": "Improve your daily routine with a simple water habit.\n\n🌱 Follow for one better h",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0
+      }
+    },
+    {
+      "service": "instagram",
       "sentAt": "2026-12-30T18:34:14.754Z",
       "link": "https://www.instagram.com/reel/DhlTcu7BMjR/",
       "text_start": "Improve your daily routine with a well-organized pantry.\n\n🌱 Follow for one bette",
@@ -34,12 +57,12 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0,
+        "views": 1,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0,
-        "reach": 0
+        "totalTimeWatched": 0.01,
+        "averageTimeWatched": 0.88,
+        "reach": 1
       }
     },
     {
@@ -50,12 +73,12 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 1.52,
-        "views": 66,
+        "engagementRate": 1.23,
+        "views": 81,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 4.48,
-        "averageTimeWatched": 2.96
+        "totalTimeWatched": 9.08,
+        "averageTimeWatched": 5.14
       }
     },
     {
@@ -87,8 +110,8 @@
         "views": 87,
         "shares": 0,
         "reach": 87,
-        "totalTimeWatched": 9.28,
-        "averageTimeWatched": 5.07
+        "totalTimeWatched": 9.33,
+        "averageTimeWatched": 5.05
       }
     },
     {
@@ -357,8 +380,8 @@
         "views": 45,
         "shares": 0,
         "reach": 45,
-        "totalTimeWatched": 4.18,
-        "averageTimeWatched": 2.62
+        "totalTimeWatched": 1.88,
+        "averageTimeWatched": 1.18
       }
     },
     {

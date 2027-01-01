@@ -1,6 +1,6 @@
 {
   "account": "Tinkletown Tales",
-  "updated": "2026-12-31T20:05:34+00:00",
+  "updated": "2027-01-01T20:18:58+00:00",
   "channels": [
     {
       "id": "6b254140b77058c040105466",
@@ -23,8 +23,41 @@
     "long_videos": 2,
     "long_video_views": 113
   },
-  "scheduled_posts": 5,
+  "scheduled_posts": 2,
   "posts": [
+    {
+      "service": "instagram",
+      "sentAt": "2027-01-01T00:08:38.043Z",
+      "link": "https://www.instagram.com/reel/DhoeV74xXXh/",
+      "text_start": "Winston Worm learns about perseverance.\n\n✨ A new Tinkletown tale every day.",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 3,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 0.08,
+        "averageTimeWatched": 1.61,
+        "reach": 3
+      }
+    },
+    {
+      "service": "tiktok",
+      "sentAt": "2027-01-01T00:05:16.075Z",
+      "link": "https://tiktok.com/@tinkle.town.tales/video/7725623221218774293",
+      "text_start": "Winston Worm learns about perseverance.\n\n✨ A new Tinkletown tale every day.",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0
+      }
+    },
     {
       "service": "instagram",
       "sentAt": "2026-12-31T00:09:14.661Z",
@@ -51,11 +84,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 4,
+        "views": 27,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0.33,
-        "averageTimeWatched": 1.37
+        "totalTimeWatched": 1.37,
+        "averageTimeWatched": 1.55
       }
     },
     {
@@ -87,8 +120,8 @@
         "views": 4,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0.63,
-        "averageTimeWatched": 1.48
+        "totalTimeWatched": 0.67,
+        "averageTimeWatched": 1.49
       }
     },
     {
@@ -362,8 +395,8 @@
         "views": 23,
         "shares": 0,
         "reach": 23,
-        "totalTimeWatched": 3.72,
-        "averageTimeWatched": 2.19
+        "totalTimeWatched": 0.82,
+        "averageTimeWatched": 0.48
       }
     },
     {
