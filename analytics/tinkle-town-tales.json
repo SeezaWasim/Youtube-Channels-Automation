@@ -1,6 +1,6 @@
 {
   "account": "Tinkletown Tales",
-  "updated": "2027-01-01T20:18:58+00:00",
+  "updated": "2027-01-02T18:40:16+00:00",
   "channels": [
     {
       "id": "6b254140b77058c040105466",
@@ -23,8 +23,41 @@
     "long_videos": 2,
     "long_video_views": 113
   },
-  "scheduled_posts": 2,
+  "scheduled_posts": 0,
   "posts": [
+    {
+      "service": "instagram",
+      "sentAt": "2027-01-02T00:08:30.709Z",
+      "link": "https://www.instagram.com/reel/DhrDI2pKT-y/",
+      "text_start": "Lily Ladybug learns to share her favorite flowers with her friends in Tinkletown",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 6,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 0.26,
+        "averageTimeWatched": 2.57,
+        "reach": 6
+      }
+    },
+    {
+      "service": "tiktok",
+      "sentAt": "2027-01-02T00:04:46.726Z",
+      "link": "https://tiktok.com/@tinkle.town.tales/video/7725994263439314196",
+      "text_start": "Lily Ladybug learns to share her favorite flowers with her friends in Tinkletown",
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0,
+        "shares": 0,
+        "reach": 0,
+        "totalTimeWatched": 0,
+        "averageTimeWatched": 0
+      }
+    },
     {
       "service": "instagram",
       "sentAt": "2027-01-01T00:08:38.043Z",
@@ -51,11 +84,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0,
+        "views": 35,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0
+        "totalTimeWatched": 1.87,
+        "averageTimeWatched": 2.68
       }
     },
     {
@@ -84,11 +117,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 27,
+        "views": 33,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 1.37,
-        "averageTimeWatched": 1.55
+        "totalTimeWatched": 3.77,
+        "averageTimeWatched": 1.75
       }
     },
     {
@@ -117,11 +150,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 4,
+        "views": 9,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 0.67,
-        "averageTimeWatched": 1.49
+        "reach": 4,
+        "totalTimeWatched": 1.68,
+        "averageTimeWatched": 1.58
       }
     },
     {
@@ -350,8 +383,8 @@
         "views": 19,
         "shares": 0,
         "reach": 19,
-        "totalTimeWatched": 4.07,
-        "averageTimeWatched": 2.52
+        "totalTimeWatched": 0.82,
+        "averageTimeWatched": 0.51
       }
     },
     {
@@ -407,8 +440,8 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 50,
-        "views": 2
+        "engagementRate": 33.33,
+        "views": 3
       }
     },
     {

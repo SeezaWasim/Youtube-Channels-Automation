@@ -1,6 +1,6 @@
 {
   "account": "The Theology Lab",
-  "updated": "2027-01-01T20:18:53+00:00",
+  "updated": "2027-01-02T18:40:11+00:00",
   "channels": [
     {
       "id": "6b253a3fb77058c0400fd1fa",
@@ -21,7 +21,7 @@
   "youtube": {
     "subscribers": null,
     "long_videos": 43,
-    "long_video_views": 4549
+    "long_video_views": 4550
   },
   "scheduled_posts": 0,
   "posts": [
@@ -66,8 +66,8 @@
       "metrics": {
         "reactions": 34,
         "comments": 1,
-        "engagementRate": 13.11,
-        "views": 267
+        "engagementRate": 13.06,
+        "views": 268
       }
     },
     {
@@ -234,8 +234,8 @@
         "views": 88,
         "shares": 0,
         "reach": 88,
-        "totalTimeWatched": 2.2,
-        "averageTimeWatched": 1.41
+        "totalTimeWatched": 2,
+        "averageTimeWatched": 1.28
       }
     },
     {
@@ -259,11 +259,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 77,
+        "views": 78,
         "shares": 0,
         "reach": 75,
-        "totalTimeWatched": 8.55,
-        "averageTimeWatched": 6.11
+        "totalTimeWatched": 7.63,
+        "averageTimeWatched": 5.45
       }
     },
     {
@@ -304,7 +304,7 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 79,
+        "views": 80,
         "shares": 0,
         "reach": 77,
         "totalTimeWatched": 4.12,

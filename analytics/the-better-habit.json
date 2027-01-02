@@ -1,6 +1,6 @@
 {
   "account": "The Better Habit",
-  "updated": "2027-01-01T20:18:56+00:00",
+  "updated": "2027-01-02T18:40:14+00:00",
   "channels": [
     {
       "id": "6b253ecfb77058c040102da8",
@@ -21,7 +21,7 @@
   "youtube": {
     "subscribers": null,
     "long_videos": 39,
-    "long_video_views": 1345
+    "long_video_views": 1346
   },
   "scheduled_posts": 0,
   "posts": [
@@ -30,7 +30,17 @@
       "sentAt": "2027-01-01T18:34:59.775Z",
       "link": "https://www.instagram.com/reel/DhqdBbLNVfy/",
       "text_start": "Improve your daily routine with a simple water habit.\n\n🌱 Follow for one better h",
-      "metrics": {}
+      "metrics": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 18,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 2.22,
+        "averageTimeWatched": 8.32,
+        "reach": 14
+      }
     },
     {
       "service": "tiktok",
@@ -41,11 +51,11 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0,
+        "views": 16,
         "shares": 0,
         "reach": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0
+        "totalTimeWatched": 1.3,
+        "averageTimeWatched": 2.47
       }
     },
     {
@@ -73,12 +83,12 @@
       "metrics": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 1.23,
-        "views": 81,
+        "engagementRate": 1.01,
+        "views": 99,
         "shares": 0,
-        "reach": 0,
-        "totalTimeWatched": 9.08,
-        "averageTimeWatched": 5.14
+        "reach": 66,
+        "totalTimeWatched": 10.72,
+        "averageTimeWatched": 4.56
       }
     },
     {
@@ -290,8 +300,8 @@
         "views": 73,
         "shares": 0,
         "reach": 73,
-        "totalTimeWatched": 4.13,
-        "averageTimeWatched": 2.34
+        "totalTimeWatched": 2.73,
+        "averageTimeWatched": 1.55
       }
     },
     {
@@ -335,8 +345,8 @@
         "views": 51,
         "shares": 0,
         "reach": 51,
-        "totalTimeWatched": 5.55,
-        "averageTimeWatched": 3.4
+        "totalTimeWatched": 2.8,
+        "averageTimeWatched": 1.71
       }
     },
     {
