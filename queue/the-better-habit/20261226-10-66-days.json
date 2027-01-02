@@ -1,0 +1,40 @@
+{
+  "youtube_title": "It Doesn't Take 21 Days to Build a Habit 📅 #Shorts",
+  "caption": "The 21 day rule is a myth. Here's what one well-known study found instead.\n\n#habits #newyear #selfimprovement #motivation #dailyhabits",
+  "hook_text": "21 DAYS IS A MYTH",
+  "comment_prompt": "What habit are you building right now?",
+  "scenes": [
+    {
+      "say": "You've heard it takes twenty-one days to build a habit. That number is mostly a myth.",
+      "visual": "ai: a person looking at a wall calendar in a bright kitchen"
+    },
+    {
+      "say": "In one well-known study, people picked one small daily habit and repeated it.",
+      "visual": "ai: a glass of water next to a breakfast plate in morning light"
+    },
+    {
+      "say": "On average, it took about sixty-six days to feel automatic.",
+      "visual": "ai: a long winding path through green hills at sunrise"
+    },
+    {
+      "say": "But the range was huge. Some took eighteen days. Others needed more than two hundred.",
+      "visual": "ai: two hikers at different points on a mountain trail"
+    },
+    {
+      "say": "So if day twenty-two still feels hard, you're not failing. You're normal.",
+      "visual": "ai: a tired person smiling while tying running shoes"
+    },
+    {
+      "say": "And missing one day didn't ruin people's progress.",
+      "visual": "ai: a person jogging in light rain, looking determined"
+    },
+    {
+      "say": "Make it tiny. Tie it to something you already do, like your morning coffee.",
+      "visual": "ai: a coffee mug next to a journal and pen on a sunny table"
+    },
+    {
+      "say": "Then just keep showing up. Follow for one better habit a day.",
+      "visual": "ai: a person stretching by a window at sunrise, calm and happy"
+    }
+  ]
+}

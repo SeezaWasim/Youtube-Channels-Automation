@@ -1,0 +1,40 @@
+{
+  "youtube_title": "Do This for 5 Minutes After You Eat 🚶 #Shorts",
+  "caption": "A short walk after a meal is one of the easiest habits to start.\n\n#walking #healthyhabits #bloodsugar #wellness #dailyhabits",
+  "hook_text": "5 MINUTES AFTER EATING",
+  "comment_prompt": "Would you walk after dinner?",
+  "scenes": [
+    {
+      "say": "Finished eating? Before you hit the couch, try this for five minutes.",
+      "visual": "ai: a person getting up from a dinner table in a cozy home"
+    },
+    {
+      "say": "Go for a walk. That's it. Slow is fine.",
+      "visual": "ai: a person strolling down a quiet street at golden hour"
+    },
+    {
+      "say": "After a meal, sugar from your food moves into your blood.",
+      "visual": "ai: a bowl of pasta on a table with soft glowing light around it"
+    },
+    {
+      "say": "When your leg muscles move, they use some of that sugar for energy.",
+      "visual": "ai: close up of walking legs in sneakers on a sunny path"
+    },
+    {
+      "say": "Studies have found that even a few minutes of light walking can soften the spike after eating.",
+      "visual": "ai: a couple walking together in a park after dinner"
+    },
+    {
+      "say": "No gym. No equipment. You can do laps around your living room.",
+      "visual": "ai: a person walking through a bright living room in socks"
+    },
+    {
+      "say": "Start with one meal a day. Dinner is the easiest one to remember.",
+      "visual": "ai: an evening dinner table with shoes waiting by the front door"
+    },
+    {
+      "say": "If you take medicine for blood sugar, ask your doctor first. Follow for one better habit a day.",
+      "visual": "ai: a friendly doctor talking with a patient in a bright clinic"
+    }
+  ]
+}
