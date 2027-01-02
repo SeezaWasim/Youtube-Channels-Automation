@@ -102,7 +102,8 @@
       "post_ids": {
         "tiktok": "6b3427c5ee76f8b08e28be5f",
         "instagram": "6b3427c6816c717eb7523710"
-      }
+      },
+      "cleaned": true
     },
     {
       "slot": "2027-01-01T18:30:00.000Z",
